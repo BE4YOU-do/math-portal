@@ -72,7 +72,7 @@ async function ensureCourseLoaded(courseKey) {
     loadedCoursePromises[courseKey] = (async () => {
         try {
             if (window.location.protocol !== 'file:') {
-                const res = await fetch(`data/courses/${courseKey}.json?v=42`);
+                const res = await fetch(`data/courses/${courseKey}.json?v=43`);
                 if (res.ok) {
                     const data = await res.json();
                     window.COURSES_DB[courseKey] = data;
@@ -87,7 +87,7 @@ async function ensureCourseLoaded(courseKey) {
         }
         
         try {
-            await loadScriptAsync(`data/courses/${courseKey}.js?v=42`);
+            await loadScriptAsync(`data/courses/${courseKey}.js?v=43`);
             if (window.coursesData && window.coursesData[courseKey]) {
                 window.COURSES_DB[courseKey] = window.coursesData[courseKey];
             }
@@ -3372,6 +3372,9 @@ Donc $f$ est injectif.<br>
         }
 
         function renderMath() {
+            if (window.GTGame && typeof window.GTGame.hydrateAll === 'function') {
+                window.GTGame.hydrateAll();
+            }
             if (typeof renderMathInElement !== 'undefined') {
                 renderMathInElement(document.body, {
                     delimiters: [

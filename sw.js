@@ -5,7 +5,7 @@
  * Network-only for /api/ sync calls.
  */
 
-const CACHE_NAME = 'mathportal-v42';
+const CACHE_NAME = 'mathportal-v43';
 
 const PRECACHE_ASSETS = [
     './',
@@ -15,6 +15,7 @@ const PRECACHE_ASSETS = [
     './css/style.css',
     './js/icons.js',
     './js/spanish_interactive.js',
+    './js/gametheory_interactive.js',
     './js/app.js',
     './data/courses_manifest.js',
     './data/concepts.js',
