@@ -5,7 +5,7 @@
  * Network-only for /api/ sync calls.
  */
 
-const CACHE_NAME = 'mathportal-v41';
+const CACHE_NAME = 'mathportal-v42';
 
 const PRECACHE_ASSETS = [
     './',
@@ -21,6 +21,8 @@ const PRECACHE_ASSETS = [
     './data/flashcards.js',
     './data/courses/esp101_ispanyolca.js',
     './data/courses/esp101_ispanyolca.json',
+    './data/courses/oyun_teorisi.js',
+    './data/courses/oyun_teorisi.json',
     './data/courses/manifest.json',
     './data/courses/mat204_grup.js',
     './data/courses/mat204_grup.json',

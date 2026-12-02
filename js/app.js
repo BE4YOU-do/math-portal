@@ -72,7 +72,7 @@ async function ensureCourseLoaded(courseKey) {
     loadedCoursePromises[courseKey] = (async () => {
         try {
             if (window.location.protocol !== 'file:') {
-                const res = await fetch(`data/courses/${courseKey}.json?v=41`);
+                const res = await fetch(`data/courses/${courseKey}.json?v=42`);
                 if (res.ok) {
                     const data = await res.json();
                     window.COURSES_DB[courseKey] = data;
@@ -87,7 +87,7 @@ async function ensureCourseLoaded(courseKey) {
         }
         
         try {
-            await loadScriptAsync(`data/courses/${courseKey}.js?v=41`);
+            await loadScriptAsync(`data/courses/${courseKey}.js?v=42`);
             if (window.coursesData && window.coursesData[courseKey]) {
                 window.COURSES_DB[courseKey] = window.coursesData[courseKey];
             }
@@ -684,6 +684,7 @@ function triggerManualSync() {
             if (modKey.startsWith('modul')) return 'mat204_grup';
             if (modKey.startsWith('olasilik_')) return 'mat206_olasilik';
             if (modKey.startsWith('ispanyolca_')) return 'esp101_ispanyolca';
+            if (modKey.startsWith('oyun_')) return 'oyun_teorisi';
             return activeCourseKey;
         }
         window.getCourseKeyForModule = getCourseKeyForModule;
@@ -1811,6 +1812,54 @@ $$ a P(Y \\ge a) = E[a\\,\\mathbb{I}_{\\{Y \\ge a\\}}] \\le E[Y] \\implies P(Y \
 $$ P(|X - E[X]| \\ge \\epsilon) = P\\big((X - E[X])^2 \\ge \\epsilon^2\\big) \\le \\frac{E[(X - E[X])^2]}{\\epsilon^2} = \\mathbf{\\frac{V(X)}{\\epsilon^2}} \\quad \\blacksquare $$`
                     }
                 ];
+            } else if (cKey === 'oyun_teorisi') {
+                return [
+                    {
+                        title: "İspat 1 : Eşleşen Paralar Oyununda Saf Strateji NE Yokluğu (Örnek 9)",
+                        stmt: "Sıfır toplamlı Eşleşen Paralar oyununda ($u_1(\\text{Y,Y})=-1, u_1(\\text{Y,T})=1, u_1(\\text{T,Y})=1, u_1(\\text{T,T})=-1$) saf stratejilerle Nash Dengesi yoktur.",
+                        proof: `Dört olası saf strateji profilinin her birinde en az bir oyuncunun tek taraflı sapma güdüsü olduğunu gösterelim:<br>
+• <strong>(Yazı, Yazı) $\\to (-1, 1)$ :</strong> Oyuncu 1 tek başına Tura seçerse $u_1(\\text{T, Y}) = 1 > -1 = u_1(\\text{Y, Y})$ $\\implies$ NE değil.<br>
+• <strong>(Yazı, Tura) $\\to (1, -1)$ :</strong> Oyuncu 2 tek başına Yazı seçerse $u_2(\\text{Y, Y}) = 1 > -1 = u_2(\\text{Y, T})$ $\\implies$ NE değil.<br>
+• <strong>(Tura, Yazı) $\\to (1, -1)$ :</strong> Oyuncu 2 tek başına Tura seçerse $u_2(\\text{T, T}) = 1 > -1 = u_2(\\text{T, Y})$ $\\implies$ NE değil.<br>
+• <strong>(Tura, Tura) $\\to (-1, 1)$ :</strong> Oyuncu 1 tek başına Yazı seçerse $u_1(\\text{Y, T}) = 1 > -1 = u_1(\\text{T, T})$ $\\implies$ NE değil.<br>
+Hiçbir saf profil $u_i(s_i^*, s_{-i}^*) \\ge u_i(s_i, s_{-i}^*)$ şartını sağlamadığından saf stratejilerde NE yoktur. $\\blacksquare$`
+                    },
+                    {
+                        title: "İspat 2 : Kayıtsızlık İlkesinin Türetimi (Karma Strateji Beklenen Faydası)",
+                        stmt: "$2 \\times 2$ oyunda Oyuncu 1'in karma stratejisi $p^* \\in (0,1)$ ancak ve ancak Oyuncu 2'nin iki saf stratejisinin beklenen getirisi eşitse Nash Dengesi olabilir.",
+                        proof: `Oyuncu 1'in toplam beklenen faydasını $p$ parantezine alarak yazalım:
+$$ E[u_1(p, q)] = p \\cdot E[u_1(s_{11}, q)] + (1-p) \\cdot E[u_1(s_{12}, q)] = E[u_1(s_{12}, q)] + p\\Big(E[u_1(s_{11}, q)] - E[u_1(s_{12}, q)]\\Big) $$
+• Eğer $E[u_1(s_{11}, q)] > E[u_1(s_{12}, q)]$ ise $p$ katsayısı pozitiftir $\\implies$ tek optimum $p = 1$ (saf strateji!).<br>
+• Eğer $E[u_1(s_{11}, q)] < E[u_1(s_{12}, q)]$ ise $p$ katsayısı negatiftir $\\implies$ tek optimum $p = 0$ (saf strateji!).<br>
+• Dolayısıyla Oyuncu 1'in $0 < p < 1$ karma stratejisini seçebilmesi için <strong>mutlaka $E[u_1(s_{11}, q)] = E[u_1(s_{12}, q)]$</strong> olmalıdır! Aynı mantıkla Oyuncu 2'nin $0 < q < 1$ oynaması için $p^*$ değeri $E[u_2(p^*, s_{21})] = E[u_2(p^*, s_{22})]$ eşitliğini sağlamalıdır. $\\blacksquare$`
+                    },
+                    {
+                        title: "İspat 3 : Simetrik Cournot–Nash Dengesi ve Pareto Etkinsizlik ($P^* > c$)",
+                        stmt: "$P(Q) = a - b(q_1 + q_2)$ ve $C_i(q_i) = c q_i$ ($c < a, b > 0$) için $q^* = \\frac{a-c}{3b}$, $P^* = \\frac{a+2c}{3} > c$ ve $\\pi^* = \\frac{(a-c)^2}{9b}$'dir.",
+                        proof: `Firma 1'in kâr fonksiyonu $\\pi_1(q_1, q_2) = q_1(a - c - bq_1 - bq_2)$'dir. Birinci derece koşul:
+$$ \\frac{\\partial \\pi_1}{\\partial q_1} = a - c - 2bq_1 - bq_2 = 0 \\implies R_1(q_2) = \\frac{1}{2b}(a - c - bq_2) $$
+Simetriden $q_1^* = q_2^* = q^*$ konursa: $2bq^* = a - c - bq^* \\implies 3bq^* = a - c \\implies \\mathbf{q^* = \\frac{a-c}{3b}}$.<br>
+Fiyat: $P^* = a - 2bq^* = a - \\frac{2}{3}(a-c) = \\mathbf{\\frac{a + 2c}{3}} = c + \\frac{a-c}{3} = \\mathbf{c + bq^*}$.<br>
+Kâr: $\\pi^* = (P^* - c)q^* = (bq^*)q^* = b\\left(\\frac{a-c}{3b}\\right)^2 = \\mathbf{\\frac{(a-c)^2}{9b}}$.<br>
+Pozitif üretimde ($q^* > 0, b > 0$) $\\mathbf{P^* = c + bq^* > c}$ (fiyat $>$ marjinal maliyet) olduğundan Cournot dengesi Pareto-etkin değildir. $\\blacksquare$`
+                    },
+                    {
+                        title: "İspat 4 : Asimetrik Cournot Dengesi ($c_1 \\neq c_2$) Genel Çözümü",
+                        stmt: "$C_1(q_1)=c_1 q_1$ ve $C_2(q_2)=c_2 q_2$ için $q_1^* = \\frac{a - 2c_1 + c_2}{3b}$ ve $q_2^* = \\frac{a - 2c_2 + c_1}{3b}$'dir.",
+                        proof: `Birinci derece koşullardan iki tepki denklemi elde edilir:
+$$ 2bq_1^* + bq_2^* = a - c_1 \\qquad (1), \\qquad bq_1^* + 2bq_2^* = a - c_2 \\qquad (2) $$
+Denklem (1)'i $2$ ile çarpıp Denklem (2)'yi çıkaralım:
+$$ (4bq_1^* + 2bq_2^*) - (bq_1^* + 2bq_2^*) = 2(a - c_1) - (a - c_2) \\implies 3bq_1^* = a - 2c_1 + c_2 \\implies \\mathbf{q_1^* = \\frac{a - 2c_1 + c_2}{3b}} $$
+Simetrik olarak $1 \\leftrightarrow 2$ yer değiştirerek $\\mathbf{q_2^* = \\frac{a - 2c_2 + c_1}{3b}}$ bulunur. Dikkat: $c_1 < c_2 \\implies q_1^* - q_2^* = \\frac{c_2 - c_1}{b} > 0$, yani daha etkin firma daha fazla üretir! $\\blacksquare$`
+                    },
+                    {
+                        title: "İspat 5 : IEDS Sonucu Her Zaman Nash Dengesidir (NE $\\supset$ IEDS)",
+                        stmt: "Mutlak domine edilen stratejilerin iteratif eliminasyonu (IEDS) tek bir profil $s^*$ bırakırsa, $s^*$ oyunun tekil Nash Dengesidir.",
+                        proof: `Tersini (olmayana ergi) varsayalım: $s^*$ bir Nash Dengesi olmasın. O zaman bir $i$ oyuncusu için $u_i(s_i', s_{-i}^*) > u_i(s_i^*, s_{-i}^*)$ sağlayan bir $s_i' \\in S_i$ stratejisi vardır.<br>
+$s_i' \\neq s_i^*$ olduğuna göre $s_i'$ stratejisi IEDS'nin bir aşamasında elenmiş olmalıdır. $s_i'$ elendiği aşamada, o ana kadar elenmemiş tüm rakip profillerine (özellikle hiç elenmeyen $s_{-i}^*$'a!) karşı onu mutlak domine eden bir $s_i''$ stratejisi vardır: $u_i(s_i'', s_{-i}^*) > u_i(s_i', s_{-i}^*)$.<br>
+Eğer $s_i''$ de elendiyse onu domine eden başka bir strateji bulunur; strateji uzayı sonlu olduğundan bu artan zincir elenmeyen tek strateji olan $s_i^*$ ile bitmelidir: $u_i(s_i^*, s_{-i}^*) > \\dots > u_i(s_i', s_{-i}^*) > u_i(s_i^*, s_{-i}^*)$ — <strong>çelişki!</strong> Dolayısıyla $s^*$ kesinlikle tekil NE'dir. $\\blacksquare$`
+                    }
+                ];
             }
 
             // Default: mat204_grup — 8 Essential GSU Exam Theorem Proofs
@@ -1958,6 +2007,23 @@ Donc $f$ est injectif.<br>
                     { fr: "La fonction $f$ est positive, continue par morceaux sur $\\mathbb{R}$ et $\\int_{-\\infty}^{+\\infty} f(x)\\,dx = 1$ : c'est donc bien une densité de probabilité.", tr: "Olasılık yoğunluk fonksiyonu (densité) doğrulama kalıbı." },
                     { fr: "D'après le Théorème Central Limite, la variable centrée réduite $Z_n = \\frac{S_n - n\\mu}{\\sigma\\sqrt{n}}$ converge en loi vers la loi normale standard $\\mathcal{N}(0, 1)$.", tr: "Merkezi Limit Teoremi (TCL) ile Gauss yaklaşımı kalıbı." }
                 ];
+            } else if (cKey === 'oyun_teorisi') {
+                return [
+                    { fr: "Il s'agit d'un jeu statique (en une seule étape) à information complète, représenté sous forme normale $G = \\{S_1, S_2 ; u_1, u_2\\}$.", tr: "Oyunu tanımlama giriş cümlesi: Tam bilgili statik oyun ve normal form." },
+                    { fr: "Dans un jeu à information complète, les fonctions d'utilité de tous les joueurs sont de connaissance commune.", tr: "Tam bilgi ve ortak bilgi (connaissance commune) resmi tanımı." },
+                    { fr: "Pour le joueur 2, la stratégie « Droite » est strictement dominée par la stratégie « Milieu » car, quel que soit le choix du joueur 1, elle procure un gain strictement inférieur.", tr: "Mutlak domine edilen stratejiyi gerekçelendirme kalıbı (IEDS)." },
+                    { fr: "Par élimination itérative des stratégies strictement dominées (IEDS), on aboutit à l'équilibre unique (Haut, Milieu).", tr: "IEDS ile tekil dengeye ulaşma sonuç cümlesi." },
+                    { fr: "Aucune stratégie n'étant strictement dominée, l'IEDS ne permet pas de résoudre le jeu ; recherchons les équilibres de Nash.", tr: "IEDS tıkandığında Nash Dengesi'ne geçiş kalıbı." },
+                    { fr: "Un profil $s^* = (s_1^*, s_2^*)$ est un équilibre de Nash si pour tout $i$, $u_i(s_i^*, s_{-i}^*) \\ge u_i(s_i, s_{-i}^*)$ pour tout $s_i \\in S_i$.", tr: "Nash Dengesi'nin resmi matematiksel tanımı." },
+                    { fr: "Aucun joueur n'a intérêt à modifier seul sa stratégie étant donné le choix de l'autre joueur.", tr: "Nash Dengesi'nin sezgisel doğrulama cümlesi." },
+                    { fr: "Ce jeu à somme nulle n'admet aucun équilibre de Nash en stratégies pures ; recherchons un équilibre de Nash en stratégies mixtes.", tr: "Sıfır toplamlı oyunda saf NE yokluğu ve karma stratejiye geçiş." },
+                    { fr: "Le joueur 1 joue Haut avec la probabilité $p$ et Bas avec la probabilité $1-p$. Il choisit $p$ afin de rendre le joueur 2 indifférent entre Gauche et Droite.", tr: "Karma stratejide Kayıtsızlık İlkesi (Principe d'indifférence) kalıbı." },
+                    { fr: "Les gains espérés des deux actions doivent être égaux : $E[u_2(\\text{Gauche})] = E[u_2(\\text{Droite})]$.", tr: "Beklenen faydaların eşitlenmesi denklemi." },
+                    { fr: "L'équilibre de Nash obtenu n'est pas efficace au sens de Pareto : la coopération permettrait une amélioration au sens de Pareto, mais l'issue coopérative n'est pas un équilibre de Nash.", tr: "Mahkumlar Açmazı, Döviz Kuru ve Mali Genişleme Pareto analizi." },
+                    { fr: "Dans le modèle du duopole de Cournot, chaque firme maximise son profit $\\pi_i(q_1, q_2) = q_i(a - c_i - b(q_1 + q_2))$ en considérant la production de sa rivale comme donnée.", tr: "Cournot Duopolü kâr maksimizasyonu giriş cümlesi." },
+                    { fr: "La condition du premier ordre $\\frac{\\partial \\pi_1}{\\partial q_1} = a - c_1 - 2bq_1 - bq_2 = 0$ donne la fonction de réaction $R_1(q_2) = \\frac{1}{2b}(a - c_1 - bq_2)$.", tr: "Cournot 1. derece koşul ve tepki fonksiyonu türetimi." },
+                    { fr: "À l'équilibre de Cournot-Nash symétrique, $P^* = c + bq^* > c$ : le prix dépasse le coût marginal, l'issue n'est donc pas efficace au sens de Pareto.", tr: "Cournot dengesinin Pareto etkinsizliği sonuç cümlesi." }
+                ];
             }
 
             // Default: mat204_grup — 16 High-Yield French Exam Redaction Sentences
@@ -1985,6 +2051,7 @@ Donc $f$ est injectif.<br>
             if (cKey === 'mat201_seriler') return 'Seri Yakınsaklık & Kısmi Toplam';
             if (cKey === 'fiz101_fizik') return '3B Vektörel Analiz & Çarpım';
             if (cKey === 'mat206_olasilik') return 'Bayes Teoremi & Tanı Simülatörü';
+            if (cKey === 'oyun_teorisi') return '2×2 Nash & Cournot Çözücü';
             return 'Grup Teorisi & Bézout Laboratuvarı';
         }
 
@@ -2162,6 +2229,14 @@ Donc $f$ est injectif.<br>
                             { title: 'MAT206 Kapsamlı Ders Notları (Overleaf LaTeX)', desc: 'Bölüm 1–4 Olasılık Teorisi ders notları (.tex)', type: 'TEX', file: 'dersler/MAT206_Olasilik/Olasilik_Ders_Notlari.tex' },
                             { title: 'MAT206 Ders İzlencesi — Syllabus (Markdown)', desc: 'Haftalık müfredat ve modül içerikleri', type: 'MD', file: 'dersler/MAT206_Olasilik/Syllabus_MAT206.md' }
                         ]
+                    },
+                    'oyun_teorisi': {
+                        folder: 'dersler/OYUN_Oyun_Teorisi',
+                        items: [
+                            { title: 'Oyun Teorisi Mazeret Vizesi Master Özeti (Overleaf LaTeX)', desc: 'Tüm müfredat, ödemeler matrisleri, TikZ grafikleri ve banko sorular (.tex)', type: 'TEX', file: 'dersler/OYUN_Oyun_Teorisi/Oyun_Teorisi_Vize_Ozeti.tex' },
+                            { title: 'Oyun Teorisi Ders Notu r02 — Vizeye Kadar (Türkçe PDF)', desc: 'Bölüm 1–2.2: Temel Öğeler, IEDS, Saf/Karma NE, Makroekonomi & Cournot (21 Sayfa)', type: 'PDF', file: 'dersler/OYUN_Oyun_Teorisi/Oyun_Teorisi_Ders_Notu_TR.pdf' },
+                            { title: 'Notes de Cours : Théorie des Jeux — Jusqu\'à l\'examen partiel (Fransızca PDF)', desc: 'Chapitre 1–2.2: Forme normale, IEDS, EN pur/mixte, Dilemme du prisonnier & Cournot (21 Sayfa)', type: 'PDF', file: 'dersler/OYUN_Oyun_Teorisi/Notes_de_cours_Theorie_des_Jeux_FR.pdf' }
+                        ]
                     }
                 };
                 const resData = resourcesByCourse[activeCourseKey] || resourcesByCourse['mat204_grup'];
@@ -2299,6 +2374,85 @@ Donc $f$ est injectif.<br>
                         </div>
                     `;
                     setTimeout(runBayesCalculator, 100);
+                } else if (activeCourseKey === 'oyun_teorisi') {
+                    main.innerHTML = `
+                        <div class="content-header">
+                            <div>
+                                <div class="breadcrumbs">${c.code} > Sınav ve Çalışma Araçları > 2×2 Nash &amp; Cournot Çözücü</div>
+                                <h1 class="content-title">${window.ICONS ? window.ICONS.calculator : ""} Oyun Teorisi İnteraktif Laboratuvarı (2×2 Nash &amp; Cournot)</h1>
+                            </div>
+                        </div>
+
+                        <div class="academic-card" style="margin-bottom: 18px;">
+                            <h3 style="margin-bottom: 10px; color: var(--accent-blue);">1. 2×2 Stratejik Oyun Çözücü (IEDS, Saf NE &amp; Karma Strateji NE)</h3>
+                            <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 12px;">Hücrelere Oyuncu 1 (sol) ve Oyuncu 2 (sağ) getirilerini girerek anında Saf NE ve Karma Strateji ($p^*, q^*$) çözümünü görün:</p>
+                            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;">
+                                <button class="btn-stepper secondary" style="padding: 4px 10px; font-size: 0.78rem;" onclick="loadGamePreset('prisoner')">Mahkumlar Açmazı</button>
+                                <button class="btn-stepper secondary" style="padding: 4px 10px; font-size: 0.78rem;" onclick="loadGamePreset('hawk')">Şahin–Güvercin</button>
+                                <button class="btn-stepper secondary" style="padding: 4px 10px; font-size: 0.78rem;" onclick="loadGamePreset('battle')">Cinsiyetlerin Savaşı</button>
+                                <button class="btn-stepper secondary" style="padding: 4px 10px; font-size: 0.78rem;" onclick="loadGamePreset('pennies')">Eşleşen Paralar</button>
+                                <button class="btn-stepper secondary" style="padding: 4px 10px; font-size: 0.78rem;" onclick="loadGamePreset('ex10')">Örnek 10 (p=2/3, q=3/7)</button>
+                                <button class="btn-stepper secondary" style="padding: 4px 10px; font-size: 0.78rem;" onclick="loadGamePreset('ex11')">Örnek 11 (p=3/5, q=2/5)</button>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 520px; margin-bottom: 14px;">
+                                <div class="calc-box">
+                                    <strong>(Üst, Sol) : $(a_1, b_1)$</strong>
+                                    <div style="display: flex; gap: 6px; margin-top: 6px;">
+                                        <input type="number" id="gt-a11" value="3" step="any" style="width: 100%;" placeholder="u1">
+                                        <input type="number" id="gt-b11" value="2" step="any" style="width: 100%;" placeholder="u2">
+                                    </div>
+                                </div>
+                                <div class="calc-box">
+                                    <strong>(Üst, Sağ) : $(a_2, b_2)$</strong>
+                                    <div style="display: flex; gap: 6px; margin-top: 6px;">
+                                        <input type="number" id="gt-a12" value="0" step="any" style="width: 100%;" placeholder="u1">
+                                        <input type="number" id="gt-b12" value="0" step="any" style="width: 100%;" placeholder="u2">
+                                    </div>
+                                </div>
+                                <div class="calc-box">
+                                    <strong>(Alt, Sol) : $(a_3, b_3)$</strong>
+                                    <div style="display: flex; gap: 6px; margin-top: 6px;">
+                                        <input type="number" id="gt-a21" value="0" step="any" style="width: 100%;" placeholder="u1">
+                                        <input type="number" id="gt-b21" value="0" step="any" style="width: 100%;" placeholder="u2">
+                                    </div>
+                                </div>
+                                <div class="calc-box">
+                                    <strong>(Alt, Sağ) : $(a_4, b_4)$</strong>
+                                    <div style="display: flex; gap: 6px; margin-top: 6px;">
+                                        <input type="number" id="gt-a22" value="2" step="any" style="width: 100%;" placeholder="u1">
+                                        <input type="number" id="gt-b22" value="3" step="any" style="width: 100%;" placeholder="u2">
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="btn-stepper primary" onclick="runGameTheoryCalculator()">Saf &amp; Karma Nash Dengelerini Hesapla</button>
+                            <div id="gt-calc-result" class="exam-sheet" style="padding: 18px; display: none; margin-top: 14px;"></div>
+                        </div>
+
+                        <div class="academic-card">
+                            <h3 style="margin-bottom: 10px; color: var(--accent-blue);">2. Cournot Duopolü Çözücü ($P = a - b(q_1 + q_2)$, $C_i = c_i q_i$)</h3>
+                            <div class="calc-box" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px;">
+                                <div class="calc-input-wrapper">
+                                    <label>Talep Kesimi ($a$):</label>
+                                    <input type="number" id="cn-a" value="100" step="any">
+                                </div>
+                                <div class="calc-input-wrapper">
+                                    <label>Eğim ($b > 0$):</label>
+                                    <input type="number" id="cn-b" value="2" step="any">
+                                </div>
+                                <div class="calc-input-wrapper">
+                                    <label>Maliyet Firma 1 ($c_1$):</label>
+                                    <input type="number" id="cn-c1" value="10" step="any">
+                                </div>
+                                <div class="calc-input-wrapper">
+                                    <label>Maliyet Firma 2 ($c_2$):</label>
+                                    <input type="number" id="cn-c2" value="10" step="any">
+                                </div>
+                            </div>
+                            <button class="btn-stepper primary" style="margin-top: 14px;" onclick="runCournotCalculator()">Cournot–Nash Dengesini &amp; Tepki Fonksiyonlarını Hesapla</button>
+                            <div id="cn-calc-result" class="exam-sheet" style="padding: 18px; display: none; margin-top: 14px;"></div>
+                        </div>
+                    `;
+                    setTimeout(() => { runGameTheoryCalculator(); runCournotCalculator(); }, 100);
                 } else {
                     // Default: mat204_grup — 3-Tab Group Theory & Arithmetic Laboratory
                     main.innerHTML = `
@@ -2574,6 +2728,113 @@ Donc $f$ est injectif.<br>
                 renderMathInElement(out, { delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false });
             }
         }
+
+        function loadGamePreset(preset) {
+            const presets = {
+                prisoner: [-2, -2, -10, -1, -1, -10, -5, -5],
+                hawk: [3, 3, 1, 4, 4, 1, 0, 0],
+                battle: [2, 1, 0, 0, 0, 0, 1, 2],
+                pennies: [-1, 1, 1, -1, 1, -1, -1, 1],
+                ex10: [0, 1, 3, 0, 4, 0, 0, 2],
+                ex11: [3, 2, 0, 0, 0, 0, 2, 3]
+            };
+            const vals = presets[preset];
+            if (!vals) return;
+            const ids = ['gt-a11','gt-b11','gt-a12','gt-b12','gt-a21','gt-b21','gt-a22','gt-b22'];
+            ids.forEach((id, idx) => { const el = document.getElementById(id); if (el) el.value = vals[idx]; });
+            runGameTheoryCalculator();
+        }
+        window.loadGamePreset = loadGamePreset;
+
+        function runGameTheoryCalculator() {
+            const g = id => parseFloat(document.getElementById(id)?.value) || 0;
+            const a11 = g('gt-a11'), b11 = g('gt-b11'), a12 = g('gt-a12'), b12 = g('gt-b12');
+            const a21 = g('gt-a21'), b21 = g('gt-b21'), a22 = g('gt-a22'), b22 = g('gt-b22');
+            const out = document.getElementById('gt-calc-result');
+            if (!out) return;
+            out.style.display = 'block';
+
+            const pureNE = [];
+            if (a11 >= a21 && b11 >= b12) pureNE.push(`(Üst, Sol) $\\to (${a11}, ${b11})$`);
+            if (a12 >= a22 && b12 >= b11) pureNE.push(`(Üst, Sağ) $\\to (${a12}, ${b12})$`);
+            if (a21 >= a11 && b21 >= b22) pureNE.push(`(Alt, Sol) $\\to (${a21}, ${b21})$`);
+            if (a22 >= a12 && b22 >= b21) pureNE.push(`(Alt, Sağ) $\\to (${a22}, ${b22})$`);
+
+            const domNotes = [];
+            if (a11 > a21 && a12 > a22) domNotes.push('Oyuncu 1 için <strong>Üst</strong>, Alt\'ı mutlak domine eder.');
+            if (a21 > a11 && a22 > a12) domNotes.push('Oyuncu 1 için <strong>Alt</strong>, Üst\'ü mutlak domine eder.');
+            if (b11 > b12 && b21 > b22) domNotes.push('Oyuncu 2 için <strong>Sol</strong>, Sağ\'ı mutlak domine eder.');
+            if (b12 > b11 && b22 > b21) domNotes.push('Oyuncu 2 için <strong>Sağ</strong>, Sol\'u mutlak domine eder.');
+
+            // Mixed strategy indifference:
+            // P2 indifferent: p*b11 + (1-p)*b21 = p*b12 + (1-p)*b22 => p*(b11 - b21 - b12 + b22) = b22 - b21
+            const denP = (b11 - b21 - b12 + b22);
+            const numP = (b22 - b21);
+            // P1 indifferent: q*a11 + (1-q)*a12 = q*a21 + (1-q)*a22 => q*(a11 - a12 - a21 + a22) = a22 - a12
+            const denQ = (a11 - a12 - a21 + a22);
+            const numQ = (a22 - a12);
+
+            let mixedHTML = '<p>İç (tam karma) strateji Nash dengesi yoktur ($0 < p^*, q^* < 1$ sağlanmıyor).</p>';
+            if (denP !== 0 && denQ !== 0) {
+                const p = numP / denP;
+                const q = numQ / denQ;
+                if (p > 0 && p < 1 && q > 0 && q < 1) {
+                    const eu1 = q * a11 + (1 - q) * a12;
+                    const eu2 = p * b11 + (1 - p) * b21;
+                    mixedHTML = `
+                        <div class="math-callout">
+                            <p><strong>Kayıtsızlık Denklemleri:</strong></p>
+                            $$E[u_2(\\text{Sol})] = E[u_2(\\text{Sağ})] \\implies p^* = \\frac{${numP}}{${denP}} = \\mathbf{${p.toFixed(4)}}$$
+                            $$E[u_1(\\text{Üst})] = E[u_1(\\text{Alt})] \\implies q^* = \\frac{${numQ}}{${denQ}} = \\mathbf{${q.toFixed(4)}}$$
+                            <p><strong>Beklenen Dengedeki Getiriler:</strong> $E[u_1] = \\mathbf{${eu1.toFixed(3)}}$, &nbsp; $E[u_2] = \\mathbf{${eu2.toFixed(3)}}$.</p>
+                        </div>
+                    `;
+                }
+            }
+
+            out.innerHTML = `
+                <p><strong>Mutlak Baskınlık (IEDS) Kontrolü:</strong> ${domNotes.length ? domNotes.join(' ') : 'Mutlak domine edilen strateji yoktur.'}</p>
+                <p style="margin-top: 8px;"><strong>Saf Strateji Nash Dengeleri (${pureNE.length} adet):</strong> ${pureNE.length ? pureNE.join(' &nbsp;|&nbsp; ') : '<span style="color: var(--accent-rose); font-weight: 700;">Saf strateji NE yoktur!</span>'}</p>
+                <div style="margin-top: 10px;"><strong>Karma Strateji Nash Dengesi:</strong> ${mixedHTML}</div>
+            `;
+            if (typeof renderMathInElement !== 'undefined') {
+                renderMathInElement(out, { delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false });
+            }
+        }
+        window.runGameTheoryCalculator = runGameTheoryCalculator;
+
+        function runCournotCalculator() {
+            const a = parseFloat(document.getElementById('cn-a')?.value) || 100;
+            const b = parseFloat(document.getElementById('cn-b')?.value) || 2;
+            const c1 = parseFloat(document.getElementById('cn-c1')?.value) || 10;
+            const c2 = parseFloat(document.getElementById('cn-c2')?.value) || 10;
+            const out = document.getElementById('cn-calc-result');
+            if (!out) return;
+            out.style.display = 'block';
+            if (b <= 0) { out.innerHTML = '<p style="color:#ef4444;">Hata: Talep eğimi $b > 0$ olmalıdır.</p>'; return; }
+
+            const q1 = (a - 2 * c1 + c2) / (3 * b);
+            const q2 = (a - 2 * c2 + c1) / (3 * b);
+            const Q = q1 + q2;
+            const P = a - b * Q;
+            const pi1 = (P - c1) * q1;
+            const pi2 = (P - c2) * q2;
+
+            out.innerHTML = `
+                <div class="math-callout">
+                    <p><strong>Tepki (Reaksiyon) Fonksiyonları:</strong></p>
+                    $$R_1(q_2) = \\frac{${a - c1} - ${b}q_2}{${2 * b}} = ${((a - c1)/(2*b)).toFixed(2)} - 0.5\\,q_2, \\qquad R_2(q_1) = \\frac{${a - c2} - ${b}q_1}{${2 * b}} = ${((a - c2)/(2*b)).toFixed(2)} - 0.5\\,q_1$$
+                    <p><strong>Cournot–Nash Dengesi:</strong></p>
+                    $$q_1^* = \\mathbf{${q1.toFixed(3)}}, \\quad q_2^* = \\mathbf{${q2.toFixed(3)}}, \\quad Q^* = \\mathbf{${Q.toFixed(3)}}$$
+                    $$P^* = \\mathbf{${P.toFixed(3)}}, \\quad \\pi_1^* = \\mathbf{${pi1.toFixed(2)}}, \\quad \\pi_2^* = \\mathbf{${pi2.toFixed(2)}}$$
+                </div>
+                <p style="font-size: 0.88rem; color: var(--text-secondary); margin-top: 8px;">Strateji uzayı: $S_i = [0, \\; ${(a/b).toFixed(2)}]$. $P^* = ${P.toFixed(2)} > \\max(c_1, c_2)$ olduğundan sonuç <strong>Pareto-etkin değildir</strong>.</p>
+            `;
+            if (typeof renderMathInElement !== 'undefined') {
+                renderMathInElement(out, { delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false });
+            }
+        }
+        window.runCournotCalculator = runCournotCalculator;
 
         // ================= MAT204 GROUP THEORY LABORATORY FUNCTIONS =================
         function switchMat204LabTab(tabName) {
@@ -3727,6 +3988,51 @@ Donc $f$ est injectif.<br>
                         rightDesc: "İkişerli bağımsızlık (indépendance deux à deux) **mutlak bağımsızlığı gerektirmez**! Mutlak bağımsızlık için 4. şart olan $P(A \cap B \cap C) = P(A)P(B)P(C)$ mutlaka ayrıca gösterilmelidir (Bernstein karşı-örneği)."
                     }
                 ];
+            } else if (activeCourseKey === 'oyun_teorisi') {
+                traps = [
+                    {
+                        title: "1. Karma Stratejide Yanlış Oyuncunun Getirilerini Eşitlemek (En Büyük Tuzak!)",
+                        wrongText: `<span class="badge-pitfall-wrong">${window.ICONS ? window.ICONS.x : ""} Hatalı Yaklaşım (-15 Puan):</span>`,
+                        wrongDesc: "Oyuncu 1'in olasılığı $p$'yi bulmak için Oyuncu 1'in kendi satırlarını eşitlemek.",
+                        rightText: `<span class="badge-pitfall-right">${window.ICONS ? window.ICONS.check : ""} Doğru Matematiksel İfade (Tam Puan):</span>`,
+                        rightDesc: "<strong>ÇAPRAZ KURAL:</strong> $p^*$ olasılığı <strong>Oyuncu 2'yi</strong> (Sol vs Sağ) kayıtsız bırakmak için seçilir: $E[u_2(\\text{Sol})] = E[u_2(\\text{Sağ})]$. Benzer şekilde $q^*$ olasılığı <strong>Oyuncu 1'i</strong> (Yukarı vs Aşağı) kayıtsız bırakır!"
+                    },
+                    {
+                        title: "2. Matriste Satır ve Sütun Oyuncularının Getirilerini Karıştırmak",
+                        wrongText: `<span class="badge-pitfall-wrong">${window.ICONS ? window.ICONS.x : ""} Hatalı Yaklaşım (-10 Puan):</span>`,
+                        wrongDesc: "Oyuncu 1 (satır) için en iyi cevabı ararken satır boyunca yatay kıyaslama yapmak.",
+                        rightText: `<span class="badge-pitfall-right">${window.ICONS ? window.ICONS.check : ""} Doğru Matematiksel İfade (Tam Puan):</span>`,
+                        rightDesc: "Oyuncu 1'in seçimi satırları değiştirir $\\implies$ <strong>Sütunu sabit tutup yukarı–aşağı 1. sayıları</strong> kıyasla! Oyuncu 2'nin seçimi sütunları değiştirir $\\implies$ <strong>Satırı sabit tutup sol–sağ 2. sayıları</strong> kıyasla!"
+                    },
+                    {
+                        title: "3. Eşitlik (=) Varken 'Mutlak Domine Ediliyor' Demek (Örnek 5 Tuzağı)",
+                        wrongText: `<span class="badge-pitfall-wrong">${window.ICONS ? window.ICONS.x : ""} Hatalı Yaklaşım (-8 Puan):</span>`,
+                        wrongDesc: "Orta $(2, 1)$ ile Sağ $(1, 1)$ kıyaslanırken $2 > 1$ ve $1 \\ge 1$ olduğu için 'Sağ mutlak domine edilir' deyip IEDS ile silmek.",
+                        rightText: `<span class="badge-pitfall-right">${window.ICONS ? window.ICONS.check : ""} Doğru Matematiksel İfade (Tam Puan):</span>`,
+                        rightDesc: "Mutlak (strictement) baskınlık için her rakip stratejisinde <strong>kesin büyüklük ($>$)</strong> şarttır! $1 = 1$ eşitliği varsa bu yalnızca zayıf baskınlıktır; mutlak IEDS durur ve Nash Dengesi'ne geçilir."
+                    },
+                    {
+                        title: "4. Tam Bilgi (Complète) ile Mükemmel Bilgiyi (Parfaite) Karıştırmak",
+                        wrongText: `<span class="badge-pitfall-wrong">${window.ICONS ? window.ICONS.x : ""} Hatalı Yaklaşım (-8 Puan):</span>`,
+                        wrongDesc: "Mahkumlar Açmazı veya Eşleşen Paralar için 'mükemmel bilgili oyundur' yazmak.",
+                        rightText: `<span class="badge-pitfall-right">${window.ICONS ? window.ICONS.check : ""} Doğru Matematiksel İfade (Tam Puan):</span>`,
+                        rightDesc: "<strong>Tam bilgi (complète)</strong> = herkesin fayda fonksiyonlarının bilinmesi. <strong>Mükemmel bilgi (parfaite)</strong> = geçmiş hamlelerin bilinmesi. Eşzamanlı statik oyunlar <em>tam bilgilidir</em> ama <em>mükemmel bilgili değildir</em>!"
+                    },
+                    {
+                        title: "5. Asimetrik Cournot'da (c₁ ≠ c₂) Simetrik Formül Kullanmak",
+                        wrongText: `<span class="badge-pitfall-wrong">${window.ICONS ? window.ICONS.x : ""} Hatalı Yaklaşım (-12 Puan):</span>`,
+                        wrongDesc: "$c_1 \\neq c_2$ verilmesine rağmen $q_1^* = q_2^* = \\frac{a-c}{3b}$ yazmak.",
+                        rightText: `<span class="badge-pitfall-right">${window.ICONS ? window.ICONS.check : ""} Doğru Matematiksel İfade (Tam Puan):</span>`,
+                        rightDesc: "$q^* = \\frac{a-c}{3b}$ yalnızca $c_1 = c_2 = c$ ise geçerlidir! Farklı maliyetlerde mutlaka iki ayrı tepki fonksiyonu $R_1(q_2)$ ve $R_2(q_1)$ kurulup ortak çözülür: $q_1^* = \\frac{a - 2c_1 + c_2}{3b}$, $q_2^* = \\frac{a - 2c_2 + c_1}{3b}$."
+                    },
+                    {
+                        title: "6. Mahkumlar Açmazı'nda Pareto-Etkin Hücreyi Nash Dengesi Sanmak",
+                        wrongText: `<span class="badge-pitfall-wrong">${window.ICONS ? window.ICONS.x : ""} Hatalı Yaklaşım (-10 Puan):</span>`,
+                        wrongDesc: "Döviz kuru oyununda $(10, 10)$ veya Mahkumlar Açmazı'nda $(-2, -2)$ daha iyi olduğu için 'Nash Dengesidir' demek.",
+                        rightText: `<span class="badge-pitfall-right">${window.ICONS ? window.ICONS.check : ""} Doğru Matematiksel İfade (Tam Puan):</span>`,
+                        rightDesc: "Nash Dengesi 'en iyi toplam sonuç' değil, <strong>tek taraflı sapma güdüsünün olmadığı kararlı durumdur</strong>! İşbirlikçi sonuç Pareto-iyidir ama Nash Dengesi DEĞİLDİR."
+                    }
+                ];
             } else {
                 // Default: mat204_grup
                 traps = [
@@ -3867,6 +4173,13 @@ Donc $f$ est injectif.<br>
                     { num: 3, points: 20, topic: 'Tam Olasılık & Bayes Teoremi (Dépistage & Usine)', ex: q3, rubric: '+6 Puan: Système complet d\'événements tanımı, +8 Puan: Payda toplam olasılık hesabı, +6 Puan: Bayes a posteriori sonucu.' },
                     { num: 4, points: 20, topic: 'Bağımsız Denemeler, Pascal & Ruine du Joueur', ex: q4, rubric: '+6 Puan: İlk atışa göre koşullandırma ve rekürans, +8 Puan: İndüksiyon veya fark denklemi çözümü, +6 Puan: Tam çözüm.' },
                     { num: 5, points: 20, topic: 'Rastgele Değişkenler, Dağılım Fonksiyonu & Gauss', ex: q5, rubric: '+6 Puan: Dağılım fonksiyonu $F(x)$ tanımı ve integrali, +8 Puan: Değişken dönüşümü ara adımları, +6 Puan: Yoğunluk/olasılık hesabı.' }
+                ];
+            } else if (activeCourseKey === 'oyun_teorisi') {
+                return [
+                    { num: 1, points: 20, topic: 'Oyun Sınıflandırması, Normal Form & 4 Denge Tablosu', ex: mods['oyun_mod1']?.exercises[1], rubric: '+8 Puan: Tam vs Mükemmel bilgi ayrımı, +12 Puan: 4\'lü Bilgi–Zaman–Denge tablosu eksiksiz.' },
+                    { num: 2, points: 25, topic: 'IEDS & Saf Strateji Nash Dengesi Analizi', ex: mods['oyun_mod2']?.exercises[1], rubric: '+8 Puan: Mutlak baskınlık gerekçesi (her satır/sütun kıyaslaması), +10 Puan: İteratif eleme sırası, +7 Puan: Nihai denge ve doğrulama.' },
+                    { num: 3, points: 25, topic: 'Karma Strateji NE & En İyi Cevap Fonksiyonu Grafiği', ex: mods['oyun_mod4']?.exercises[2], rubric: '+6 Puan: Saf NE tespiti, +12 Puan: Kayıtsızlık denklemleri ($p^*, q^*$) ve $BR_1, BR_2$, +7 Puan: Grafikte 3 kesişim noktasının gösterimi.' },
+                    { num: 4, points: 30, topic: 'Cournot Duopol Modeli (Tepki Fonksiyonları, Denge & Pareto)', ex: mods['oyun_mod5']?.exercises[2], rubric: '+8 Puan: Kâr fonksiyonu ve strateji uzayı, +10 Puan: Kısmi türevle $R_1, R_2$, +7 Puan: $(q^*, P^*, \\pi^*)$ hesabı, +5 Puan: Kartel / Pareto etkinsizlik yorumu.' }
                 ];
             }
 
@@ -4169,6 +4482,72 @@ Donc $f$ est injectif.<br>
                             badge: "1 Soru",
                             questions: [
                                 { idKey: "esp101_c4_ex1", title: "Soru : ¿Por qué estudias español? (Por vs Para)", desc: "Estudio español por mi trabajo / para viajar.", tip: "Para + mastar fiil amaç belirtir!" }
+                            ]
+                        }
+                    ]
+                };
+            }
+
+            if (courseKey === 'oyun_teorisi') {
+                return {
+                    courseCode: "OYUN",
+                    title: "🚀 OYUN Mazeret Vizesi Hızlı Çalışma Rotası (Speed-Run • 90 Dakika)",
+                    accentColor: "#06b6d4",
+                    introTitle: "Yarınki Oyun Teorisi Vizesi İçin 5 Aşamada Tam Hazırlık Planı",
+                    introDesc: "21 sayfalık vize müfredatının <strong>%100'ünü</strong> kapsayan en yüksek puanlı 8 arketip soru! Aşağıdaki sırayla ilerlersen hem kavramsal/sözel sorulardan hem matris (IEDS, Saf NE, Karma NE) sorularından hem de Cournot Duopolü türev sorularından eksiksiz tam puan alırsın.",
+                    steps: [
+                        {
+                            stage: "1. Aşama (10 Dk)",
+                            tdName: "Modül 1 — Temel Öğeler, Normal Form & 4'lü Bilgi–Zaman Tablosu",
+                            modKey: "oyun_mod1",
+                            goal: "Sınavın sözel garanti puanı: Tam vs Mükemmel bilgi farkı ve 4 denge kavramı tablosunu ezberle.",
+                            badge: "1 Soru",
+                            questions: [
+                                { idKey: "oyun_m1_ex2", title: "Soru : Tam vs Mükemmel Bilgi & 4 Denge Kavramı Tablosu", desc: "Complète vs Parfaite ayrımı + Nash / SPE / Bayes / Mükemmel Bayes tablosu.", tip: "Eşzamanlı oyunlar tam bilgilidir ama mükemmel bilgili DEĞİLDİR!" }
+                            ]
+                        },
+                        {
+                            stage: "2. Aşama (15 Dk)",
+                            tdName: "Modül 2 — Mahkumlar Açmazı & İteratif Eliminasyon (IEDS)",
+                            modKey: "oyun_mod2",
+                            goal: "Mutlak domine edilen stratejiyi bulma, satır/sütun eleme ve IEDS'nin tıkandığı noktayı bilme.",
+                            badge: "2 Soru",
+                            questions: [
+                                { idKey: "oyun_m2_ex2", title: "Örnek 2 : 2×3 Matriste Adım Adım IEDS", desc: "Sağ elenir → Aşağı elenir → Sol elenir → Tekil Denge (Yukarı, Orta).", tip: "Mutlak baskınlıkta TÜM rakip stratejilerinde kesin '>' şarttır!" },
+                                { idKey: "oyun_m2_ex3", title: "Örnek 4 & 5 : IEDS Neden Tıkanır? (Mutlak vs Zayıf Baskınlık)", desc: "Sağ-alt (2,1) iken 1=1 eşitliğinden dolayı mutlak IEDS durur.", tip: "IEDS tıkandığı anda Nash Dengesi'ne geç!" }
+                            ]
+                        },
+                        {
+                            stage: "3. Aşama (15 Dk)",
+                            tdName: "Modül 3 — Saf Strateji Nash Dengesi (Altını Çizme Yöntemi)",
+                            modKey: "oyun_mod3",
+                            goal: "15 saniyede herhangi bir matristeki 0, 1 veya çoklu Saf NE'yi hatasız bul.",
+                            badge: "2 Soru",
+                            questions: [
+                                { idKey: "oyun_m3_ex2", title: "Örnek 4 & 7 : IEDS'nin Çözemediği Oyunlarda Saf NE", desc: "Altını çizme yöntemiyle tekil NE (Yukarı, Orta) bulma.", tip: "1. sayılar için sütunu, 2. sayılar için satırı sabit tut!" },
+                                { idKey: "oyun_m3_ex4", title: "Örnek 9 : Eşleşen Paralar & Saf NE Yokluğu İspatı", desc: "4 profilin tek tek elenmesi + zihin okuma sorusu.", tip: "Saf NE yoksa mutlaka Karma Strateji'ye geç!" }
+                            ]
+                        },
+                        {
+                            stage: "4. Aşama (25 Dk)",
+                            tdName: "Modül 4 — Karma Strateji NE (Kayıtsızlık İlkesi) & BR Grafikleri",
+                            modKey: "oyun_mod4",
+                            goal: "Sınavın en çok puan getiren hesap kısmı! Çapraz kayıtsızlık ilkesi ve grafik çizimi.",
+                            badge: "2 Soru",
+                            questions: [
+                                { idKey: "oyun_m4_ex2", title: "Örnek 10 : Asimetrik 2×2 Karma NE (p = 2/3, q = 3/7)", desc: "p için J2'yi, q için J1'i kayıtsız bırakma pratiği.", tip: "ÇAPRAZ KURAL: p* için J2'nin sütunlarını, q* için J1'in satırlarını eşitle!" },
+                                { idKey: "oyun_m4_ex3", title: "Örnek 11 : 2 Saf NE + 1 Karma NE (3/5, 2/5) & Grafik", desc: "BR₁(q) ve BR₂(p) basamak grafiklerinin 3 kesişimi.", tip: "Grafikte köşelerdeki (0,0) ve (1,1) saf NE, ortadaki (3/5, 2/5) karma NE'dir!" }
+                            ]
+                        },
+                        {
+                            stage: "5. Aşama (25 Dk)",
+                            tdName: "Modül 5 — Makroekonomi Açmazları & Cournot Duopol Modeli",
+                            modKey: "oyun_mod5",
+                            goal: "Bölüm 2.2 garanti sınav sorusu! Kâr türevi, tepki fonksiyonları, simetrik/asimetrik Cournot ve Pareto etkinsizlik.",
+                            badge: "2 Soru",
+                            questions: [
+                                { idKey: "oyun_m5_ex3", title: "Sayısal Vize Sorusu : Simetrik Cournot vs Kartel", desc: "P = 100 - 2Q, c = 10 için R₁, R₂, q*, P*, π* ve kartel bozma.", tip: "q* = (a-c)/(3b), P* = (a+2c)/3 = c + bq* > c (Pareto etkin değil!)." },
+                                { idKey: "oyun_m5_ex4", title: "Sayısal Vize Sorusu : Asimetrik Cournot (c₁ ≠ c₂)", desc: "Farklı maliyetlerde iki denklemi yerine koyarak çözme.", tip: "c₁ < c₂ ise Firma 1 daha etkindir ve daha fazla üretir: q₁* = (a-2c₁+c₂)/(3b)." }
                             ]
                         }
                     ]

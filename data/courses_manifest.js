@@ -238,5 +238,48 @@ window.COURSES_MANIFEST = {
     ],
     "totalExercises": 9,
     "instructor": "Aula Internacional Plus 1 (Sayfa 1-46 & Workbook)"
+  },
+  "oyun_teorisi": {
+    "code": "OYUN",
+    "title": "Oyun Teorisi (Théorie des Jeux)",
+    "faculty": "Ekonomi & Matematik",
+    "icon": "courseOyun",
+    "color": "#06b6d4",
+    "dataUrl": "data/courses/oyun_teorisi.json",
+    "jsUrl": "data/courses/oyun_teorisi.js",
+    "moduleList": [
+      {
+        "id": "oyun_mod1",
+        "title": "Modül 1: Oyun Teorisine Giriş, Temel Öğeler & Oyun Tipleri",
+        "shortTitle": "1. Giriş, Öğeler & Sınıflandırma",
+        "exerciseCount": 3
+      },
+      {
+        "id": "oyun_mod2",
+        "title": "Modül 2: Domine Edilen Stratejiler & İteratif Eliminasyon (IEDS)",
+        "shortTitle": "2. Baskın Strateji & IEDS",
+        "exerciseCount": 4
+      },
+      {
+        "id": "oyun_mod3",
+        "title": "Modül 3: Saf Strateji Nash Dengesi (Équilibre de Nash en Stratégies Pures)",
+        "shortTitle": "3. Saf Strateji Nash Dengesi",
+        "exerciseCount": 5
+      },
+      {
+        "id": "oyun_mod4",
+        "title": "Modül 4: Karma Stratejiler (Stratégies Mixtes) & En İyi Cevap Grafikleri",
+        "shortTitle": "4. Karma Strateji & Grafikler",
+        "exerciseCount": 5
+      },
+      {
+        "id": "oyun_mod5",
+        "title": "Modül 5: Mahkumlar Açmazı Ekonomi Uygulamaları & Cournot Duopolü",
+        "shortTitle": "5. Ekonomi & Cournot Duopolü",
+        "exerciseCount": 5
+      }
+    ],
+    "totalExercises": 22,
+    "instructor": "Vize Müfredatı (TR & FR Ders Notları)"
   }
 };
