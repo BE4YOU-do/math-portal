@@ -4,6 +4,8 @@
     --bg-canvas: #f8f6f0;
     --bg-sidebar: #f0ece1;
     --bg-card: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-surface-elevated: #f8fafc;
     --bg-paper: #faf8f5;
     --border-subtle: #e2dcd0;
     --border-active: #2563eb;
@@ -30,6 +32,8 @@
     --bg-canvas: #090d16;
     --bg-sidebar: #0f1422;
     --bg-card: #141c2e;
+    --bg-surface: #141c2e;
+    --bg-surface-elevated: #1e293b;
     --bg-paper: #0c1220;
     --border-subtle: #1e293b;
     --border-active: #3b82f6;
@@ -600,6 +604,68 @@
             font-size: 1.02rem;
             line-height: 1.75;
             color: var(--text-main);
+        }
+
+        /* Clean List & Paragraph Alignment Inside Academic Boxes (Fixes * { padding: 0 } reset overflow) */
+        .theory-box-body ol,
+        .theory-box-body ul,
+        .theory-page-block ol,
+        .theory-page-block ul,
+        .theory-section ol,
+        .theory-section ul,
+        .exam-conclusion ol,
+        .exam-conclusion ul,
+        .exam-sheet-body ol,
+        .exam-sheet-body ul,
+        .step-content ol,
+        .step-content ul,
+        .question-statement ol,
+        .question-statement ul,
+        .modal-body ol,
+        .modal-body ul {
+            padding-left: 1.65rem;
+            margin: 8px 0 10px;
+        }
+
+        .theory-box-body li,
+        .theory-page-block li,
+        .theory-section li,
+        .exam-conclusion li,
+        .exam-sheet-body li,
+        .step-content li,
+        .question-statement li,
+        .modal-body li {
+            margin-bottom: 7px;
+            padding-left: 2px;
+        }
+
+        .theory-box-body li > ul,
+        .theory-box-body li > ol,
+        .theory-page-block li > ul,
+        .theory-page-block li > ol {
+            margin-top: 6px;
+            margin-bottom: 4px;
+            padding-left: 1.45rem;
+        }
+
+        .theory-box-body p,
+        .theory-page-block > p,
+        .theory-section > p {
+            margin-bottom: 10px;
+        }
+
+        .theory-box-body p:last-child,
+        .theory-box-body ul:last-child,
+        .theory-box-body ol:last-child,
+        .theory-box-body li:last-child {
+            margin-bottom: 0;
+        }
+
+        .katex-display {
+            overflow-x: auto;
+            overflow-y: hidden;
+            padding: 4px 0;
+            max-width: 100%;
         }
 
         .theory-intuition {
@@ -2971,4 +3037,391 @@
 @keyframes fadeInBubble {
     from { opacity: 0; transform: translateY(6px); }
     to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= INF354 GAME THEORY INTERACTIVE ARENAS ================= */
+.gt-arena {
+    margin: 22px 0 8px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    background: var(--bg-card);
+    border: 1.5px solid rgba(6, 182, 212, 0.35);
+    box-shadow: 0 4px 18px rgba(6, 182, 212, 0.08);
+}
+
+.gt-arena-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.gt-arena-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gt-score-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 5px 13px;
+    border-radius: 999px;
+    box-shadow: 0 2px 10px rgba(8, 145, 178, 0.28);
+    transition: transform 0.2s ease;
+}
+
+.gt-score-pill.gt-pulse {
+    transform: scale(1.12);
+}
+
+.gt-arena-desc {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+    line-height: 1.55;
+}
+
+/* Matching Board */
+.gt-match-board {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.gt-match-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.gt-match-col-hdr {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 2px;
+}
+
+.gt-tile {
+    background: var(--bg-surface-elevated);
+    border: 1.5px solid var(--border-subtle);
+    color: var(--text-main);
+    padding: 11px 12px;
+    border-radius: 9px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.gt-tile:hover:not(.matched) {
+    border-color: #06b6d4;
+    transform: translateY(-1px);
+}
+
+.gt-tile.selected {
+    border-color: #0284c7;
+    background: rgba(2, 132, 199, 0.14);
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.18);
+}
+
+.gt-tile.matched {
+    border-color: #10b981;
+    background: rgba(16, 185, 129, 0.14);
+    color: var(--accent-emerald);
+    cursor: default;
+    opacity: 0.88;
+}
+
+.gt-tile.shake-wrong {
+    animation: tileShake 0.4s ease;
+    border-color: #ef4444;
+    background: rgba(239, 68, 68, 0.14);
+}
+
+/* Quiz & Action Buttons */
+.gt-quiz-card {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-top: 12px;
+}
+
+.gt-quiz-q {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.gt-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.gt-opt-btn, .gt-action-btn, .gt-ne-tab {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border-subtle);
+    color: var(--text-main);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.gt-opt-btn:hover:not(:disabled),
+.gt-action-btn:hover,
+.gt-ne-tab:hover {
+    border-color: #06b6d4;
+    background: rgba(6, 182, 212, 0.09);
+}
+
+.gt-action-btn.primary,
+.gt-ne-tab.active {
+    background: #0891b2;
+    border-color: #0891b2;
+    color: #fff;
+}
+
+.gt-action-btn.danger {
+    background: rgba(239, 68, 68, 0.12);
+    border-color: #ef4444;
+    color: #ef4444;
+}
+
+.gt-action-btn.danger:hover {
+    background: #ef4444;
+    color: #fff;
+}
+
+.gt-correct {
+    background: rgba(16, 185, 129, 0.18) !important;
+    border-color: #10b981 !important;
+    color: var(--accent-emerald) !important;
+}
+
+.gt-wrong {
+    background: rgba(239, 68, 68, 0.16) !important;
+    border-color: #ef4444 !important;
+    color: #ef4444 !important;
+}
+
+.gt-feedback {
+    margin-top: 10px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    display: none;
+}
+
+.gt-fb-ok {
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    color: var(--text-main);
+}
+
+.gt-fb-err {
+    background: rgba(239, 68, 68, 0.10);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    color: var(--text-main);
+}
+
+/* Interactive Playable Payoff Matrix */
+.gt-play-table {
+    border-collapse: collapse;
+    margin: 12px auto;
+    min-width: 300px;
+    background: var(--bg-card);
+}
+
+.gt-play-table th, .gt-play-table td {
+    border: 1px solid var(--border-subtle);
+    padding: 8px 12px;
+    text-align: center;
+    font-size: 0.9rem;
+    transition: all 0.25s ease;
+}
+
+.gt-play-table th {
+    background: rgba(6, 182, 212, 0.10);
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.gt-play-table .gt-p2-hdr, .gt-play-table .gt-p1-hdr {
+    background: rgba(6, 182, 212, 0.18);
+}
+
+.gt-play-table .gt-elim {
+    background: rgba(239, 68, 68, 0.10) !important;
+    color: var(--text-muted) !important;
+    text-decoration: line-through;
+    opacity: 0.45;
+}
+
+.gt-play-table .gt-ne-win {
+    background: rgba(16, 185, 129, 0.20) !important;
+    color: var(--accent-emerald) !important;
+    font-weight: 800;
+    box-shadow: inset 0 0 0 2px #10b981;
+}
+
+.gt-ne-cell-btn {
+    width: 100%;
+    min-width: 78px;
+    padding: 9px 10px;
+    border-radius: 7px;
+    border: 2px solid transparent;
+    background: var(--bg-surface-elevated);
+    color: var(--text-main);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.gt-ne-cell-btn:hover {
+    border-color: #06b6d4;
+}
+
+.gt-ne-cell-btn.selected {
+    border-color: #2563eb;
+    background: rgba(37, 99, 235, 0.15);
+    color: var(--accent-blue);
+}
+
+/* Live Sliders & Payoff Bars (Module 4 & 5) */
+.gt-slider-wrap {
+    margin: 12px 0;
+    padding: 12px 14px;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+}
+
+.gt-slider-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.gt-slider {
+    width: 100%;
+    accent-color: #0891b2;
+    cursor: pointer;
+}
+
+.gt-bar-row {
+    margin: 10px 0;
+}
+
+.gt-bar-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--text-main);
+}
+
+.gt-bar-track {
+    width: 100%;
+    height: 14px;
+    border-radius: 999px;
+    background: var(--border-subtle);
+    overflow: hidden;
+}
+
+.gt-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.15s ease;
+}
+
+.gt-br-status {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.gt-br-indiff {
+    background: rgba(16, 185, 129, 0.16);
+    border: 1.5px solid #10b981;
+    color: var(--text-main);
+}
+
+.gt-br-ust {
+    background: rgba(37, 99, 235, 0.12);
+    border: 1px solid rgba(37, 99, 235, 0.35);
+    color: var(--text-main);
+}
+
+.gt-br-alt {
+    background: rgba(245, 158, 11, 0.14);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    color: var(--text-main);
+}
+
+.gt-cn-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.gt-cn-stat {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 9px;
+    padding: 10px 12px;
+    text-align: center;
+}
+
+.gt-cn-stat-lbl {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.gt-cn-stat-val {
+    font-size: 1.12rem;
+    font-weight: 800;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--text-main);
+}
+
+@media (max-width: 600px) {
+    .gt-match-board {
+        grid-template-columns: 1fr;
+    }
 }
