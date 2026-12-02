@@ -4490,8 +4490,8 @@ Donc $f$ est injectif.<br>
 
             if (courseKey === 'oyun_teorisi') {
                 return {
-                    courseCode: "OYUN",
-                    title: "🚀 OYUN Mazeret Vizesi Hızlı Çalışma Rotası (Speed-Run • 90 Dakika)",
+                    courseCode: "INF354",
+                    title: "🚀 INF354 Mazeret Vizesi Hızlı Çalışma Rotası (Speed-Run • 90 Dakika)",
                     accentColor: "#06b6d4",
                     introTitle: "Yarınki Oyun Teorisi Vizesi İçin 5 Aşamada Tam Hazırlık Planı",
                     introDesc: "21 sayfalık vize müfredatının <strong>%100'ünü</strong> kapsayan en yüksek puanlı 8 arketip soru! Aşağıdaki sırayla ilerlersen hem kavramsal/sözel sorulardan hem matris (IEDS, Saf NE, Karma NE) sorularından hem de Cournot Duopolü türev sorularından eksiksiz tam puan alırsın.",

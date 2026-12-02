@@ -1,6 +1,6 @@
 {
   "id": "oyun_teorisi",
-  "code": "OYUN",
+  "code": "INF354",
   "title": "Oyun Teorisi (Théorie des Jeux)",
   "shortTitle": "Oyun Teorisi",
   "faculty": "Ekonomi & Matematik",
@@ -13,7 +13,7 @@
       "title": "Modül 1: Oyun Teorisine Giriş, Temel Öğeler & Oyun Tipleri",
       "shortTitle": "1. Giriş, Öğeler & Sınıflandırma",
       "badge": "Bölüm 1",
-      "breadcrumb": "OYUN > Modül 1 > Giriş & Sınıflandırma",
+      "breadcrumb": "INF354 > Modül 1 > Giriş & Sınıflandırma",
       "description": "Geleneksel oyun teorisinin tanımı, rasyonellik ve ortak bilgi (connaissance commune), normal form G = {S₁,…,Sₙ; u₁,…,uₙ}, saf vs karma stratejiler ve 4'lü Bilgi–Zaman–Denge sınıflandırması.",
       "concepts": [
         "forme_normale_strategie",
@@ -110,7 +110,7 @@
       "title": "Modül 2: Domine Edilen Stratejiler & İteratif Eliminasyon (IEDS)",
       "shortTitle": "2. Baskın Strateji & IEDS",
       "badge": "Bölüm 2.1.1–2.1.2",
-      "breadcrumb": "OYUN > Modül 2 > IEDS & Mahkumlar Açmazı",
+      "breadcrumb": "INF354 > Modül 2 > IEDS & Mahkumlar Açmazı",
       "description": "Mahkumlar Açmazı (Örnek 1), mutlak domine edilen stratejiler (stratégies strictement dominées), iteratif eliminasyon algoritması (Örnek 2) ve IEDS'nin çözümsüz kaldığı durumlar (Örnek 3, 4, 5).",
       "concepts": [
         "elimination_ieds",
@@ -237,7 +237,7 @@
       "title": "Modül 3: Saf Strateji Nash Dengesi (Équilibre de Nash en Stratégies Pures)",
       "shortTitle": "3. Saf Strateji Nash Dengesi",
       "badge": "Bölüm 2.1.3",
-      "breadcrumb": "OYUN > Modül 3 > Saf Strateji NE",
+      "breadcrumb": "INF354 > Modül 3 > Saf Strateji NE",
       "description": "Nash Dengesi formel tanımı, s₋ᵢ notasyonu, En İyi Cevap (Altını Çizme) yöntemi, Şahin–Güvercin (Örnek 3), Trafik Oyunu (Örnek 6), Örnek 4 & 7, Cinsiyetlerin Savaşı (Örnek 8) ve Eşleşen Paralar (Örnek 9).",
       "concepts": [
         "equilibre_nash_pur",
@@ -380,7 +380,7 @@
       "title": "Modül 4: Karma Stratejiler (Stratégies Mixtes) & En İyi Cevap Grafikleri",
       "shortTitle": "4. Karma Strateji & Grafikler",
       "badge": "Bölüm 2.1.4",
-      "breadcrumb": "OYUN > Modül 4 > Karma Strateji NE",
+      "breadcrumb": "INF354 > Modül 4 > Karma Strateji NE",
       "description": "Beklenen fayda maksimizasyonu, Kayıtsızlık İlkesi (Principe d'Indifférence), Örnek 9–10–11 tam çözümleri, En İyi Cevap (Best Response) grafikleri, irrasyonel rakip sorusu ve 6 adımlı genel çözüm şeması.",
       "concepts": [
         "strategies_mixtes_indifference",
@@ -532,7 +532,7 @@
       "title": "Modül 5: Mahkumlar Açmazı Ekonomi Uygulamaları & Cournot Duopolü",
       "shortTitle": "5. Ekonomi & Cournot Duopolü",
       "badge": "Bölüm 2.2",
-      "breadcrumb": "OYUN > Modül 5 > Ekonomi & Cournot",
+      "breadcrumb": "INF354 > Modül 5 > Ekonomi & Cournot",
       "description": "Döviz kuru politikası (Beggar-thy-neighbour), Mali genişleme, Pareto etkinlik & 3 ortak özellik; Cournot Duopol Modeli (1838), kâr maksimizasyonu, simetrik ve asimetrik Cournot–Nash dengesi, reaksiyon fonksiyonları ve grafik.",
       "concepts": [
         "dilemme_prisonnier_pareto",

@@ -240,7 +240,7 @@ window.COURSES_MANIFEST = {
     "instructor": "Aula Internacional Plus 1 (Sayfa 1-46 & Workbook)"
   },
   "oyun_teorisi": {
-    "code": "OYUN",
+    "code": "INF354",
     "title": "Oyun Teorisi (Théorie des Jeux)",
     "faculty": "Ekonomi & Matematik",
     "icon": "courseOyun",

@@ -434,12 +434,12 @@ const conceptsDB = {
         redaction: "Pour que $f$ soit une densité de probabilité, il faut et il suffit que $f \\ge 0$ presque partout et que $\\int_{-\\infty}^{+\\infty} f(t)\\,dt = 1$."
     },
     // =========================================================================
-    // 5. OYUN — OYUN TEORİSİ (THÉORIE DES JEUX)
+    // 5. OYUN — INF354 — OYUN TEORİSİ (THÉORIE DES JEUX)
     // =========================================================================
     'forme_normale_strategie': {
         title: "Forme Normale, Stratégies & Connaissance Commune (Normal Form & Ortak Bilgi)",
         course: "oyun_teorisi",
-        badge: "Tanım • OYUN",
+        badge: "Tanım • INF354",
         definition: "La **forme normale** d'un jeu à $n$ joueurs s'écrit : $$G = \\{S_1, S_2, \\dots, S_n \\; ; \\; u_1, u_2, \\dots, u_n\\}$$ où $S_i$ est l'espace stratégique du joueur $i$ et $u_i(s_1, \\dots, s_n)$ sa fonction d'utilité. Une **stratégie pure** choisit un élément $s_i \\in S_i$ avec certitude ; une **stratégie mixte** assigne une distribution de probabilités $(p_{i1}, \\dots, p_{iK})$ avec $\\sum p_{ik} = 1$.",
         intuition: "Tek-atışlı (statik) oyunlarda aksiyon (hamle) ile strateji aynı şeydir. Ortak bilgi (connaissance commune) demek: herkes rasyoneldir, herkes diğerlerinin rasyonel olduğunu bilir ve herkes bunu bildiklerini bilir.",
         redaction: "Considérons le jeu statique à information complète sous forme normale $G = \\{S_1, S_2 ; u_1, u_2\\}$ où chaque joueur rationnel maximise son utilité."
@@ -447,7 +447,7 @@ const conceptsDB = {
     'information_complete_parfaite': {
         title: "Information Complète vs Information Parfaite (Tam vs Mükemmel Bilgi)",
         course: "oyun_teorisi",
-        badge: "Sınıflandırma • OYUN",
+        badge: "Sınıflandırma • INF354",
         definition: "• **Information complète (Tam bilgi) :** Les fonctions d'utilité (payoffs) de tous les joueurs sont de connaissance commune.\n• **Information parfaite (Mükemmel bilgi) :** Chaque joueur connaît l'historique complet des coups joués jusqu'au stade actuel.\n• **4 Équilibres :** Complète+Statique $\\to$ **Nash** ; Complète+Dynamique $\\to$ **Parfait en sous-jeux** ; Incomplète+Statique $\\to$ **Bayésien** ; Incomplète+Dynamique $\\to$ **Bayésien parfait**.",
         intuition: "Eşzamanlı oyunlar (Mahkumlar Açmazı, Eşleşen Paralar, Cournot) **tam bilgilidir** (herkes matrisi/kâr fonksiyonunu bilir) ama **mükemmel bilgili değildir** (rakibin o an ne oynadığını bilmezsin!).",
         redaction: "Il s'agit d'un jeu statique en une seule étape à information complète, dont le concept de solution approprié est l'équilibre de Nash."
@@ -455,7 +455,7 @@ const conceptsDB = {
     'elimination_ieds': {
         title: "Élimination Itérative des Stratégies Dominées — IEDS (İteratif Eliminasyon)",
         course: "oyun_teorisi",
-        badge: "Yöntem • OYUN",
+        badge: "Yöntem • INF354",
         definition: "Une stratégie $s_i' \\in S_i$ est **strictement dominée** par $s_i'' \\in S_i$ si : $$\\forall s_{-i} \\in S_{-i}, \\quad u_i(s_i'', s_{-i}) > u_i(s_i', s_{-i})$$ L'**IEDS** consiste à éliminer successivement les stratégies strictement dominées de chaque joueur dans le jeu réduit.",
         intuition: "Mutlak (strictement) baskınlık için **tüm** sütunlarda/satırlarda KESİN büyüklük ($>$) gerekir; bir hücrede bile eşitlik ($=$) varsa mutlak baskınlık yoktur (Örnek 5)! IEDS her zaman tek çözüme inmez ama inerse o çözüm kesinlikle tekil Nash Dengesi'dir.",
         redaction: "Pour le joueur $i$, la stratégie $s_i'$ est strictement dominée par $s_i''$ car, quel que soit le choix de l'autre joueur, $u_i(s_i'', s_{-i}) > u_i(s_i', s_{-i})$. Par élimination itérative (IEDS), on l'élimine."
@@ -463,7 +463,7 @@ const conceptsDB = {
     'equilibre_nash_pur': {
         title: "Équilibre de Nash en Stratégies Pures (Saf Strateji Nash Dengesi)",
         course: "oyun_teorisi",
-        badge: "Teorem • OYUN",
+        badge: "Teorem • INF354",
         definition: "Un profil $s^* = (s_1^*, \\dots, s_n^*)$ est un **équilibre de Nash (EN / NE)** si pour tout joueur $i$ : $$u_i(s_i^*, s_{-i}^*) \\ge u_i(s_i, s_{-i}^*), \\quad \\forall s_i \\in S_i$$ Aucun joueur n'a intérêt à dévier unilatéralement de $s_i^*$ étant donné $s_{-i}^*$.",
         intuition: "Sınavda 15 saniye kuralı: Her sütunda 1. sayının en büyüğünün, her satırda 2. sayının en büyüğünün altını çiz. **İki sayının da altı çizili olan her hücre Saf NE'dir!** (0, 1 veya birden fazla NE olabilir.)",
         redaction: "Le profil $(s_1^*, s_2^*)$ est un équilibre de Nash car aucun joueur ne peut augmenter son gain en modifiant seul sa stratégie : $u_1(s_1^*, s_2^*) \\ge u_1(s_1, s_2^*)$ et $u_2(s_1^*, s_2^*) \\ge u_2(s_1^*, s_2)$."
@@ -471,7 +471,7 @@ const conceptsDB = {
     'dilemme_prisonnier_pareto': {
         title: "Dilemme du Prisonnier & Efficacité au Sens de Pareto (Pareto Etkinlik)",
         course: "oyun_teorisi",
-        badge: "Prensip • OYUN",
+        badge: "Prensip • INF354",
         definition: "Dans un jeu de type **dilemme du prisonnier** (Mahkumlar Açmazı, Döviz Kuru Devalüasyonu, Mali Genişleme, Kartel bozma) :\n1. Le gain de chaque joueur dépend de l'action de l'autre.\n2. La coopération offre une **amélioration au sens de Pareto**.\n3. **L'issue coopérative n'est pas un équilibre de Nash** (chaque joueur a une stratégie dominante de défection).",
         intuition: "Bireysel rasyonellik bazen toplumsal olarak KÖTÜ (Pareto-etkin olmayan) bir dengeye yol açar! Örnek: $(-5,-5)$ NE iken $(-2,-2)$ Pareto-iyidir; Döviz kurunda $(0,0)$ NE iken $(10,10)$ Pareto-iyidir.",
         redaction: "L'équilibre de Nash obtenu n'est pas efficace au sens de Pareto : une coopération permettrait une amélioration au sens de Pareto, mais l'issue coopérative n'est pas un équilibre de Nash."
@@ -479,7 +479,7 @@ const conceptsDB = {
     'strategies_mixtes_indifference': {
         title: "Stratégies Mixtes & Principe d'Indifférence (Karma Strateji & Kayıtsızlık İlkesi)",
         course: "oyun_teorisi",
-        badge: "Yöntem • OYUN",
+        badge: "Yöntem • INF354",
         definition: "En stratégies mixtes ($p \\in (0,1)$ pour J1, $q \\in (0,1)$ pour J2), chaque joueur choisit sa probabilité pour **rendre l'adversaire indifférent** entre ses stratégies pures :\n• $p^*$ résout $E[u_2(\\text{Col 1})] = E[u_2(\\text{Col 2})]$.\n• $q^*$ résout $E[u_1(\\text{Lig 1})] = E[u_1(\\text{Lig 2})]$.",
         intuition: "**Çapraz kuralı sakın unutma!** Kendi olasılığını ($p$) bulmak için **RAKİBİN** (Oyuncu 2'nin) beklenen getirilerini eşitliyorsun! Rakibin olasılığını ($q$) bulmak için de kendi (Oyuncu 1'in) beklenen getirilerini eşitliyorsun!",
         redaction: "Le joueur 1 choisit $p \\in [0,1]$ de sorte que le joueur 2 soit indifférent entre ses deux stratégies pures : $E[u_2(\\text{Gauche})] = E[u_2(\\text{Droite})]$."
@@ -487,7 +487,7 @@ const conceptsDB = {
     'meilleure_reponse': {
         title: "Fonction de Meilleure Réponse BR(·) (En İyi Cevap Fonksiyonu)",
         course: "oyun_teorisi",
-        badge: "Yöntem • OYUN",
+        badge: "Yöntem • INF354",
         definition: "La **fonction de meilleure réponse** $p(q)$ (ou $BR_1(q)$) donne la probabilité optimale du joueur 1 pour chaque probabilité $q$ jouée par le joueur 2. Les **points d'intersection** des courbes $BR_1(q)$ et $BR_2(p)$ dans le carré $[0,1]^2$ donnent **tous** les équilibres de Nash (purs et mixtes).",
         intuition: "Eğer $q$ eşik değerin altındaysa J1 bir saf strateji ($p=0$ veya $1$), üstündeyse diğer saf stratejiyi, tam eşik değerdeyse tüm $[0,1]$ aralığını (dikey/yatay çizgi!) seçer. İki basamak fonksiyonunun kesiştiği noktalar tüm NE'lerdir!",
         redaction: "La fonction de meilleure réponse du joueur 1 s'écrit $p(q) = 0$ si $q < q^*$, $p(q) \\in [0,1]$ si $q = q^*$ et $p(q) = 1$ si $q > q^*$."
@@ -495,7 +495,7 @@ const conceptsDB = {
     'duopole_cournot': {
         title: "Modèle du Duopole de Cournot (1838) & Équilibre de Cournot-Nash",
         course: "oyun_teorisi",
-        badge: "Formül • OYUN",
+        badge: "Formül • INF354",
         definition: "Pour $P(Q) = a - b(q_1 + q_2)$ et $C_i(q_i) = c_i q_i$ ($q_i \\in [0, a/b]$) :\n$$\\pi_i(q_1, q_2) = q_i\\big(a - c_i - b(q_1 + q_2)\\big)$$\nDans le cas symétrique ($c_1 = c_2 = c$) :\n$$q^* = \\frac{a - c}{3b}, \\quad Q^* = \\frac{2(a-c)}{3b}, \\quad P^* = \\frac{a + 2c}{3} = c + bq^* > c, \\quad \\pi^* = \\frac{(a-c)^2}{9b}$$",
         intuition: "Asimetrik ($c_1 \\neq c_2$) sorularda $q_1^* = \\frac{a - 2c_1 + c_2}{3b}$ ve $q_2^* = \\frac{a - 2c_2 + c_1}{3b}$ çıkar (daha düşük maliyetli firma daha çok üretir). $P^* > c$ olduğu için Cournot dengesi **Pareto-etkin değildir**!",
         redaction: "En annulant la dérivée partielle du profit $\\frac{\\partial \\pi_1}{\\partial q_1} = a - c_1 - 2bq_1 - bq_2 = 0$, on obtient la fonction de réaction $R_1(q_2) = \\frac{1}{2b}(a - c_1 - bq_2)$."
@@ -503,7 +503,7 @@ const conceptsDB = {
     'fonctions_reaction_cournot': {
         title: "Fonctions de Réaction de Cournot R₁(q₂), R₂(q₁) (Tepki Eğrileri)",
         course: "oyun_teorisi",
-        badge: "Grafik • OYUN",
+        badge: "Grafik • INF354",
         definition: "Les **fonctions de réaction** donnent la production optimale d'une firme face à toute production arbitraire de sa rivale : $$R_1(q_2) = \\frac{1}{2b}(a - c_1 - bq_2), \\qquad R_2(q_1) = \\frac{1}{2b}(a - c_2 - bq_1)$$ Dans le plan $(q_2, q_1)$ ($q_1$ en ordonnée), $R_1$ a une pente de **$-1/2$** et $R_2$ une pente de **$-2$**. Hors intersection, le marché est hors équilibre.",
         intuition: "Sınavda grafiği çizerken hangi eksenin $q_1$ olduğuna dikkat et! $q_1$ dikey, $q_2$ yatay ise: $R_1$ yatayda daha uzundur (eğim $-1/2$), $R_2$ dikeyde daha diktir (eğim $-2$). Kesişim noktası $(q_1^*, q_2^*)$ tekil Cournot–Nash Dengesi'dir.",
         redaction: "En dehors du point d'intersection des deux fonctions de réaction (l'équilibre de Cournot-Nash), les équations représentent une situation hors équilibre."
@@ -511,7 +511,7 @@ const conceptsDB = {
     'somme_nulle_symetrie': {
         title: "Jeux à Somme Nulle & Jeux Symétriques (Sıfır Toplamlı & Simetrik Oyunlar)",
         course: "oyun_teorisi",
-        badge: "Tanım • OYUN",
+        badge: "Tanım • INF354",
         definition: "• **Jeu à somme nulle (Sıfır toplamlı) :** Pour tout profil $s$, $\\sum_{i=1}^n u_i(s) = 0$ (ce que gagne un joueur est exactement perdu par l'autre, ex. Pièces assorties).\n• **Jeu symétrique (Simetrik oyun) :** Les récompenses et pénalités sont identiques pour chaque joueur (ex. Dilemme du prisonnier, Faucon–Colombe).",
         intuition: "Her oyun sıfır toplamlı değildir! Mahkumlar Açmazı ve Cournot sıfır toplamlı DEĞİLDİR (işbirliği ile toplam pasta büyüyebilir). Eşleşen Paralar ise tam sıfır toplamlıdır: $(-1, 1)$ ve $(1, -1)$.",
         redaction: "Dans ce jeu à somme nulle, $u_1(s) + u_2(s) = 0$ pour toute issue $s$ : le gain d'un joueur correspond exactement à la perte de l'autre."
