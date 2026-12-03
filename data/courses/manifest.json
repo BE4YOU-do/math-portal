@@ -120,9 +120,15 @@
         "title": "Modül 11: TD 12 - Fonctions de Plusieurs Variables & Limites ★ QUIZ",
         "shortTitle": "TD-12: Çok Değişkenli Limit ★ QUIZ",
         "exerciseCount": 9
+      },
+      {
+        "id": "seriler_mod12",
+        "title": "Modül 12: 🎯 Quiz 2 Tahmini Prova Sınavları (Hoca Tarzı • 40 Dk)",
+        "shortTitle": "🎯 Quiz 2 Provaları (Hoca DNA)",
+        "exerciseCount": 6
       }
     ],
-    "totalExercises": 85
+    "totalExercises": 91
   },
   "fiz101_fizik": {
     "code": "FIZ101",

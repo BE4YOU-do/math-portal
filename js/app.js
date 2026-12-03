@@ -72,7 +72,7 @@ async function ensureCourseLoaded(courseKey) {
     loadedCoursePromises[courseKey] = (async () => {
         try {
             if (window.location.protocol !== 'file:') {
-                const res = await fetch(`data/courses/${courseKey}.json?v=44`);
+                const res = await fetch(`data/courses/${courseKey}.json?v=45`);
                 if (res.ok) {
                     const data = await res.json();
                     window.COURSES_DB[courseKey] = data;
@@ -87,7 +87,7 @@ async function ensureCourseLoaded(courseKey) {
         }
         
         try {
-            await loadScriptAsync(`data/courses/${courseKey}.js?v=44`);
+            await loadScriptAsync(`data/courses/${courseKey}.js?v=45`);
             if (window.coursesData && window.coursesData[courseKey]) {
                 window.COURSES_DB[courseKey] = window.coursesData[courseKey];
             }
@@ -2212,6 +2212,7 @@ Donc $f$ est injectif.<br>
                             { title: 'TD-10 (Nov 18) Orijinal Soru Föyü (PDF)', desc: 'Séries Entières II (Cauchy, Fibonacci, EDO & F_p)', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-10.pdf' },
                             { title: 'TD-11 (Nov 25) Orijinal Soru Föyü ★ QUIZ (PDF)', desc: 'Séries Entières, Normes, Boules & Points d\'Accumulation', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-11.pdf' },
                             { title: 'TD-12 (Dec 2) Orijinal Soru Föyü ★ QUIZ (PDF)', desc: 'Domaines, Lignes de Niveau & Limites en (0,0)', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-12.pdf' },
+                            { title: 'Quiz 1 (22 Oct) Resmi Çözüm Anahtarı — Hoca Corrigé (PDF)', desc: '40 dk • 2 Soru (α parametresi + alterne seri 3 yöntem)', type: 'PDF', file: 'dersler/MAT201_Seriler/Quiz-1_Corrige.pdf' },
                             { title: 'MAT201 Quiz 2 Master Özeti — TD 11 & TD 12 (Overleaf LaTeX)', desc: 'Yarınki Quiz İçin Tam Çözüm & Karar Ağacı Fasikülü (.tex)', type: 'TEX', file: 'dersler/MAT201_Seriler/Quiz2_Ozeti_TD11_TD12.tex' }
                         ]
                     },
@@ -4606,6 +4607,18 @@ Donc $f$ est injectif.<br>
                             { idKey: "s12_ex5", title: "TD 12 • Ex 5 : Yollar & y = x³ Tuzağı (x³y / (x⁶ + y²))", desc: "Tüm y=mx doğruları 0 verir ama y=x³ eğrisinde 1/2 ≠ 0 çıkar → Limit YOK!", tip: "Paydadaki kuvvetleri eşitleyen eğriyi (x⁶ = y² ⇒ y = x³) daima dene!" },
                             { idKey: "s12_ex6", title: "TD 12 • Ex 6 : Majorasyonla Limit = 0 (3 Altın Eşitsizlik)", desc: "|xy| ≤ (x²+y²)/2, |sin u| ≤ 1 ve 0 ≤ 1 - cos u ≤ u²/2.", tip: "(1 - cos(xy))/(x²+y²) ≤ x²y²/(2(x²+y²)) ≤ x²/2 → 0!" },
                             { idKey: "s12_ex8", title: "TD 12 • Ex 8 : f_α(x,y) = xy/(x²+y²)^α (Kutupsal & α Parametresi)", desc: "f_α = (1/2) r^{2-2α} sin(2θ) ⇒ 0 < α < 1 için limit = 0, α ≥ 1 için limit YOK!", tip: "Kutupsalda θ'dan BAĞIMSIZ (üniform) r^{2-2α} → 0 sınırını mutlaka vurgula!" }
+                        ]
+                    },
+                    {
+                        stage: "🎯 QUIZ Aşama 4",
+                        tdName: "Modül 12 — Hoca Tarzı 40 Dk Quiz 2 Tahmini Provaları (Quiz 1 DNA!)",
+                        modKey: "seriler_mod12",
+                        goal: "Quiz 1'deki 40 dk / 2 soru (Cas 1, Cas 2, Cas 3 + Conclusion) formatında gerçek prova yap!",
+                        badge: "3 Tam Prova (6 Soru)",
+                        questions: [
+                            { idKey: "s12q_ex1", title: "Prova A • Soru 1 : S(x) = ∑ n/(n+2) xⁿ (Kuvvet Serisi Tam Analiz)", desc: "TD 11 Ex 1'in ikiz kardeşi: R=1, uçlar, C^∞, S', ∫S ve açık toplam.", tip: "n/(n+2) = 1 - 2/(n+2) parçalanışı!" },
+                            { idKey: "s12q_ex2", title: "Prova A • Soru 2 : f_α(x,y) = x²y / (x²+y²)^α (3 Vaka Tartışması!)", desc: "Quiz 1 Q1 + TD 12 Ex 8 sentezi: Cas 1 (α < 3/2), Cas 2 (α = 3/2), Cas 3 (α > 3/2).", tip: "Mutlaka 'Distinguons trois cas' ve 'Conclusion.' kalıbını yaz!" },
+                            { idKey: "s12q_ex4", title: "Prova B • Soru 2 : y = x² Tuzağı + Majorasyon + ε-δ Paketi", desc: "x²y/(x⁴+y²) (tüm doğrular 0 ama y=x² → 1/2), 1-cos(x²+y²) ve lim_{(2,-1)} xy.", tip: "Kullandığın her teoremin adını Fransızca açıkça yaz (yoksa kredi yok)!" }
                         ]
                     },
                     {

@@ -2512,6 +2512,182 @@
         }
       ],
       "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(139,92,246,0.10)); border-left: 4px solid var(--accent-blue); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ QUIZ KONUSU 2 — TD 12 : Domaines, Lignes de Niveau &amp; Limites en $(0,0)$</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">TD 12'nin tüm 9 sorusu için kesin sınav karar ağacı ve altın majorasyonlar.</p>\n</div>\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ ALTIN KARAR AĞACI: $(0,0)$'da Limit Sorusu Geldiğinde 30 Saniyede Ne Yaparsın?</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Önce kafandan Kutupsal Testi yap ($x = r\\cos\\theta, \\, y = r\\sin\\theta$):</strong> $f(r\\cos\\theta, r\\sin\\theta) = r^p \\, g(\\theta)$ biçimine geliyorsa:\n        <ul>\n          <li><strong>$p > 0$ ve $g(\\theta)$ sınırlı ($|g(\\theta)| \\le M$) ise $\\implies$ LİMİT = 0!</strong> Bunu sınavda ya <em>Majorasyon (Ex 6)</em> ya da <em>Kutupsal üniform sınır $|f(r\\cos\\theta, r\\sin\\theta)| \\le M r^p \\to 0$ (Ex 7–8)</em> ile kanıtla!</li>\n          <li><strong>$p \\le 0$ ise $\\implies$ LİMİT YOKTUR!</strong> İki farklı yol seç ($y=0$ vs $y=x$, veya dizi $u_n, v_n$) ve iki farklı limit çıktığını göster (Ex 4-bis, Ex 5a, Ex 7a, Ex 8).</li>\n        </ul>\n      </li>\n      <li><strong>Paydada farklı kuvvetler varsa ($x^6 + y^2$, Ex 5b):</strong> Kutupsal/doğrular ($y=mx$) <strong>YETMEZ!</strong> Paydadaki iki terimin derecelerini eşitleyen eğriyi seç: $x^6 = y^2 \\implies \\mathbf{y = x^3}$!</li>\n      <li><strong>Sınavın 4 Altın Majorasyonu (Ex 6):</strong>\n        $$|xy| \\le \\frac{x^2 + y^2}{2}, \\qquad |x| \\le \\sqrt{x^2+y^2}, \\qquad |\\sin u| \\le 1, \\qquad 0 \\le 1 - \\cos u \\le \\frac{u^2}{2}$$\n      </li>\n    </ol>\n  </div>\n</div>\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ EN BÜYÜK QUIZ TUZAĞI: Kutupsalda $r \\to 0^+$ İken \"Her $\\theta$ Sabiti İçin Limit $0$\" Demek Yetmez!</div>\n  <div class=\"theory-box-body\">\n    Kutupsal koordinatlarda $\\lim_{(x,y)\\to(0,0)} f(x,y) = \\ell$ olmasının <strong>gerek ve yeter şartı</strong> $\\theta$'dan <strong>bağımsız (üniform)</strong> bir $\\varphi(r) \\to 0$ üst sınırı bulmaktır:\n    $$\\forall \\theta \\in [0, 2\\pi], \\qquad |f(r\\cos\\theta, r\\sin\\theta) - \\ell| \\le \\varphi(r) \\xrightarrow[r\\to 0^+]{} 0$$\n    Sadece sabit $\\theta$ için $r \\to 0$ almak yalnızca doğrular ($y = mx$) boyunca limite bakmaktır — Ex 5b'de olduğu gibi yanlış sonuç verebilir!\n  </div>\n</div>\n<hr style=\"margin: 28px 0; border: none; border-top: 1px dashed var(--border-subtle);\"><div class=\"gt-arena\"><div class=\"gt-arena-header\"><div class=\"gt-arena-title\">🎯 TD 12 Quiz Arenası: $f_\\alpha(x,y) = \\frac{xy}{(x^2+y^2)^\\alpha}$ Canlı Kutupsal Limit Simülatörü</div><span class=\"gt-score-pill ser-score-pill\">🏆 MAT201 XP: <span class=\"ser-xp-val\">0</span> &nbsp;|&nbsp; 🔥 Seri: <span class=\"ser-streak-val\">0</span></span></div><p class=\"gt-arena-desc\"><strong>TD 12 Ex 8'i yaşayarak öğren!</strong> $\\alpha$ parametresini ve $r$ yarıçapını sürgüyle değiştir; $f_\\alpha(r\\cos\\theta, r\\sin\\theta) = \\frac{1}{2} r^{2-2\\alpha} \\sin(2\\theta)$ ifadesinin $\\alpha < 1$, $\\alpha = 1$ ve $\\alpha > 1$ durumlarında $y=x$ boyunca nasıl davrandığını gör:</p><div class=\"gt-slider-wrap\"><div class=\"gt-slider-label\"><span>Parametre α (&gt; 0):</span><span id=\"ser-alpha-val\" style=\"color:#0891b2; font-family:'JetBrains Mono',monospace;\">0.75</span></div><input type=\"range\" id=\"ser-alpha-slider\" class=\"gt-slider\" min=\"0.20\" max=\"1.60\" step=\"0.05\" value=\"0.75\" oninput=\"SerilerGame.updateAlphaSim()\"><div class=\"gt-slider-label\" style=\"margin-top:8px;\"><span>Yarıçap r → 0⁺:</span><span id=\"ser-r-val\" style=\"color:#2563eb; font-family:'JetBrains Mono',monospace;\">0.050</span></div><input type=\"range\" id=\"ser-r-slider\" class=\"gt-slider\" min=\"0.005\" max=\"0.50\" step=\"0.005\" value=\"0.05\" oninput=\"SerilerGame.updateAlphaSim()\"></div><div class=\"gt-cn-metrics\"><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">r üssü (2 − 2α)</div><div class=\"gt-cn-stat-val\" id=\"ser-exp-val\">0.50</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">Eksenler (x=0, y=0)</div><div class=\"gt-cn-stat-val\" style=\"color:#059669;\">0.0000</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">y = x Boyunca</div><div class=\"gt-cn-stat-val\" id=\"ser-diag-val\" style=\"color:#7c3aed;\">0.1118</div></div></div><div id=\"ser-alpha-status\" class=\"gt-br-status gt-br-indiff\"></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚠️ TD 12 Ex 5b Tuzağı: $f(x,y) = \\frac{x^3 y}{x^6 + y^2}$ fonksiyonu orijinden geçen TÜM $y = mx$ doğruları boyunca $0$'a gidiyor. O halde $(0,0)$'da limiti $0$ mıdır?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'KLASİK QUIZ TUZAĞI! Doğrular asla yetmez: paydadaki x⁶ ve y² derecelerini eşitleyen y = x³ eğrisi boyunca f(x, x³) = x⁶/(2x⁶) = 1/2 ≠ 0 çıkar → LİMİT YOKTUR!')\">Evet, tüm doğrular 0 veriyor</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Süper! y = x³ eğrisi boyunca f(x, x³) = 1/2 ≠ 0 olduğundan (0,0)\\'da LİMİT YOKTUR! Sınavda paydadaki terimlerin derecelerini eşitleyen eğriyi (y = x^k) her zaman kontrol et!')\">Hayır! y = x³ eğrisi boyunca 1/2 çıktığı için limit YOKTUR</button></div><div class=\"gt-feedback\"></div></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚡ TD 12 Ex 7 Hızlı Test: $g(x,y) = \\frac{x^2 y}{(x^2+y^2)^{3/2}}$ ve $h(x,y) = \\frac{x^2 y^2}{(x^2+y^2)^{3/2}}$ için hangisi doğrudur?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'g(r,θ) = cos²θ sinθ — r tamamen sadeleşip θ\\'ya bağlı kaldığı için g\\'nin limiti YOKTUR!')\">İkisinin de limiti 0'dır</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Mükemmel! g\\'de r³/r³ = 1 (θ\\'ya bağlı → limit YOK), h\\'de ise r⁴/r³ = r → |h| ≤ r → 0 (üniform → limit = 0)!')\">g'nin limiti YOKTUR, h'nin limiti 0'dır</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'h(r,θ) = r cos²θ sin²θ ve |h| ≤ r → 0 olduğundan h\\'nin limiti 0\\'dır!')\">İkisinin de limiti yoktur</button></div><div class=\"gt-feedback\"></div></div></div>"
+    },
+    "seriler_mod12": {
+      "id": "seriler_mod12",
+      "title": "Modül 12: 🎯 Quiz 2 Tahmini Prova Sınavları (Hoca Tarzı • 40 Dk)",
+      "shortTitle": "🎯 Quiz 2 Provaları (Hoca DNA)",
+      "badge": "QUIZ 2 PROVA",
+      "breadcrumb": "MAT201 > Modül 12 > Quiz 2 Provaları",
+      "description": "Quiz 1 (22 Ekim, 40 dk, 2 soru) resmi çözüm anahtarından çıkarılan hoca DNA'sına göre hazırlanmış 3 tam Quiz 2 provası (6 soru): α-parametreli 3-vaka limit tartışması, kuvvet serisi açık toplam/Cauchy çarpımı, norm denkliği, yığılma noktası ve y=x^k tuzağı.",
+      "concepts": [
+        "rayon_convergence_entieres",
+        "produit_cauchy_entieres",
+        "normes_equivalentes_rn",
+        "point_accumulation_rn",
+        "lignes_niveau_domaine",
+        "limites_plusieurs_variables"
+      ],
+      "theoryPages": [
+        {
+          "title": "1. Quiz 1 DNA Analizi: Hoca Nasıl Soruyor & Nasıl Puan Veriyor?",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(239,68,68,0.12), rgba(245,158,11,0.10)); border-left: 4px solid #ef4444; border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">🎯 MAT201 Quiz 1 Resmi Çözümünden Çıkarılan Hoca DNA'sı</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Quiz 1 (40 dk • 2 Soru) formatının TD 11 &amp; TD 12'ye birebir uyarlaması.</p>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">Quiz 1 Başındaki 4 Katı Puanlama Kuralı (Birebir Sınav Kağıdından!)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Süre &amp; Format:</strong> <strong>40 dakika, tam 2 büyük soru!</strong> (Yarın muhtemelen 1 soru TD 11'den, 1 soru TD 12'den gelecek — her soru 50 puan gibi ağır!)</li>\n      <li><strong>« Toute réponse correcte non justifiée n'obtiendra aucun crédit. »</strong> — Sadece sonuç yazmak <strong>0 puan!</strong></li>\n      <li><strong>« Les résultats du cours peuvent être utilisés à condition d'être clairement cités. »</strong> — Kullandığın teoremin adını <strong>mutlaka yaz</strong> (<em>d'après le théorème des gendarmes / par la règle de d'Alembert / d'après la caractérisation séquentielle / par unicité du DSE</em>).</li>\n      <li><strong>Hoca'nın İmzası — 3 Vaka + Conclusion:</strong> Quiz 1 Soru 1'de $\\alpha \\in \\mathbb{R}$ parametresine göre <strong><code>Distinguons trois cas : Cas 1, Cas 2, Cas 3</code> + <code>Conclusion.</code></strong> kurgusu var! TD 12 Ex 8 ($f_\\alpha(x,y) = \\frac{xy}{(x^2+y^2)^\\alpha}$) bu şablonun <strong>birebir aynısı!</strong></li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ Yarınki Quiz 2 İçin En Yüksek Olasılıklı 2 Soru Komboları</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Soru 1 (TD 11 — 20 dk):</strong> Ya bir <strong>Kuvvet Serisi Tam İncelemesi</strong> ($R$, uç noktalar, $C^\\infty$, $S'$, $\\int S$, açık toplam veya Cauchy çarpımı + kesin $R=1$), ya da <strong>Norm + Denkliği / Birim Yuvarlar + Yığılma Noktası</strong> ispatı!</li>\n      <li><strong>Soru 2 (TD 12 — 20 dk):</strong> Ya <strong>$\\alpha$-Parametreli Kutupsal Limit Tartışması</strong> ($\\frac{x^p y^q}{(x^2+y^2)^\\alpha}$ — 3 vaka: eşik altı, eşik, eşik üstü!), ya da <strong>2–3 şıklı Limit Paketi</strong> (1 tane $y = x^k$ eğrisiyle çürütme + 1 tane majorasyonla $0$ + 1 tane tanım kümesi/seviye eğrisi veya $\\varepsilon$-$\\delta$)!</li>\n    </ul>\n  </div>\n</div>\n"
+        },
+        {
+          "title": "2. Hoca'nın Tam Puan Verdiği Fransızca Rédaction Şablonu",
+          "html": "\n<div class=\"theory-box tip\">\n  <div class=\"theory-box-title\">📝 Kağıda Direkt Yazılacak Hoca Tarzı Fransızca İskelet</div>\n  <div class=\"theory-box-body\">\n    <p><strong>1) $\\alpha$-Parametreli Limit Sorusunda (Quiz 1 Q1 &amp; TD 12 Ex 8 stili):</strong></p>\n    <ul>\n      <li><em>« Passons en coordonnées polaires : posons $x = r\\cos\\theta$, $y = r\\sin\\theta$ avec $r > 0$. On obtient $f_\\alpha(r\\cos\\theta, r\\sin\\theta) = r^{p - 2\\alpha}\\, g(\\theta)$. »</em></li>\n      <li><em>« Distinguons trois cas selon la valeur de $\\alpha$ : »</em></li>\n      <li><em>« <strong>Cas 1 ($p - 2\\alpha > 0$) :</strong> Comme $|g(\\theta)| \\le M$ pour tout $\\theta \\in \\mathbb{R}$, on a $|f_\\alpha(r\\cos\\theta, r\\sin\\theta)| \\le M r^{p-2\\alpha} \\xrightarrow{r \\to 0^+} 0$ indépendamment de $\\theta$. Donc $\\lim_{(0,0)} f_\\alpha = 0$. »</em></li>\n      <li><em>« <strong>Cas 2 ($p - 2\\alpha = 0$) :</strong> Sur les axes $f_\\alpha = 0 \\to 0$, tandis que sur $y = x$ ($x > 0$), $f_\\alpha(x,x) = c \\neq 0$. Donc $f_\\alpha$ n'admet pas de limite en $(0,0)$. »</em></li>\n      <li><em>« <strong>Cas 3 ($p - 2\\alpha < 0$) :</strong> Sur les axes $f_\\alpha = 0 \\to 0$, tandis que sur $y = x$ ($x > 0$), $f_\\alpha(x,x) \\to +\\infty$. Donc pas de limite. »</em></li>\n      <li><em>« <strong>Conclusion.</strong> $f_\\alpha$ admet une limite en $(0,0)$ si et seulement si $\\alpha < p/2$, et cette limite vaut $0$. »</em></li>\n    </ul>\n    <p style=\"margin-top:10px;\"><strong>2) Uç Noktalarda / Cauchy Çarpımında Yarıçap (TD 11 stili):</strong></p>\n    <ul>\n      <li><em>« D'une part, par le théorème du produit de Cauchy, $R \\ge \\min(R_A, R_B) = 1$. D'autre part, $|c_n| \\to e^{-1} \\neq 0$, donc le terme général en $x=1$ ne tend pas vers $0$ : la série diverge grossièrement, d'où $R \\le 1$. <strong>Conclusion :</strong> $R = 1$. »</em></li>\n    </ul>\n  </div>\n</div>\n"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "s12q_ex1",
+          "name": "Quiz 2 Prova A • Soru 1 : Série Entière S(x) = ∑ n/(n+2) xⁿ",
+          "subtitle": "TD 11 Ex 1 İkizi — R=1, uç noktalar, C^∞, S', ∫S ve açık toplam",
+          "tag": "PROVA A • 20 DK",
+          "concepts": [
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>Quiz 2 Prova A • Question 1 (TD 11 Tarzı — 20 dk) :</strong><br>On considère la série entière $S(x) = \\sum_{n=1}^{+\\infty} \\dfrac{n}{n+2} x^n$.<br>(1) Déterminer son rayon de convergence $R$ et étudier la convergence aux extrémités.<br>(2) Justifier que $S \\in C^\\infty(]-R, R[)$, puis exprimer $S'(x)$ et $\\int_0^x S(t)\\,dt$ en séries entières.<br>(3) Donner une expression explicite de $S(x)$ pour $x \\in ]-1, 1[\\setminus\\{0\\}$, et vérifier la limite en $0$.</p>",
+          "hint": "n/(n+2) = 1 - 2/(n+2) yaz! İkinci toplamı 1/x² ile çekip -ln(1-x) - x - x²/2 elde et!",
+          "solTitle": "Hoca Tarzı Resmi Çözüm Anahtarı",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayon R = 1 & Divergence aux Extrémités",
+              "content": "<p>Posons $a_n = \\frac{n}{n+2} > 0$. Par la règle de d'Alembert : $\\frac{a_{n+1}}{a_n} = \\frac{(n+1)(n+2)}{n(n+3)} \\to 1 \\implies \\mathbf{R = 1}$.<br>En $x = \\pm 1$, $|a_n (\\pm 1)^n| = \\frac{n}{n+2} \\to 1 \\neq 0$ : le terme général ne tend pas vers $0$, donc la série <strong>diverge grossièrement</strong> aux deux extrémités. Domaine : $\\mathbf{]-1, 1[}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Régularité C^∞, S'(x) et Primitive",
+              "content": "<p>Toute série entière est de classe $C^\\infty$ sur son intervalle ouvert de convergence $]-1, 1[$, et se dérive / s'intègre terme à terme :$$S'(x) = \\sum_{n=1}^{+\\infty} \\frac{n^2}{n+2} x^{n-1}, \\qquad \\int_0^x S(t)\\,dt = \\sum_{n=1}^{+\\infty} \\frac{n}{(n+1)(n+2)} x^{n+1}$$</p>"
+            },
+            {
+              "title": "Étape 3 : Expression Explicite & Vérification en 0",
+              "content": "<p>Pour $x \\in ]-1, 1[\\setminus\\{0\\}$, écrivons $\\frac{n}{n+2} = 1 - \\frac{2}{n+2}$ :$$S(x) = \\sum_{n=1}^\\infty x^n - \\frac{2}{x^2}\\sum_{n=1}^\\infty \\frac{x^{n+2}}{n+2} = \\frac{x}{1-x} - \\frac{2}{x^2}\\left(-\\ln(1-x) - x - \\frac{x^2}{2}\\right)$$$$\\mathbf{S(x) = \\frac{1}{1-x} + \\frac{2}{x} + \\frac{2\\ln(1-x)}{x^2}}$$<strong>Vérification en $0$ :</strong> Par DL en $0$, $\\frac{1}{1-x} = 1 + x + o(x)$ et $\\frac{2\\ln(1-x)}{x^2} = -\\frac{2}{x} - 1 - \\frac{2}{3}x + o(x)$, donc $S(x) = \\frac{1}{3}x + o(x) \\to \\mathbf{0 = S(0)}$ (et le 1er terme $\\frac{1}{3}x$ coïncide!). $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12q_ex2",
+          "name": "Quiz 2 Prova A • Soru 2 : Paramètre α — f_α(x, y) = x²y / (x² + y²)^α",
+          "subtitle": "Quiz 1 Q1 + TD 12 Ex 8 Sentezi — 3 Vaka (α < 3/2, α = 3/2, α > 3/2)",
+          "tag": "PROVA A • 20 DK",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Quiz 2 Prova A • Question 2 (Quiz 1 Q1 + TD 12 Ex 8 Tarzı — 20 dk) :</strong><br>Soit $\\alpha > 0$. On considère $f_\\alpha(x, y) = \\dfrac{x^2 y}{(x^2 + y^2)^\\alpha}$ pour $(x, y) \\neq (0, 0)$.<br>Étudier, suivant les valeurs de $\\alpha$, l'existence et la valeur de $\\lim_{(x,y)\\to(0,0)} f_\\alpha(x, y)$. Justifier rigoureusement.</p>",
+          "hint": "Kutupsalda f_α = r^{3 - 2α} cos²θ sinθ! Eşik değer 3 - 2α = 0 ⇔ α = 3/2. Mutlaka Cas 1, Cas 2, Cas 3 + Conclusion yaz!",
+          "solTitle": "Hoca Tarzı Resmi Çözüm Anahtarı",
+          "steps": [
+            {
+              "title": "Étape 1 : Passage en Coordonnées Polaires",
+              "content": "<p>Posons $x = r\\cos\\theta$, $y = r\\sin\\theta$ ($r > 0$). Alors :$$f_\\alpha(r\\cos\\theta, r\\sin\\theta) = \\frac{r^3 \\cos^2\\theta \\sin\\theta}{r^{2\\alpha}} = r^{3 - 2\\alpha} \\cos^2\\theta \\sin\\theta$$Remarquons que sur les axes ($x = 0$ ou $y = 0$), $f_\\alpha = 0 \\to 0$ pour tout $\\alpha > 0$. Distinguons trois cas.</p>"
+            },
+            {
+              "title": "Étape 2 : Cas 1 (0 < α < 3/2) — Majoration Uniforme",
+              "content": "<p><strong>Cas 1 : $0 < \\alpha < \\frac{3}{2}$.</strong> Alors $3 - 2\\alpha > 0$. Comme $|\\cos^2\\theta \\sin\\theta| \\le 1$ pour tout $\\theta \\in \\mathbb{R}$, on a :$$|f_\\alpha(r\\cos\\theta, r\\sin\\theta)| \\le r^{3 - 2\\alpha} \\xrightarrow[r\\to 0^+]{} 0$$La majoration étant indépendante de $\\theta$, par le théorème des gendarmes, $\\mathbf{\\lim_{(x,y)\\to(0,0)} f_\\alpha(x,y) = 0}$.</p>"
+            },
+            {
+              "title": "Étape 3 : Cas 2 (α = 3/2) & Cas 3 (α > 3/2) + Conclusion",
+              "content": "<p><strong>Cas 2 : $\\alpha = \\frac{3}{2}$.</strong> $f_{3/2}(r\\cos\\theta, r\\sin\\theta) = \\cos^2\\theta\\sin\\theta$. Sur l'axe $Ox$ ($\\theta=0$), vaut $0$ ; sur $y = x$ ($x > 0$, $\\theta=\\frac{\\pi}{4}$), vaut $\\frac{\\sqrt{2}}{4} \\neq 0$. Donc <strong>pas de limite</strong>.<br><strong>Cas 3 : $\\alpha > \\frac{3}{2}$.</strong> Alors $3 - 2\\alpha < 0$. Sur l'axe $Ox$, $f_\\alpha(x,0) = 0 \\to 0$, tandis que sur $y = x$ ($x > 0$), $f_\\alpha(x, x) = \\frac{x^3}{(2x^2)^\\alpha} = \\frac{1}{2^\\alpha} x^{3 - 2\\alpha} \\xrightarrow[x\\to 0^+]{} +\\infty \\neq 0$. Donc <strong>pas de limite</strong>.<br><strong>Conclusion.</strong> $f_\\alpha$ admet une limite en $(0,0)$ si et seulement si $\\mathbf{0 < \\alpha < \\frac{3}{2}}$, et cette limite vaut $\\mathbf{0}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12q_ex3",
+          "name": "Quiz 2 Prova B • Soru 1 : Norme N(x) = ‖x‖₁ + 2‖x‖∞ & Points d'Accumulation",
+          "subtitle": "TD 11 Ex 4 & Ex 6 Sentezi — Norm denkliği + A = {((-1)ⁿ/n, 1/n²)} yığılma noktaları",
+          "tag": "PROVA B • 20 DK",
+          "concepts": [
+            "normes_equivalentes_rn",
+            "point_accumulation_rn"
+          ],
+          "enonce": "<p><strong>Quiz 2 Prova B • Question 1 (TD 11 Topoloji Tarzı — 20 dk) :</strong><br>(1) Pour $x \\in \\mathbb{R}^n$, on pose $N(x) = \\|x\\|_1 + 2\\|x\\|_\\infty$. Montrer que $N$ est une norme sur $\\mathbb{R}^n$ et qu'elle est équivalente à $\\|\\cdot\\|_\\infty$ (expliciter les constantes $\\alpha, \\beta > 0$).<br>(2) Soit $A = \\left\\{ u_n = \\left(\\dfrac{(-1)^n}{n}, \\, \\dfrac{1}{n^2}\\right) : n \\ge 1 \\right\\} \\subset \\mathbb{R}^2$. Montrer par la définition que $(0,0)$ est un point d'accumulation de $A$, que $(-1, 1)$ ne l'est pas, et déterminer tous les points d'accumulation de $A$.</p>",
+          "hint": "‖x‖∞ ≤ ‖x‖₁ ≤ n‖x‖∞ eşitsizliğine her iki tarafa 2‖x‖∞ ekle: 3‖x‖∞ ≤ N(x) ≤ (n+2)‖x‖∞! A için ‖u_n‖∞ = 1/n kullan!",
+          "solTitle": "Hoca Tarzı Resmi Çözüm Anahtarı",
+          "steps": [
+            {
+              "title": "Étape 1 : Preuve de Norme & Équivalence (α = 3, β = n + 2)",
+              "content": "<p>(1) Comme $\\|\\cdot\\|_1$ et $\\|\\cdot\\|_\\infty$ sont des normes sur $\\mathbb{R}^n$ :<br>• <strong>Séparation :</strong> $N(x) = 0 \\implies \\|x\\|_1 + 2\\|x\\|_\\infty = 0 \\implies \\|x\\|_\\infty = 0 \\implies x = 0$ (réciproque évidente).<br>• <strong>Homogénéité :</strong> $N(\\lambda x) = |\\lambda|\\|x\\|_1 + 2|\\lambda|\\|x\\|_\\infty = |\\lambda| N(x)$.<br>• <strong>Inégalité triangulaire :</strong> $N(x+y) \\le (\\|x\\|_1+\\|y\\|_1) + 2(\\|x\\|_\\infty+\\|y\\|_\\infty) = N(x) + N(y)$.<br>De plus, d'après $\\|x\\|_\\infty \\le \\|x\\|_1 \\le n\\|x\\|_\\infty$, en ajoutant $2\\|x\\|_\\infty$ :$$\\mathbf{3\\|x\\|_\\infty \\le N(x) \\le (n+2)\\|x\\|_\\infty}$$Avec $\\alpha = 3 > 0$ et $\\beta = n+2 > 0$, $N$ est équivalente à $\\|\\cdot\\|_\\infty$.</p>"
+            },
+            {
+              "title": "Étape 2 : Points d'Accumulation de A",
+              "content": "<p>(2) Avec la norme $\\|\\cdot\\|_\\infty$, $\\|u_n - (0,0)\\|_\\infty = \\max\\left(\\frac{1}{n}, \\frac{1}{n^2}\\right) = \\frac{1}{n}$.<br>• Pour tout $\\varepsilon > 0$, il existe $n > \\frac{1}{\\varepsilon}$ tel que $u_n \\in A \\setminus \\{(0,0)\\}$ et $\\|u_n\\|_\\infty < \\varepsilon \\implies \\mathbf{(0,0)}$ <strong>est point d'accumulation</strong> (et $(0,0) \\notin A$).<br>• Pour $u_1 = (-1, 1)$ et tout $n \\ge 2$, $\\frac{1}{n^2} \\le \\frac{1}{4}$, donc $\\|u_n - u_1\\|_\\infty \\ge \\left|1 - \\frac{1}{n^2}\\right| \\ge \\frac{3}{4}$. Ainsi $B_\\infty(u_1, 3/4) \\cap (A \\setminus \\{u_1\\}) = \\emptyset \\implies (-1, 1)$ <strong>est isolé</strong> (pas point d'accumulation).<br>• Comme $u_n \\to (0,0)$, tout $p \\neq (0,0)$ admet un voisinage contenant au plus un nombre fini d'éléments de $A$ $\\implies$ l'unique point d'accumulation est $\\mathbf{A' = \\{(0,0)\\}}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12q_ex4",
+          "name": "Quiz 2 Prova B • Soru 2 : Limites — Courbe y=x², Majoration & ε-δ",
+          "subtitle": "TD 12 Ex 4, 5, 6 Karma Paketi — 3 farklı yöntemin tek soruda sınanması",
+          "tag": "PROVA B • 20 DK",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Quiz 2 Prova B • Question 2 (TD 12 3-Yöntem Paketi — 20 dk) :</strong><br>(a) Étudier la limite en $(0,0)$ de $g(x, y) = \\dfrac{x^2 y}{x^4 + y^2}$ (droites $y = mx$, puis courbe $y = x^2$).<br>(b) Calculer par majoration $\\lim_{(x,y)\\to(0,0)} \\dfrac{1 - \\cos(x^2 + y^2)}{\\sqrt{x^2 + y^2}}$.<br>(c) Par la définition ($\\varepsilon$–$\\delta$), montrer que $\\lim_{(x,y)\\to(2,-1)} xy = -2$.</p>",
+          "hint": "(a) y = x² → 1/2 ≠ 0! (b) 1 - cos u ≤ u²/2 ⇒ ≤ (1/2)(x²+y²)^{3/2} → 0! (c) h=x-2, k=y+1 ⇒ xy+2 = -h + 2k + hk ⇒ δ = min(1, ε/4)!",
+          "solTitle": "Hoca Tarzı Resmi Çözüm Anahtarı",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) Droites vs Courbe y = x²",
+              "content": "<p>Sur $x = 0$ ($y \\neq 0$) : $g(0, y) = 0 \\to 0$. Sur toute droite $y = mx$ ($m \\neq 0, x \\neq 0$) : $g(x, mx) = \\frac{mx^3}{x^4 + m^2 x^2} = \\frac{mx}{x^2 + m^2} \\to 0$.<br>En revanche, sur la parabole $y = x^2$ ($x \\neq 0$) :$$g(x, x^2) = \\frac{x^4}{x^4 + x^4} = \\frac{1}{2} \\xrightarrow[x\\to 0]{} \\frac{1}{2} \\neq 0$$<strong>Conclusion :</strong> $g$ n'admet <strong>pas de limite</strong> en $(0,0)$.</p>"
+            },
+            {
+              "title": "Étape 2 : (b) Majoration par 0 ≤ 1 - cos u ≤ u²/2",
+              "content": "<p>Pour tout $(x, y) \\neq (0,0)$, en posant $u = x^2 + y^2$ et en utilisant $0 \\le 1 - \\cos u \\le \\frac{u^2}{2}$ :$$0 \\le \\frac{1 - \\cos(x^2 + y^2)}{\\sqrt{x^2 + y^2}} \\le \\frac{(x^2 + y^2)^2}{2\\sqrt{x^2 + y^2}} = \\frac{1}{2}(x^2 + y^2)^{3/2} \\xrightarrow[(x,y)\\to(0,0)]{} 0$$Par le théorème des gendarmes, la limite vaut $\\mathbf{0}$.</p>"
+            },
+            {
+              "title": "Étape 3 : (c) Preuve ε - δ en (2, -1)",
+              "content": "<p>Soit $\\varepsilon > 0$. Posons $h = x - 2$ et $k = y + 1$ :$$xy - (-2) = (2 + h)(-1 + k) + 2 = -h + 2k + hk$$Choisissons $\\mathbf{\\delta = \\min\\left(1, \\frac{\\varepsilon}{4}\\right) > 0}$. Si $\\|(x,y) - (2,-1)\\|_\\infty < \\delta$, alors $|h| < \\delta \\le 1$ et $|k| < \\delta$, donc $|hk| < \\delta^2 \\le \\delta$, et :$$|xy + 2| \\le |h| + 2|k| + |h|\\,|k| < \\delta + 2\\delta + \\delta = 4\\delta \\le \\varepsilon$$D'où $\\mathbf{\\lim_{(x,y)\\to(2,-1)} xy = -2}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12q_ex5",
+          "name": "Quiz 2 Prova C • Soru 1 : Produit de Cauchy e^{-x} · 1/(1-x) & Rayon Exact",
+          "subtitle": "TD 11 Ex 2 İkizi — c_n - c_{n-1} = (-1)ⁿ/n!, EDO ve kesin R = 1 ispatı",
+          "tag": "PROVA C • 20 DK",
+          "concepts": [
+            "produit_cauchy_entieres",
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>Quiz 2 Prova C • Question 1 (TD 11 Ex 2 İkizi — 20 dk) :</strong><br>Soient $A(x) = \\sum_{n=0}^\\infty \\dfrac{(-1)^n}{n!} x^n$ et $B(x) = \\sum_{n=0}^\\infty x^n$.<br>(1) Rayons de convergence $R_A, R_B$.<br>(2) Calculer $c_n$ dans le produit de Cauchy $A(x)B(x) = \\sum c_n x^n$, et montrer que $\\forall n \\ge 1, \\; c_n - c_{n-1} = \\frac{(-1)^n}{n!}$.<br>(3) Exprimer $f(x) = \\sum c_n x^n$ et vérifier $(1-x)f'(x) - f(x) = -e^{-x}$.<br>(4) Déterminer le rayon de convergence exact de $\\sum c_n x^n$.</p>",
+          "hint": "c_n = ∑_{k=0}^n (-1)^k / k! doğrudan e⁻¹ serisinin kısmi toplamıdır! Dolayısıyla c_n → e⁻¹ ≠ 0 ⇒ x=1'de ıraksar ⇒ R = 1!",
+          "solTitle": "Hoca Tarzı Resmi Çözüm Anahtarı",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayons & Coefficients c_n",
+              "content": "<p>(1) $A(x) = e^{-x}$ ($R_A = +\\infty$) et $B(x) = \\frac{1}{1-x}$ ($R_B = 1$).<br>(2) Par produit de Cauchy pour $|x| < 1$ : $\\mathbf{c_n = \\sum_{k=0}^n \\frac{(-1)^k}{k!} \\cdot 1 = \\sum_{k=0}^n \\frac{(-1)^k}{k!}}$.<br>Pour tout $n \\ge 1$, $c_n - c_{n-1} = \\mathbf{\\frac{(-1)^n}{n!}}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Somme, EDO & Rayon Exact (R = 1)",
+              "content": "<p>(3) Sur $]-1, 1[$, $f(x) = \\frac{e^{-x}}{1-x}$, soit $(1-x)f(x) = e^{-x}$. En dérivant : $\\mathbf{(1-x)f'(x) - f(x) = -e^{-x}}$.<br>(4) D'une part, $R \\ge \\min(R_A, R_B) = 1$. D'autre part, $c_n = \\sum_{k=0}^n \\frac{(-1)^k}{k!} \\xrightarrow[n\\to\\infty]{} e^{-1} > 0$, donc le terme général en $x = 1$ ne tend pas vers $0$ : la série diverge en $x=1$, d'où $R \\le 1$. <strong>Conclusion :</strong> $\\mathbf{R = 1}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12q_ex6",
+          "name": "Quiz 2 Prova C • Soru 2 : Domaine, Lignes de Niveau & Paramètre α (|x|^α y)",
+          "subtitle": "TD 12 Ex 1, 3, 8 Sentezi — Halka tanım kümesi, 0 < c ≤ 1 tuzağı ve α > 1 ⇔ limit 0",
+          "tag": "PROVA C • 20 DK",
+          "concepts": [
+            "lignes_niveau_domaine",
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Quiz 2 Prova C • Question 2 (TD 12 Sentez — 20 dk) :</strong><br>(1) Déterminer le domaine maximal de $f(x, y) = \\dfrac{\\ln(x^2 + y^2 - 1)}{\\sqrt{4 - x^2 - y^2}}$.<br>(2) Pour $g(x, y) = e^{-(x^2 + y^2)}$, déterminer les lignes de niveau $L_c$ et les valeurs de $c$ pour lesquelles $L_c \\neq \\emptyset$.<br>(3) Pour $\\alpha > 0$, étudier suivant $\\alpha$ la limite en $(0,0)$ de $h_\\alpha(x, y) = \\dfrac{|x|^\\alpha y}{x^2 + y^2}$.</p>",
+          "hint": "(2)'de e^{-(x²+y²)} sadece ]0, 1] aralığında değer alır! (3)'te kutupsalda r^{α-1} |cos θ|^α sin θ ⇒ kritik eşik α = 1!",
+          "solTitle": "Hoca Tarzı Resmi Çözüm Anahtarı",
+          "steps": [
+            {
+              "title": "Étape 1 : Domaine de f & Lignes de Niveau de g",
+              "content": "<p>(1) Conditions : $x^2 + y^2 - 1 > 0$ et $4 - x^2 - y^2 > 0 \\iff \\mathbf{1 < x^2 + y^2 < 4}$ (couronne circulaire ouverte entre les rayons $1$ et $2$).<br>(2) $D_g = \\mathbb{R}^2$. $e^{-(x^2+y^2)} = c \\iff x^2 + y^2 = -\\ln c$. Comme $x^2 + y^2 \\ge 0$, il faut $c > 0$ et $-\\ln c \\ge 0 \\iff \\mathbf{0 < c \\le 1}$ :<br>• Si $c = 1$ : $L_1 = \\{(0,0)\\}$ (un seul point).<br>• Si $0 < c < 1$ : cercle centré en $(0,0)$ de rayon $\\sqrt{-\\ln c}$.<br>• Si $c \\le 0$ ou $c > 1$ : $L_c = \\emptyset$.</p>"
+            },
+            {
+              "title": "Étape 2 : Discussion en α pour h_α(x, y) = |x|^α y / (x² + y²)",
+              "content": "<p>(3) En coordonnées polaires ($r > 0$) : $h_\\alpha(r\\cos\\theta, r\\sin\\theta) = r^{\\alpha - 1} |\\cos\\theta|^\\alpha \\sin\\theta$. Sur les axes, $h_\\alpha = 0 \\to 0$.<br>• <strong>Cas 1 ($\\alpha > 1$) :</strong> $\\alpha - 1 > 0$ et $|h_\\alpha| \\le r^{\\alpha - 1} \\xrightarrow{r\\to 0^+} 0$ uniformément en $\\theta \\implies \\mathbf{\\lim_{(0,0)} h_\\alpha = 0}$.<br>• <strong>Cas 2 ($\\alpha = 1$) :</strong> $|\\cos\\theta|\\sin\\theta$ vaut $0$ sur $Ox$ et $\\frac{1}{2}$ sur $y = x$ ($x > 0$) $\\implies$ <strong>pas de limite</strong>.<br>• <strong>Cas 3 ($0 < \\alpha < 1$) :</strong> sur $y = x$ ($x > 0$), $h_\\alpha(x, x) = \\frac{1}{2} x^{\\alpha - 1} \\to +\\infty \\neq 0 \\implies$ <strong>pas de limite</strong>.<br><strong>Conclusion.</strong> $h_\\alpha$ admet une limite en $(0,0)$ si et seulement si $\\mathbf{\\alpha > 1}$, et cette limite vaut $\\mathbf{0}$. $\\blacksquare$</p>"
+            }
+          ]
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(239,68,68,0.12), rgba(245,158,11,0.10)); border-left: 4px solid #ef4444; border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">🎯 MAT201 Quiz 1 Resmi Çözümünden Çıkarılan Hoca DNA'sı</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Quiz 1 (40 dk • 2 Soru) formatının TD 11 &amp; TD 12'ye birebir uyarlaması.</p>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">Quiz 1 Başındaki 4 Katı Puanlama Kuralı (Birebir Sınav Kağıdından!)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Süre &amp; Format:</strong> <strong>40 dakika, tam 2 büyük soru!</strong> (Yarın muhtemelen 1 soru TD 11'den, 1 soru TD 12'den gelecek — her soru 50 puan gibi ağır!)</li>\n      <li><strong>« Toute réponse correcte non justifiée n'obtiendra aucun crédit. »</strong> — Sadece sonuç yazmak <strong>0 puan!</strong></li>\n      <li><strong>« Les résultats du cours peuvent être utilisés à condition d'être clairement cités. »</strong> — Kullandığın teoremin adını <strong>mutlaka yaz</strong> (<em>d'après le théorème des gendarmes / par la règle de d'Alembert / d'après la caractérisation séquentielle / par unicité du DSE</em>).</li>\n      <li><strong>Hoca'nın İmzası — 3 Vaka + Conclusion:</strong> Quiz 1 Soru 1'de $\\alpha \\in \\mathbb{R}$ parametresine göre <strong><code>Distinguons trois cas : Cas 1, Cas 2, Cas 3</code> + <code>Conclusion.</code></strong> kurgusu var! TD 12 Ex 8 ($f_\\alpha(x,y) = \\frac{xy}{(x^2+y^2)^\\alpha}$) bu şablonun <strong>birebir aynısı!</strong></li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ Yarınki Quiz 2 İçin En Yüksek Olasılıklı 2 Soru Komboları</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Soru 1 (TD 11 — 20 dk):</strong> Ya bir <strong>Kuvvet Serisi Tam İncelemesi</strong> ($R$, uç noktalar, $C^\\infty$, $S'$, $\\int S$, açık toplam veya Cauchy çarpımı + kesin $R=1$), ya da <strong>Norm + Denkliği / Birim Yuvarlar + Yığılma Noktası</strong> ispatı!</li>\n      <li><strong>Soru 2 (TD 12 — 20 dk):</strong> Ya <strong>$\\alpha$-Parametreli Kutupsal Limit Tartışması</strong> ($\\frac{x^p y^q}{(x^2+y^2)^\\alpha}$ — 3 vaka: eşik altı, eşik, eşik üstü!), ya da <strong>2–3 şıklı Limit Paketi</strong> (1 tane $y = x^k$ eğrisiyle çürütme + 1 tane majorasyonla $0$ + 1 tane tanım kümesi/seviye eğrisi veya $\\varepsilon$-$\\delta$)!</li>\n    </ul>\n  </div>\n</div>\n<hr style=\"margin: 28px 0; border: none; border-top: 1px dashed var(--border-subtle);\">\n<div class=\"theory-box tip\">\n  <div class=\"theory-box-title\">📝 Kağıda Direkt Yazılacak Hoca Tarzı Fransızca İskelet</div>\n  <div class=\"theory-box-body\">\n    <p><strong>1) $\\alpha$-Parametreli Limit Sorusunda (Quiz 1 Q1 &amp; TD 12 Ex 8 stili):</strong></p>\n    <ul>\n      <li><em>« Passons en coordonnées polaires : posons $x = r\\cos\\theta$, $y = r\\sin\\theta$ avec $r > 0$. On obtient $f_\\alpha(r\\cos\\theta, r\\sin\\theta) = r^{p - 2\\alpha}\\, g(\\theta)$. »</em></li>\n      <li><em>« Distinguons trois cas selon la valeur de $\\alpha$ : »</em></li>\n      <li><em>« <strong>Cas 1 ($p - 2\\alpha > 0$) :</strong> Comme $|g(\\theta)| \\le M$ pour tout $\\theta \\in \\mathbb{R}$, on a $|f_\\alpha(r\\cos\\theta, r\\sin\\theta)| \\le M r^{p-2\\alpha} \\xrightarrow{r \\to 0^+} 0$ indépendamment de $\\theta$. Donc $\\lim_{(0,0)} f_\\alpha = 0$. »</em></li>\n      <li><em>« <strong>Cas 2 ($p - 2\\alpha = 0$) :</strong> Sur les axes $f_\\alpha = 0 \\to 0$, tandis que sur $y = x$ ($x > 0$), $f_\\alpha(x,x) = c \\neq 0$. Donc $f_\\alpha$ n'admet pas de limite en $(0,0)$. »</em></li>\n      <li><em>« <strong>Cas 3 ($p - 2\\alpha < 0$) :</strong> Sur les axes $f_\\alpha = 0 \\to 0$, tandis que sur $y = x$ ($x > 0$), $f_\\alpha(x,x) \\to +\\infty$. Donc pas de limite. »</em></li>\n      <li><em>« <strong>Conclusion.</strong> $f_\\alpha$ admet une limite en $(0,0)$ si et seulement si $\\alpha < p/2$, et cette limite vaut $0$. »</em></li>\n    </ul>\n    <p style=\"margin-top:10px;\"><strong>2) Uç Noktalarda / Cauchy Çarpımında Yarıçap (TD 11 stili):</strong></p>\n    <ul>\n      <li><em>« D'une part, par le théorème du produit de Cauchy, $R \\ge \\min(R_A, R_B) = 1$. D'autre part, $|c_n| \\to e^{-1} \\neq 0$, donc le terme général en $x=1$ ne tend pas vers $0$ : la série diverge grossièrement, d'où $R \\le 1$. <strong>Conclusion :</strong> $R = 1$. »</em></li>\n    </ul>\n  </div>\n</div>\n"
     }
   }
 }
