@@ -102,9 +102,27 @@ window.COURSES_MANIFEST = {
         "title": "Modül 8: Vize Master, Karar Ağaçları & Quiz Arşivi",
         "shortTitle": "Vize Master & Karar Ağaçları",
         "exerciseCount": 8
+      },
+      {
+        "id": "seriler_mod9",
+        "title": "Modül 9: TD 10 - Séries Entières II (Kuvvet Serileri İleri Teknikler)",
+        "shortTitle": "TD-10: Séries Entières II",
+        "exerciseCount": 6
+      },
+      {
+        "id": "seriler_mod10",
+        "title": "Modül 10: TD 11 - Séries Entières & Topologie de ℝⁿ ★ QUIZ",
+        "shortTitle": "TD-11: DSE & Topoloji ★ QUIZ",
+        "exerciseCount": 6
+      },
+      {
+        "id": "seriler_mod11",
+        "title": "Modül 11: TD 12 - Fonctions de Plusieurs Variables & Limites ★ QUIZ",
+        "shortTitle": "TD-12: Çok Değişkenli Limit ★ QUIZ",
+        "exerciseCount": 9
       }
     ],
-    "totalExercises": 63
+    "totalExercises": 85
   },
   "fiz101_fizik": {
     "code": "FIZ101",

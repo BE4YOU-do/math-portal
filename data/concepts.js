@@ -515,5 +515,56 @@ const conceptsDB = {
         definition: "• **Jeu à somme nulle (Sıfır toplamlı) :** Pour tout profil $s$, $\\sum_{i=1}^n u_i(s) = 0$ (ce que gagne un joueur est exactement perdu par l'autre, ex. Pièces assorties).\n• **Jeu symétrique (Simetrik oyun) :** Les récompenses et pénalités sont identiques pour chaque joueur (ex. Dilemme du prisonnier, Faucon–Colombe).",
         intuition: "Her oyun sıfır toplamlı değildir! Mahkumlar Açmazı ve Cournot sıfır toplamlı DEĞİLDİR (işbirliği ile toplam pasta büyüyebilir). Eşleşen Paralar ise tam sıfır toplamlıdır: $(-1, 1)$ ve $(1, -1)$.",
         redaction: "Dans ce jeu à somme nulle, $u_1(s) + u_2(s) = 0$ pour toute issue $s$ : le gain d'un joueur correspond exactement à la perte de l'autre."
+    },
+    // =========================================================================
+    // 6. MAT201 (EK — TD 10, TD 11 & TD 12 QUIZ 2)
+    // =========================================================================
+    'rayon_convergence_entieres': {
+        title: "Rayon de Convergence, Régularité C^∞ & DSE Usuels (Kuvvet Serileri)",
+        course: "mat201_seriler",
+        badge: "Teorem • MAT201",
+        definition: "Pour une série entière $\\sum a_n x^n$, si $|a_{n+1}/a_n| \\to L$, alors $R = 1/L$. Sur $]-R, R[$ : convergence normale sur tout $[-r, r]$ ($r < R$), somme de classe $C^\\infty$, dérivation et intégration terme à terme avec le **même rayon $R$**.\n**DSE usuels :** $e^x = \\sum \\frac{x^n}{n!}$, $\\sin x = \\sum \\frac{(-1)^n x^{2n+1}}{(2n+1)!}$, $\\cos x = \\sum \\frac{(-1)^n x^{2n}}{(2n)!}$ ($R=+\\infty$) ; $\\frac{1}{1-x} = \\sum x^n$, $-\\ln(1-x) = \\sum \\frac{x^n}{n}$ ($R=1$).",
+        intuition: "Yarıçapı bulduktan sonra **uç noktaları ($x = \\pm R$) mutlaka ayrı incele!** Genel terim $0$'a gitmiyorsa (TD 11 Ex 1'deki $n/(n+1) \\to 1$) iki uçta da kaba ıraksar.",
+        redaction: "D'après le théorème de régularité des séries entières, la fonction somme est de classe $C^\\infty$ sur $]-R, R[$ et se dérive / s'intègre terme à terme avec le même rayon de convergence $R$."
+    },
+    'produit_cauchy_entieres': {
+        title: "Produit de Cauchy de Deux Séries Entières (Cauchy Çarpımı)",
+        course: "mat201_seriler",
+        badge: "Teorem • MAT201",
+        definition: "Si $A(x) = \\sum a_n x^n$ (rayon $R_A$) et $B(x) = \\sum b_n x^n$ (rayon $R_B$), alors pour $|x| < \\min(R_A, R_B)$ : $$A(x)B(x) = \\sum_{n=0}^{+\\infty} c_n x^n \\qquad \\text{avec} \\qquad c_n = \\sum_{k=0}^n a_k b_{n-k}$$ Le rayon vérifie $R \\ge \\min(R_A, R_B)$.",
+        intuition: "TD 11 Ex 2 tuzağı: $R \\ge \\min(R_A, R_B)$ sadece alt sınırdır! Kesin $R = 1$ olduğunu göstermek için $|c_n| \\to e^{-1} \\neq 0$ olduğunu ve bu yüzden $|x|=1$'de ıraksadığını ($R \\le 1$) kanıtla!",
+        redaction: "Par le théorème du produit de Cauchy pour les séries entières, pour tout $|x| < \\min(R_A, R_B)$, $A(x)B(x) = \\sum c_n x^n$ avec $c_n = \\sum_{k=0}^n a_k b_{n-k}$."
+    },
+    'normes_equivalentes_rn': {
+        title: "Normes sur ℝⁿ, Équivalence & Boules Unités (B₁ ⊂ B₂ ⊂ B∞)",
+        course: "mat201_seriler",
+        badge: "Teorem • MAT201",
+        definition: "Une norme $N$ vérifie : (1) Séparation ($N(x)=0 \\iff x=0$), (2) Homogénéité ($N(\\lambda x)=|\\lambda|N(x)$), (3) Inégalité triangulaire. Toute norme définit la distance $d(x,y) = N(x-y)$.\nSur $\\mathbb{R}^n$ : $$\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1 \\le n\\|x\\|_\\infty \\implies B_1(0,1) \\subset B_2(0,1) \\subset B_\\infty(0,1)$$",
+        intuition: "Norm büyüdükçe birim yuvar **küçülür**! $\\mathbb{R}^2$'de $B_1$ baklava dilimi, $B_2$ daire, $B_\\infty$ karedir: Baklava $\\subset$ Daire $\\subset$ Kare.",
+        redaction: "Puisque $\\forall x \\in \\mathbb{R}^n, \\; \\|x\\|_\\infty \\le \\|x\\|_1 \\le n\\|x\\|_\\infty$, les deux normes sont équivalentes (avec $\\alpha=1$ et $\\beta=n$)."
+    },
+    'point_accumulation_rn': {
+        title: "Point d'Accumulation dans ℝⁿ (Yığılma Noktası)",
+        course: "mat201_seriler",
+        badge: "Tanım • MAT201",
+        definition: "Soit $A \\subset \\mathbb{R}^n$ et $a \\in \\mathbb{R}^n$. Le point $a$ est un **point d'accumulation** de $A$ si : $$\\forall \\varepsilon > 0, \\qquad \\big(B(a, \\varepsilon) \\setminus \\{a\\}\\big) \\cap A \\neq \\emptyset$$",
+        intuition: "Bir noktanın yığılma noktası olması için kümenin içinde olması gerekmez (TD 11 Ex 6: $(0,0) \\notin A$ ama yığılma noktasıdır). İzole bir nokta ($(1,-1) \\in A$) etrafında başka $A$ elemanı içermeyen bir $\\varepsilon$-yuvarı varsa yığılma noktası DEĞİLDİR!",
+        redaction: "Pour tout $\\varepsilon > 0$, il existe un point $u_n \\in A \\setminus \\{a\\}$ tel que $\\|u_n - a\\|_\\infty < \\varepsilon$, donc $a$ est un point d'accumulation de $A$."
+    },
+    'lignes_niveau_domaine': {
+        title: "Domaine de Définition Maximal & Lignes de Niveau (Tanım Kümesi & Seviye Eğrileri)",
+        course: "mat201_seriler",
+        badge: "Tanım • MAT201",
+        definition: "Pour $f : D_f \\subset \\mathbb{R}^2 \\to \\mathbb{R}$, la **ligne de niveau $c \\in \\mathbb{R}$** est l'ensemble : $$L_c = \\{(x, y) \\in D_f \\mid f(x, y) = c\\}$$ Pour une fonction vectorielle $F = (f_1, \\dots, f_p) : D_F \\subset \\mathbb{R}^n \\to \\mathbb{R}^p$, $D_F = \\bigcap_{k=1}^p D_{f_k}$.",
+        intuition: "TD 12 Ex 1–3: $\\ln(u) \\implies u > 0$, $\\sqrt{u} \\implies u \\ge 0$, payda $\\neq 0$. Seviye eğrisinde $L_c \\subset D_f$ kısıtını unutma (örn. $x/y = c$ doğrularından $(0,0)$ çıkarılır!).",
+        redaction: "La ligne de niveau $c$ est $L_c = \\{(x,y) \\in D_f \\mid f(x,y) = c\\}$, qui est non vide pour tout $c \\in \\mathbb{R}$."
+    },
+    'limites_plusieurs_variables': {
+        title: "Limites de Fonctions de Plusieurs Variables en (0,0) (Çok Değişkenli Limitler)",
+        course: "mat201_seriler",
+        badge: "Yöntem • MAT201",
+        definition: "• **Pour prouver la NON-existence :** Exhiber deux suites $u_n, v_n \\to (0,0)$ ou deux chemins ($y=0$, $y=x$, $y=x^k$) donnant des limites différentes.\n• **Pour prouver l'existence ($=\\ell$) :** Majoration indépendante de la direction ($|xy| \\le \\frac{x^2+y^2}{2}$, $1-\\cos u \\le \\frac{u^2}{2}$) ou coordonnées polaires **uniformes en $\\theta$** : $|f(r\\cos\\theta, r\\sin\\theta) - \\ell| \\le \\varphi(r) \\to 0$.",
+        intuition: "Sınavın 1 numaralı tuzağı (TD 12 Ex 5b): Tüm $y = mx$ doğrularında limit $0$ çıksa bile limit olmayabilir ($y = x^3$ eğrisini dene)! Kutupsalda $r^p g(\\theta)$ için $p > 0$ ve $g$ sınırlıysa limit $0$, $p \\le 0$ ise limit YOK!",
+        redaction: "En coordonnées polaires, $|f(r\\cos\\theta, r\\sin\\theta)| \\le \\varphi(r) \\xrightarrow[r\\to 0^+]{} 0$ uniformément en $\\theta$, donc $\\lim_{(x,y)\\to(0,0)} f(x,y) = 0$."
     }
 };

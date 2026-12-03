@@ -1913,6 +1913,606 @@ window.COURSES_DB["mat201_seriler"] = {
         }
       ],
       "theoryContent": "\n<div class=\"theory-chapter-header\">\n  <span class=\"theory-kicker\">VİZE MASTER &amp; HIZLI ÇALIŞMA ROTASI</span>\n  <h2 class=\"theory-title\">🚀 MAT201 Vize Express Çalışma Rotası (12 Kritik Soru Arketipi)</h2>\n</div>\n\n<p class=\"theory-prose\" style=\"font-size: 1.05rem; line-height: 1.7;\">\n  Başka sınavların da varken 60 sorunun hepsiyle vakit kaybetmek zorunda değilsin! Aşağıdaki rota, Galatasaray Üniversitesi MAT201 vize sınavlarında çıkan soruların <strong>%90'ını oluşturan 12 temel sınav arketipini</strong> kapsar. Her TD föyünden sadece bu soruları çözüp mantığını kavra, ardından hemen bir sonraki konuya geç:\n</p>\n\n<div class=\"study-roadmap-card\" style=\"background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px; margin-bottom: 22px;\">\n  <div style=\"display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px; margin-bottom: 14px;\">\n    <strong style=\"color: var(--accent-blue); font-size: 1.1rem;\">1. Aşama: TD 0 (Diziler) • Sadece 2 Soru</strong>\n    <span style=\"font-size: 0.85rem; color: var(--text-muted);\">Diğer 11 soruyu atla!</span>\n  </div>\n  <p style=\"margin-bottom: 12px; color: var(--text-main); font-size: 0.95rem;\">\n    • <strong>Soru 7 (Sıkıştırma Teoremi / Théorème des Gendarmes):</strong> Sandviç eşitsizliği kurma ve trigonometrik/faktöriyel terimleri sıfıra sıkıştırma şablonu.<br>\n    • <strong>Soru 13 ($u_{n+1} = \\sqrt{2+u_n}$ Sabit Nokta &amp; Monotonluk):</strong> Fransız ekolünün 3 adımlı vazgeçilmez sorusu: Sınırlılık $\\to$ Monotonluk $\\to$ $L = f(L)$ Sabit nokta denklemi.\n  </p>\n  <div style=\"display: flex; gap: 10px; flex-wrap: wrap;\">\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod1', 's1_ex7')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 0 • Soru 7'yi Çöz ➔</button>\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod1', 's1_ex13')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 0 • Soru 13'ü Çöz ➔</button>\n  </div>\n</div>\n\n<div class=\"study-roadmap-card\" style=\"background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px; margin-bottom: 22px;\">\n  <div style=\"display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px; margin-bottom: 14px;\">\n    <strong style=\"color: var(--accent-blue); font-size: 1.1rem;\">2. Aşama: TD 1 (Sayısal Seriler Giriş) • Sadece 2 Soru</strong>\n    <span style=\"font-size: 0.85rem; color: var(--text-muted);\">Diğer 7 soruyu atla!</span>\n  </div>\n  <p style=\"margin-bottom: 12px; color: var(--text-main); font-size: 0.95rem;\">\n    • <strong>Soru 3 (Zorunlu Şart / Divergence Grossière):</strong> Sınavda bir seriye başlarken 0. refleks: $\\lim u_n \\neq 0$ ise doğrudan <em>ıraksak</em> yazıp tam puan alırsın.<br>\n    • <strong>Soru 6 (Teleskopik Seri Toplamı):</strong> Kesirlere ayırarak kısmi toplam dizisi $S_N$ oluşturma ve limit alarak net toplamı bulma.\n  </p>\n  <div style=\"display: flex; gap: 10px; flex-wrap: wrap;\">\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod2', 's2_ex3')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 1 • Soru 3'ü Çöz ➔</button>\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod2', 's2_ex6')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 1 • Soru 6'yı Çöz ➔</button>\n  </div>\n</div>\n\n<div class=\"study-roadmap-card\" style=\"background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px; margin-bottom: 22px;\">\n  <div style=\"display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px; margin-bottom: 14px;\">\n    <strong style=\"color: var(--accent-blue); font-size: 1.1rem;\">3. Aşama: TD 3 (Pozitif Terimli Seriler) • Sadece 2 Soru</strong>\n    <span style=\"font-size: 0.85rem; color: var(--text-muted);\">Diğer 5 soruyu atla!</span>\n  </div>\n  <p style=\"margin-bottom: 12px; color: var(--text-main); font-size: 0.95rem;\">\n    • <strong>Soru 2 (Asimptotik Eşdeğerlik $\\sin(1/n)$ &amp; Riemann):</strong> $\\sin(1/n) \\sim 1/n$ ve polinom derecelerini sadeleştirip Riemann serisine bağlama.<br>\n    • <strong>Soru 5 (D'Alembert Oran Testi $\\frac{n!}{n^n}$):</strong> Pay veya paydada faktöriyel ($n!$) veya üstel ($a^n$) gördüğün an D'Alembert $\\frac{u_{n+1}}{u_n}$ testi uygula.\n  </p>\n  <div style=\"display: flex; gap: 10px; flex-wrap: wrap;\">\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod3', 's3_ex2')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 3 • Soru 2'yi Çöz ➔</button>\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod3', 's3_ex5')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 3 • Soru 5'i Çöz ➔</button>\n  </div>\n</div>\n\n<div class=\"study-roadmap-card\" style=\"background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px; margin-bottom: 22px;\">\n  <div style=\"display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px; margin-bottom: 14px;\">\n    <strong style=\"color: var(--accent-blue); font-size: 1.1rem;\">4. Aşama: TD 4 (Alterne Seriler) • Sadece 2 Soru</strong>\n    <span style=\"font-size: 0.85rem; color: var(--text-muted);\">Diğer 3 soruyu atla!</span>\n  </div>\n  <p style=\"margin-bottom: 12px; color: var(--text-main); font-size: 0.95rem;\">\n    • <strong>Soru 2 (Leibniz Kriteri CSSA):</strong> $(-1)^n$ içeren serilerde 3 şartı (pozitiflik, azalanlık, limit sıfır) sınav kağıdına yazma disiplini.<br>\n    • <strong>Soru 1 (Mutlak Yakınsaklık vs Şartlı Yakınsaklık):</strong> $\\sum |u_n|$ ıraksar ama $\\sum u_n$ Leibniz ile yakınsar $\\implies$ \"Semi-convergente\".\n  </p>\n  <div style=\"display: flex; gap: 10px; flex-wrap: wrap;\">\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod4', 's4_ex2')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 4 • Soru 2'yi Çöz ➔</button>\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod4', 's4_ex1')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 4 • Soru 1'i Çöz ➔</button>\n  </div>\n</div>\n\n<div class=\"study-roadmap-card\" style=\"background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px; margin-bottom: 22px;\">\n  <div style=\"display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px; margin-bottom: 14px;\">\n    <strong style=\"color: var(--accent-blue); font-size: 1.1rem;\">5. Aşama: TD 5 (Fonksiyon Dizileri) • Sadece 2 Soru</strong>\n    <span style=\"font-size: 0.85rem; color: var(--text-muted);\">Diğer 4 soruyu atla!</span>\n  </div>\n  <p style=\"margin-bottom: 12px; color: var(--text-main); font-size: 0.95rem;\">\n    • <strong>Soru 3 ($f_n(x) = x^n$ Süreksizlik ile CVU Çürütme):</strong> $f_n$ fonksiyonları sürekli, noktasal limit $f$ süreksiz $\\implies$ Yakınsaklık $[0, 1]$ üzerinde DÜZGÜN DEĞİLDİR (Théorème de Continuité).<br>\n    • <strong>Soru 5 (Suite Testi $x_n = 1 - 1/n$):</strong> Tepe noktası dizisi oluşturarak $\\|f_n - f\\|_\\infty \\not\\to 0$ olduğunu kanıtlama.\n  </p>\n  <div style=\"display: flex; gap: 10px; flex-wrap: wrap;\">\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod5', 's5_ex3')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 5 • Soru 3'ü Çöz ➔</button>\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod5', 's5_ex5')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 5 • Soru 5'i Çöz ➔</button>\n  </div>\n</div>\n\n<div class=\"study-roadmap-card\" style=\"background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px; margin-bottom: 22px;\">\n  <div style=\"display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px; margin-bottom: 14px;\">\n    <strong style=\"color: var(--accent-blue); font-size: 1.1rem;\">6. Aşama: TD 6 (Fonksiyon Serileri) • Sadece 2 Soru</strong>\n    <span style=\"font-size: 0.85rem; color: var(--text-muted);\">Diğer 4 soruyu atla!</span>\n  </div>\n  <p style=\"margin-bottom: 12px; color: var(--text-main); font-size: 0.95rem;\">\n    • <strong>Soru 5 (Weierstrass M-Testi / Convergence Normale):</strong> $|f_n(x)| \\le M_n$ ve $\\sum M_n < \\infty \\implies$ seri normal yakınsar, dolayısıyla düzgün yakınsar.<br>\n    • <strong>Soru 2 (Süreklilik ve Terim Terime Türev):</strong> Düzgün yakınsaklık sayesinde limit ile türev/integral işlemlerinin yer değiştirmesi.\n  </p>\n  <div style=\"display: flex; gap: 10px; flex-wrap: wrap;\">\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod6', 's6_ex5')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 6 • Soru 5'i Çöz ➔</button>\n    <button class=\"btn-stepper primary\" onclick=\"jumpToExercise('seriler_mod6', 's6_ex2')\" style=\"font-size: 0.85rem; padding: 6px 14px;\">TD 6 • Soru 2'yi Çöz ➔</button>\n  </div>\n</div>\n\n<hr style='margin: 36px 0; border: none; border-top: 1px dashed var(--border-subtle);'>\n\n<div class=\"theory-chapter-header\">\n  <span class=\"theory-kicker\">SINAV ALGORİTMASI</span>\n  <h2 class=\"theory-title\">Sayısal &amp; Fonksiyon Serileri Hızlı Karar Ağacı</h2>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">Adım 0: Genel Terim Testi (Refleks)</div>\n  <div class=\"theory-box-body\">\n    $$ \\lim_{n\\to\\infty} u_n \\neq 0 \\implies \\sum u_n \\text{ DIVERGE GROSSIÈREMENT (İşlem bitti!)} $$\n  </div>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">Pozitif Terimli Seriler İçin Karar Matrisi ($u_n \\ge 0$)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Faktöriyel ($n!$) veya Üstel ($a^n$) varsa $\\implies$ D'ALEMBERT ORAN TESTİ :</strong><br>\n      $\\lim \\frac{u_{n+1}}{u_n} = L$. ($L < 1$ CV, $L > 1$ DV).</li>\n      <li><strong>Parantezin tamamında $n$. kuvvet varsa $\\implies$ CAUCHY KÖK TESTİ :</strong><br>\n      $\\lim \\sqrt[n]{u_n} = L$. ($L < 1$ CV, $L > 1$ DV).</li>\n      <li><strong>Rasyonel veya köklü ifadeler varsa $\\implies$ ASİMPTOTİK EŞDEĞERLİK ($\\sim$) :</strong><br>\n      Pay ve paydanın en baskın terimleri alınarak $u_n \\sim \\frac{c}{n^\\alpha}$ bulunur ve Riemann serisiyle kıyaslanır.</li>\n      <li><strong>İçinde $\\ln n$ olan terimler varsa $\\implies$ BERTRAND SERİSİ / İNTEGRAL :</strong><br>\n      $\\sum \\frac{1}{n^\\alpha (\\ln n)^\\beta}$ formuna sokulur.</li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">İşareti Değişen / Alterne Seriler İçin Karar Matrisi ($(-1)^n a_n$)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>1. Hamle (Mutlak Değer):</strong> $\\sum |u_n| = \\sum a_n$ incelenir. Eğer yakınsarsa seri <strong>mutlak yakınsaktır</strong> (CV absolue).</li>\n      <li><strong>2. Hamle (Leibniz Kriteri):</strong> Eğer $\\sum |u_n|$ ıraksıyorsa, $a_n \\ge 0$, azalan ve $a_n \\to 0$ şartları kontrol edilir. Sağlanıyorsa seri <strong>şartlı yakınsaktır</strong> (Semi-convergente).</li>\n    </ol>\n  </div>\n</div>\n"
+    },
+    "seriler_mod9": {
+      "id": "seriler_mod9",
+      "title": "Modül 9: TD 10 - Séries Entières II (Kuvvet Serileri İleri Teknikler)",
+      "shortTitle": "TD-10: Séries Entières II",
+      "badge": "TD 10",
+      "breadcrumb": "MAT201 > Modül 9 > TD 10 (Séries Entières II)",
+      "description": "TD 10 (18 Kasım) tam çözümleri: Cauchy çarpımı ile binom özdeşliği, Fibonacci üreteç fonksiyonu, f(x)²=f(x²) fonksiyonel denklemi, laküner seri ∑ n! x^{n²}, Bessel tipi diferansiyel denklem ve F_p(x) integral temsilleri.",
+      "concepts": [
+        "rayon_convergence_entieres",
+        "produit_cauchy_entieres"
+      ],
+      "theoryPages": [
+        {
+          "title": "1. Kuvvet Serilerinde Yarıçap, Cauchy Çarpımı & Üreteç Fonksiyonlar",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(16,185,129,0.10), rgba(37,99,235,0.08)); border-left: 4px solid var(--accent-emerald); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">TD 10 : Séries Entières II (Kuvvet Serileri İleri Uygulamalar)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Cauchy çarpımı, üreteç fonksiyonlar, diferansiyel denklemler ve Abel sürekliliği.</p>\n</div>\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">Kuvvet Serileri 4 Temel Aracı (TD 10 Özeti)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Yakınsaklık Yarıçapı ($R$):</strong> D'Alembert kuralı ($|a_{n+1}/a_n| \\to L \\implies R = 1/L$) veya laküner serilerde ($\\sum n! x^{n^2}$) doğrudan $|u_n(x)| = n! |x|^{n^2}$ teriminin sınırlılığı / $0$'a gidişi (Lemme d'Abel) kullanılır.</li>\n      <li><strong>Cauchy Çarpımı:</strong> $A(x) = \\sum a_n x^n$ ve $B(x) = \\sum b_n x^n$ için $|x| < \\min(R_A, R_B)$ bölgesinde $A(x)B(x) = \\sum c_n x^n$, burada $c_n = \\sum_{k=0}^n a_k b_{n-k}$.</li>\n      <li><strong>Katsayıların Tekliği (Unicité du DSE):</strong> İki kuvvet serisi $0$'ın bir komşuluğunda eşitse tüm katsayıları birebir eşittir ($\\forall n, \\; a_n = b_n$).</li>\n      <li><strong>Diferansiyel Denklem Yöntemi:</strong> $]-R, R[$ üzerinde terim terim sonsuz kez türev alınabilir; $f, f', f''$ toplamlarını aynı $x^n$ kuvvetinde toplayarak katsayılar arası özyineleme bağıntısı kurulur.</li>\n    </ol>\n  </div>\n</div>\n"
+        },
+        {
+          "title": "2. Laküner Seriler, Sınırda Yakınsaklık & Abel Radyal Teoremi",
+          "html": "\n<div class=\"theory-box prop\">\n  <div class=\"theory-box-title\">Sınır Noktalarında Süreklilik (Prolongement Continu — Ex 4 &amp; Ex 6)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Her kompakt $[-r, r] \\subset ]-R, R[$ üzerinde:</strong> Kuvvet serisi <strong>daima normal yakınsaktır</strong> $\\implies$ $]-R, R[$ üzerinde $C^\\infty$'dur.</li>\n      <li><strong>Tüm $[0, R[$ üzerinde düzgün yakınsaklık:</strong> Eğer $f(x) \\to +\\infty$ ($x \\to R^-$) ise $[0, R[$ üzerinde CVU <strong>olamaz</strong> (çünkü kısmi toplamlar sınırlı iken limit fonksiyon sınırsızdır — Ex 4).</li>\n      <li><strong>Uç noktalarda ($x = \\pm 1$) süreklilik (Ex 6):</strong> $p \\ge 2$ için $\\sum \\frac{1}{(2n+1)^p}$ yakınsak olduğundan $[-1, 1]$'de <strong>normal yakınsaklık</strong> vardır. $p = 1$ için ise $[-1, 1]$'de normal yakınsaklık yoktur, ancak $x = \\pm 1$'de Leibniz ile yakınsar ve <strong>Abel Radyal Teoremi</strong> (veya $F_1(x) = \\arctan x$) gereği $[-1, 1]$'e sürekli uzanır!</li>\n    </ul>\n  </div>\n</div>\n"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "s10_ex1",
+          "name": "TD 10 • Ex 1 : Produit de Cauchy & Identité ∑ C(2k,k) C(2n-2k,n-k) = 4ⁿ",
+          "subtitle": "Merkezî binom katsayılarının kuvvet serisi A(x) = 1/√(1-4x)",
+          "tag": "TD 10",
+          "concepts": [
+            "rayon_convergence_entieres",
+            "produit_cauchy_entieres"
+          ],
+          "enonce": "<p><strong>TD 10 • Exercice 1 :</strong> On considère $A(x) = \\sum_{n=0}^{+\\infty} \\binom{2n}{n} x^n$.<br>(1) Déterminer le rayon de convergence $R$ de $A$.<br>(2) Montrer que le coefficient de $x^n$ dans $A(x)^2$ est $c_n = \\sum_{k=0}^n \\binom{2k}{k}\\binom{2n-2k}{n-k}$.<br>(3) En utilisant une relation entre deux coefficients consécutifs de $A$, montrer que $A(x)^2 = \\frac{1}{1-4x}$ pour $|x| < \\frac{1}{4}$.<br>(4) En déduire $\\sum_{k=0}^n \\binom{2k}{k}\\binom{2n-2k}{n-k} = 4^n$.</p>",
+          "hint": "a_{n+1}/a_n = (2n+2)(2n+1)/(n+1)² = 2(2n+1)/(n+1) → 4 ⇒ R = 1/4. Ayrıca (n+1)a_{n+1} = (4n+2)a_n bağıntısı A(x) için (1-4x)A'(x) = 2A(x) diferansiyel denklemini verir!",
+          "solTitle": "Ayrıntılı Sınav Çözümü (Rédaction Complète)",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayon de Convergence (R = 1/4)",
+              "content": "<p>Posons $a_n = \\binom{2n}{n} = \\frac{(2n)!}{(n!)^2} > 0$. Par la règle de d'Alembert :$$\\frac{a_{n+1}}{a_n} = \\frac{(2n+2)!}{((n+1)!)^2} \\cdot \\frac{(n!)^2}{(2n)!} = \\frac{(2n+2)(2n+1)}{(n+1)^2} = \\frac{2(2n+1)}{n+1} \\xrightarrow[n\\to+\\infty]{} 4$$Donc le rayon de convergence est $\\mathbf{R = \\frac{1}{4}}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Produit de Cauchy & Équation Différentielle pour A(x)",
+              "content": "<p>Pour $|x| < \\frac{1}{4}$, la série converge absolument. Par le produit de Cauchy : $A(x)^2 = \\sum_{n=0}^\\infty c_n x^n$ avec $c_n = \\sum_{k=0}^n a_k a_{n-k} = \\sum_{k=0}^n \\binom{2k}{k}\\binom{2n-2k}{n-k}$.<br>D'après l'étape 1, $(n+1)a_{n+1} = (4n+2)a_n$ pour tout $n \\ge 0$. Multiplions par $x^n$ et sommons sur $n \\ge 0$ :$$\\sum_{n=0}^\\infty (n+1)a_{n+1} x^n = 4x \\sum_{n=0}^\\infty n a_n x^{n-1} + 2 \\sum_{n=0}^\\infty a_n x^n \\implies A'(x) = 4x A'(x) + 2A(x)$$$(1 - 4x)A'(x) - 2A(x) = 0$$Calculons la dérivée de $h(x) = (1-4x)A(x)^2$ sur $]-1/4, 1/4[$ :$$h'(x) = -4A(x)^2 + 2(1-4x)A(x)A'(x) = 2A(x)\\big[(1-4x)A'(x) - 2A(x)\\big] = 0$$Donc $h$ est constante ! Or $h(0) = 1 \\cdot A(0)^2 = 1^2 = 1$, d'où $(1-4x)A(x)^2 = 1$, soit $\\mathbf{A(x)^2 = \\frac{1}{1-4x}}$.</p>"
+            },
+            {
+              "title": "Étape 3 : Unicité du DSE et Identité Combinatoire",
+              "content": "<p>Pour $|x| < \\frac{1}{4}$, on connaît le développement géométrique :$$\\frac{1}{1-4x} = \\sum_{n=0}^{+\\infty} (4x)^n = \\sum_{n=0}^{+\\infty} 4^n x^n$$Par unicité du développement en série entière de $A(x)^2 = \\frac{1}{1-4x}$ sur $]-1/4, 1/4[$, on identifie les coefficients de $x^n$ :$$\\mathbf{\\sum_{k=0}^n \\binom{2k}{k}\\binom{2n-2k}{n-k} = 4^n} \\quad \\blacksquare$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s10_ex2",
+          "name": "TD 10 • Ex 2 : Série Génératrice de Fibonacci & Formule de Binet",
+          "subtitle": "f(x) = x / (1 - x - x²), R = 1/φ = (√5-1)/2 ve Binet formülü",
+          "tag": "TD 10",
+          "concepts": [
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>TD 10 • Exercice 2 :</strong> Soit $(F_n)_{n\\ge 0}$ définie par $F_0 = 0, F_1 = 1, F_{n+2} = F_{n+1} + F_n$, et $f(x) = \\sum_{n=0}^\\infty F_n x^n$.<br>(1) Montrer que $R > 0$.<br>(2) Établir $(1 - x - x^2)f(x) = x$.<br>(3) En déduire $f(x)$.<br>(4) Déterminer le rayon de convergence exact $R$.<br>(5) Retrouver la formule explicite de $F_n$ (formule de Binet).</p>",
+          "hint": "Tümevarımla F_n ≤ 2^n göstererek R ≥ 1/2 > 0 bul. Sonra 1 - x - x² = (1 - φx)(1 - ψx) çarpanlarına ayırıp basit kesirlere böl!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : Positivité du Rayon (R > 0)",
+              "content": "<p>Montrons par récurrence forte que $0 \\le F_n \\le 2^n$ pour tout $n \\ge 0$ : vrai pour $n=0$ ($0 \\le 1$) et $n=1$ ($1 \\le 2$). Si vrai jusqu'au rang $n+1$, alors $F_{n+2} = F_{n+1} + F_n \\le 2^{n+1} + 2^n < 2^{n+2}$. Comme $\\sum 2^n x^n$ a pour rayon $1/2$, par comparaison $\\mathbf{R \\ge \\frac{1}{2} > 0}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Équation Algébrique & Expression de f(x)",
+              "content": "<p>Pour $|x| < R$, multiplions $F_{n+2} = F_{n+1} + F_n$ par $x^{n+2}$ et sommons sur $n \\ge 0$ :$$\\sum_{n=0}^\\infty F_{n+2} x^{n+2} = x \\sum_{n=0}^\\infty F_{n+1} x^{n+1} + x^2 \\sum_{n=0}^\\infty F_n x^n$$Or $\\sum_{n=0}^\\infty F_{n+2} x^{n+2} = f(x) - F_0 - F_1 x = f(x) - x$ et $\\sum_{n=0}^\\infty F_{n+1} x^{n+1} = f(x) - F_0 = f(x)$. D'où :$$f(x) - x = x f(x) + x^2 f(x) \\implies \\mathbf{(1 - x - x^2)f(x) = x} \\implies \\mathbf{f(x) = \\frac{x}{1 - x - x^2}}$$</p>"
+            },
+            {
+              "title": "Étape 3 : Décomposition en Éléments Simples, Rayon Exact & Formule de Binet",
+              "content": "<p>Posons $\\varphi = \\frac{1+\\sqrt{5}}{2}$ et $\\psi = \\frac{1-\\sqrt{5}}{2}$ ($\\varphi + \\psi = 1$, $\\varphi\\psi = -1$, $\\varphi - \\psi = \\sqrt{5}$). Alors $1 - x - x^2 = (1 - \\varphi x)(1 - \\psi x)$, et :$$f(x) = \\frac{1}{\\sqrt{5}}\\left(\\frac{1}{1 - \\varphi x} - \\frac{1}{1 - \\psi x}\\right) = \\frac{1}{\\sqrt{5}}\\sum_{n=0}^{+\\infty} (\\varphi^n - \\psi^n) x^n$$valable pour $|x| < \\min\\left(\\frac{1}{|\\varphi|}, \\frac{1}{|\\psi|}\\right) = \\frac{1}{\\varphi}$.<br>• <strong>Formule explicite (unicité du DSE) :</strong> $\\mathbf{F_n = \\frac{\\varphi^n - \\psi^n}{\\sqrt{5}} = \\frac{1}{\\sqrt{5}}\\left[\\left(\\frac{1+\\sqrt{5}}{2}\\right)^n - \\left(\\frac{1-\\sqrt{5}}{2}\\right)^n\\right]}$.<br>• <strong>Rayon exact :</strong> Comme $|\\psi| < 1 < \\varphi$, $F_n \\sim \\frac{\\varphi^n}{\\sqrt{5}} \\implies \\frac{F_{n+1}}{F_n} \\to \\varphi \\implies \\mathbf{R = \\frac{1}{\\varphi} = \\frac{\\sqrt{5}-1}{2}}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s10_ex3",
+          "name": "TD 10 • Ex 3 : Équation Fonctionnelle f(x)² = f(x²)",
+          "subtitle": "Katsayıların tekliği ile tüm çözümlerin bulunması: 0 ve xᵐ",
+          "tag": "TD 10",
+          "concepts": [
+            "rayon_convergence_entieres",
+            "produit_cauchy_entieres"
+          ],
+          "enonce": "<p><strong>TD 10 • Exercice 3 :</strong> Soit $f(x) = \\sum_{n=0}^\\infty a_n x^n$ de rayon $R > 0$ telle que $f(x)^2 = f(x^2)$ au voisinage de $0$.<br>(1) Montrer que $a_0 \\in \\{0, 1\\}$.<br>(2) Si $a_0 = 1$, montrer que $f \\equiv 1$.<br>(3) Si $a_0 = 0$ et $f \\not\\equiv 0$, soit $m = \\min\\{n \\ge 1 : a_n \\neq 0\\}$. Montrer que $a_m = 1$.<br>(4) Déterminer toutes les solutions.</p>",
+          "hint": "a_0 = 1 iken en küçük k ≥ 1, a_k ≠ 0 varsayıp x^k katsayısını kıyasla: 2a_0 a_k = a_{k/2} veya 0 → çelişki! a_0 = 0 iken f(x) = x^m g(x) yazıp g(0)=1 durumuna indirge!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : Valeur de a₀ & Cas a₀ = 1",
+              "content": "<p>(1) En $x = 0$ : $f(0)^2 = f(0) \\implies a_0^2 = a_0 \\implies a_0(a_0 - 1) = 0 \\implies \\mathbf{a_0 \\in \\{0, 1\\}}$.<br>(2) Supposons $a_0 = 1$ et par l'absurde $f \\not\\equiv 1$. Soit $k \\ge 1$ le plus petit entier tel que $a_k \\neq 0$. Alors $f(x) = 1 + a_k x^k + o(x^k)$, donc :$$f(x)^2 = 1 + 2a_k x^k + o(x^k) \\qquad \\text{tandis que} \\qquad f(x^2) = 1 + a_k x^{2k} + o(x^{2k})$$Comme $k < 2k$, l'identification du coefficient de $x^k$ donne $2a_k = 0 \\implies a_k = 0$, contradiction ! Donc $\\mathbf{f \\equiv 1}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Cas a₀ = 0 et Toutes les Solutions",
+              "content": "<p>(3) Si $a_0 = 0$ et $f \\not\\equiv 0$, écrivons $f(x) = x^m g(x)$ avec $g(x) = \\sum_{j=0}^\\infty a_{m+j} x^j$ de rayon $R > 0$ et $g(0) = a_m \\neq 0$.<br>L'équation $f(x)^2 = f(x^2)$ devient $x^{2m} g(x)^2 = (x^2)^m g(x^2) = x^{2m} g(x^2)$. Pour $x \\neq 0$ proche de $0$, on simplifie par $x^{2m}$ : $g(x)^2 = g(x^2)$ (et par continuité en $0$ aussi).<br>Donc $g(0)^2 = g(0)$ avec $g(0) = a_m \\neq 0 \\implies \\mathbf{a_m = 1}$.<br>(4) D'après la question (2) appliquée à $g$ (qui vérifie $g(0)=1$ et $g(x)^2=g(x^2)$), on a $g \\equiv 1$, donc $f(x) = x^m$.<br><strong>Conclusion :</strong> Les solutions sont la fonction nulle $\\mathbf{f \\equiv 0}$ et les monômes $\\mathbf{f(x) = x^m}$ ($m \\in \\mathbb{N}$). $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s10_ex4",
+          "name": "TD 10 • Ex 4 : Série Lacunaire ∑ n! x^{n²}",
+          "subtitle": "R = 1, [-r,r]'de normal yakınsaklık, [0,1['de CVU yokluğu ve lim = +∞",
+          "tag": "TD 10",
+          "concepts": [
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>TD 10 • Exercice 4 :</strong> On considère $f(x) = \\sum_{n=1}^{+\\infty} n!\\, x^{n^2}$.<br>(1) Déterminer le rayon de convergence $R$.<br>(2) Montrer la convergence normale sur tout $[-r, r]$ ($0 < r < 1$).<br>(3) En déduire que $f$ est continue sur $]-1, 1[$.<br>(4) Montrer que $f \\in C^\\infty(]-1, 1[)$.<br>(5) Étudier la convergence uniforme sur $[0, 1[$.<br>(6) Montrer que $\\lim_{x \\to 1^-} f(x) = +\\infty$.</p>",
+          "hint": "n! ≤ n^n olduğundan (n!)^{1/n²} ≤ n^{1/n} → 1, veya doğrudan |x|<1 için |u_{n+1}/u_n| = (n+1)|x|^{2n+1} → 0! [0,1['de x→1⁻ için her sonlu toplamı aşıyor ⇒ limit +∞ ve CVU olamaz!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayon de Convergence (R = 1)",
+              "content": "<p>Fixons $x \\in \\mathbb{R}^*$. Posons $u_n(x) = n!\\,|x|^{n^2} > 0$. Calculons le rapport :$$\\frac{u_{n+1}(x)}{u_n(x)} = \\frac{(n+1)!\\,|x|^{(n+1)^2}}{n!\\,|x|^{n^2}} = (n+1)|x|^{2n+1}$$• Si $|x| < 1$ : par croissances comparées, $(n+1)|x|^{2n+1} \\to 0 < 1 \\implies$ la série converge absolument.<br>• Si $|x| \\ge 1$ : $u_n(x) \\ge n! \\to +\\infty \\implies$ la série diverge grossièrement.<br>Donc $\\mathbf{R = 1}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Convergence Normale sur [-r, r], Continuité & Classe C^∞",
+              "content": "<p>(2) Pour $0 < r < 1$ et $x \\in [-r, r]$, $|n!\\, x^{n^2}| \\le n!\\, r^{n^2} = M_n$. Comme $r < R = 1$, $\\sum M_n$ converge $\\implies$ <strong>convergence normale sur $[-r, r]$</strong>.<br>(3) Chaque terme $x \\mapsto n!\\, x^{n^2}$ est continu et la convergence est uniforme sur tout compact $[-r, r] \\subset ]-1, 1[$ $\\implies$ $f$ est continue sur $]-1, 1[$.<br>(4) Par le théorème de régularité des séries entières, $f$ est de classe $\\mathbf{C^\\infty}$ sur $]-R, R[ = ]-1, 1[$.</p>"
+            },
+            {
+              "title": "Étape 3 : Limite en 1⁻ et Non-CVU sur [0, 1[",
+              "content": "<p>(6) Pour tout $x \\in [0, 1[$ et tout entier $N \\ge 1$, tous les termes étant positifs :$$f(x) \\ge \\sum_{n=1}^N n!\\, x^{n^2}$$En faisant tendre $x \\to 1^-$, le membre de droite tend vers $\\sum_{n=1}^N n! \\ge N!$, qui peut être rendu arbitrairement grand. Donc $\\mathbf{\\lim_{x \\to 1^-} f(x) = +\\infty}$.<br>(5) <strong>Pas de CVU sur $[0, 1[$ :</strong> Si la convergence était uniforme sur $[0, 1[$, le reste $R_N(x) = \\sum_{n=N+1}^\\infty n!\\, x^{n^2}$ serait borné uniformément par un $\\varepsilon$ pour $N$ grand, donc $f = S_N + R_N$ serait bornée sur $[0, 1[$ (puisque $S_N$ est un polynôme borné sur $[0,1[$), ce qui contredit $\\lim_{x \\to 1^-} f(x) = +\\infty$. (Ou encore $\\|u_n\\|_{\\infty, [0,1[} = n! \\not\\to 0$!) $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s10_ex5",
+          "name": "TD 10 • Ex 5 : Série ∑ xⁿ / (n!)² & Équation Différentielle x f'' + f' - f = 0",
+          "subtitle": "R = +∞, C^∞(ℝ), diferansiyel denklem doğrulaması ve tersine katsayı bulma",
+          "tag": "TD 10",
+          "concepts": [
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>TD 10 • Exercice 5 :</strong> On considère $f(x) = \\sum_{n=0}^\\infty \\frac{x^n}{(n!)^2}$.<br>(1) Déterminer le rayon de convergence.<br>(2) Montrer que $f \\in C^\\infty(\\mathbb{R})$.<br>(3) Établir $x f''(x) + f'(x) - f(x) = 0$.<br>(4) Calculer $f(0)$ et $f'(0)$.<br>(5) Réciproquement, déterminer tous les coefficients $b_n$ d'une série entière $g(x) = \\sum_{n=0}^\\infty b_n x^n$ ($R > 0$) vérifiant $xg'' + g' - g = 0$ et $g(0) = 1$.</p>",
+          "hint": "a_{n+1}/a_n = 1/(n+1)² → 0 ⇒ R = +∞. (5)'te x g'' + g' = ∑ (n+1)² b_{n+1} x^n = ∑ b_n x^n eşitliğinden b_{n+1} = b_n / (n+1)² çıkar!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayon R = +∞, Régularité & Valeurs en 0",
+              "content": "<p>(1) $a_n = \\frac{1}{(n!)^2} > 0$, $\\frac{a_{n+1}}{a_n} = \\frac{1}{(n+1)^2} \\to 0 \\implies \\mathbf{R = +\\infty}$.<br>(2) Comme série entière de rayon $+\\infty$, $f$ est de classe $\\mathbf{C^\\infty}$ sur $\\mathbb{R}$.<br>(4) $f(0) = a_0 = \\frac{1}{(0!)^2} = \\mathbf{1}$ et $f'(0) = a_1 = \\frac{1}{(1!)^2} = \\mathbf{1}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Vérification de l'EDO x f'' + f' - f = 0",
+              "content": "<p>Pour tout $x \\in \\mathbb{R}$, par dérivation terme à terme :$$f'(x) = \\sum_{n=1}^\\infty \\frac{n}{(n!)^2} x^{n-1} = \\sum_{k=0}^\\infty \\frac{k+1}{((k+1)!)^2} x^k$$$$x f''(x) = \\sum_{n=2}^\\infty \\frac{n(n-1)}{(n!)^2} x^{n-1} = \\sum_{k=0}^\\infty \\frac{(k+1)k}{((k+1)!)^2} x^k$$En additionnant :$$x f''(x) + f'(x) = \\sum_{k=0}^\\infty \\frac{(k+1)(k+1)}{((k+1)!)^2} x^k = \\sum_{k=0}^\\infty \\frac{1}{(k!)^2} x^k = f(x)$$Donc $\\mathbf{x f''(x) + f'(x) - f(x) = 0}$ sur $\\mathbb{R}$.</p>"
+            },
+            {
+              "title": "Étape 3 : Réciproque — Détermination de tous les b_n",
+              "content": "<p>Pour $g(x) = \\sum_{n=0}^\\infty b_n x^n$ sur $]-R, R[$ :$$x g''(x) + g'(x) = \\sum_{n=0}^\\infty (n+1)n\\, b_{n+1} x^n + \\sum_{n=0}^\\infty (n+1) b_{n+1} x^n = \\sum_{n=0}^\\infty (n+1)^2 b_{n+1} x^n$$Par unicité du DSE, $xg'' + g' - g = 0 \\iff \\forall n \\ge 0, \\; (n+1)^2 b_{n+1} = b_n \\iff b_{n+1} = \\frac{b_n}{(n+1)^2}$.<br>Avec $b_0 = g(0) = 1$, par récurrence immédiate : $\\mathbf{b_n = \\frac{1}{(n!)^2}}$ (donc $g = f$!). $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s10_ex6",
+          "name": "TD 10 • Ex 6 : Famille F_p(x) = ∑ (-1)ⁿ x^{2n+1} / (2n+1)^p & arctan x",
+          "subtitle": "R = 1, x F_p'(x) = F_{p-1}(x), integral temsili, normal yakınsaklık ve [-1,1] sürekli uzantı",
+          "tag": "TD 10",
+          "concepts": [
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>TD 10 • Exercice 6 :</strong> Pour $p \\ge 1$, on pose $F_p(x) = \\sum_{n=0}^\\infty \\frac{(-1)^n}{(2n+1)^p} x^{2n+1}$.<br>(1) Déterminer $R$.<br>(2) Convergence normale sur $[-r, r]$ ($0<r<1$).<br>(3) Montrer que $x F_p'(x) = F_{p-1}(x)$ ($p \\ge 2$).<br>(4) En déduire $F_p(x) = \\int_0^x \\frac{F_{p-1}(t)}{t}\\,dt$ (préciser en $t=0$).<br>(5) Montrer que $F_1(x) = \\arctan x$.<br>(6) Représentations intégrales de $F_2$ et $F_3$.<br>(7) Convergence normale sur $[-1, 1]$ selon $p$.<br>(8) Prolongement continu sur $[-1, 1]$.</p>",
+          "hint": "F₁'(x) = ∑ (-1)ⁿ x^{2n} = 1/(1+x²) ⇒ F₁(x) = arctan x. (7) p ≥ 2 ise ∑ 1/(2n+1)^p yakınsar (CVN); p = 1 ise ıraksar (CVN yok, ama Leibniz + Abel ile [-1,1]'de sürekli!).",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayon R = 1, Relation x F_p' = F_{p-1} & Intégrale",
+              "content": "<p>(1) Pour $x \\neq 0$, $\\left|\\frac{u_{n+1}(x)}{u_n(x)}\\right| = \\left(\\frac{2n+1}{2n+3}\\right)^p |x|^2 \\to |x|^2 \\implies \\mathbf{R = 1}$.<br>(2) Sur $[-r, r]$ ($0<r<1$), $|u_n(x)| \\le r^{2n+1}$ (série géométrique convergente) $\\implies$ CVN sur $[-r, r]$.<br>(3) Sur $]-1, 1[$, par dérivation terme à terme : $F_p'(x) = \\sum_{n=0}^\\infty \\frac{(-1)^n}{(2n+1)^{p-1}} x^{2n}$, d'où $\\mathbf{x F_p'(x) = \\sum_{n=0}^\\infty \\frac{(-1)^n}{(2n+1)^{p-1}} x^{2n+1} = F_{p-1}(x)}$.<br>(4) Comme $F_{p-1}(t) = t - \\frac{t^3}{3^{p-1}} + \\cdots$, le quotient $\\frac{F_{p-1}(t)}{t} = \\sum_{n=0}^\\infty \\frac{(-1)^n}{(2n+1)^{p-1}} t^{2n}$ se prolonge par continuité en $t = 0$ par la valeur $1$. Puisque $F_p(0) = 0$ et $F_p'(t) = \\frac{F_{p-1}(t)}{t}$, on obtient $\\mathbf{F_p(x) = \\int_0^x \\frac{F_{p-1}(t)}{t}\\,dt}$.</p>"
+            },
+            {
+              "title": "Étape 2 : F₁(x) = arctan x & Représentations de F₂, F₃",
+              "content": "<p>(5) Sur $]-1, 1[$, $F_1'(x) = \\sum_{n=0}^\\infty (-1)^n x^{2n} = \\frac{1}{1+x^2}$ et $F_1(0) = 0$, donc $\\mathbf{F_1(x) = \\arctan x}$.<br>(6) Par (4) :$$F_2(x) = \\int_0^x \\frac{\\arctan t}{t}\\,dt, \\qquad F_3(x) = \\int_0^x \\frac{F_2(t)}{t}\\,dt = \\int_0^x \\frac{1}{t}\\left(\\int_0^t \\frac{\\arctan u}{u}\\,du\\right)dt$$</p>"
+            },
+            {
+              "title": "Étape 3 : Convergence Normale & Prolongement Continu sur [-1, 1]",
+              "content": "<p>(7) $\\|u_n\\|_{\\infty, [-1,1]} = \\frac{1}{(2n+1)^p} \\sim \\frac{1}{2^p n^p}$ (série de Riemann) :<br>• Si $\\mathbf{p \\ge 2}$ : $\\sum \\|u_n\\|_\\infty$ converge $\\implies$ <strong>CVN sur $[-1, 1]$</strong>.<br>• Si $\\mathbf{p = 1}$ : $\\sum \\frac{1}{2n+1}$ diverge $\\implies$ <strong>pas de CVN sur $[-1, 1]$</strong>.<br>(8) Pour $p \\ge 2$, la CVN entraîne directement la continuité sur $[-1, 1]$. Pour $p = 1$, $F_1(x) = \\arctan x$ est déjà continue sur $[-1, 1]$ (et d'ailleurs la série converge en $x = \\pm 1$ par Leibniz, donc le théorème radial d'Abel confirme $F_1(\\pm 1) = \\pm \\frac{\\pi}{4}$). $\\blacksquare$</p>"
+            }
+          ]
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(16,185,129,0.10), rgba(37,99,235,0.08)); border-left: 4px solid var(--accent-emerald); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">TD 10 : Séries Entières II (Kuvvet Serileri İleri Uygulamalar)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Cauchy çarpımı, üreteç fonksiyonlar, diferansiyel denklemler ve Abel sürekliliği.</p>\n</div>\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">Kuvvet Serileri 4 Temel Aracı (TD 10 Özeti)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Yakınsaklık Yarıçapı ($R$):</strong> D'Alembert kuralı ($|a_{n+1}/a_n| \\to L \\implies R = 1/L$) veya laküner serilerde ($\\sum n! x^{n^2}$) doğrudan $|u_n(x)| = n! |x|^{n^2}$ teriminin sınırlılığı / $0$'a gidişi (Lemme d'Abel) kullanılır.</li>\n      <li><strong>Cauchy Çarpımı:</strong> $A(x) = \\sum a_n x^n$ ve $B(x) = \\sum b_n x^n$ için $|x| < \\min(R_A, R_B)$ bölgesinde $A(x)B(x) = \\sum c_n x^n$, burada $c_n = \\sum_{k=0}^n a_k b_{n-k}$.</li>\n      <li><strong>Katsayıların Tekliği (Unicité du DSE):</strong> İki kuvvet serisi $0$'ın bir komşuluğunda eşitse tüm katsayıları birebir eşittir ($\\forall n, \\; a_n = b_n$).</li>\n      <li><strong>Diferansiyel Denklem Yöntemi:</strong> $]-R, R[$ üzerinde terim terim sonsuz kez türev alınabilir; $f, f', f''$ toplamlarını aynı $x^n$ kuvvetinde toplayarak katsayılar arası özyineleme bağıntısı kurulur.</li>\n    </ol>\n  </div>\n</div>\n<hr style=\"margin: 28px 0; border: none; border-top: 1px dashed var(--border-subtle);\">\n<div class=\"theory-box prop\">\n  <div class=\"theory-box-title\">Sınır Noktalarında Süreklilik (Prolongement Continu — Ex 4 &amp; Ex 6)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Her kompakt $[-r, r] \\subset ]-R, R[$ üzerinde:</strong> Kuvvet serisi <strong>daima normal yakınsaktır</strong> $\\implies$ $]-R, R[$ üzerinde $C^\\infty$'dur.</li>\n      <li><strong>Tüm $[0, R[$ üzerinde düzgün yakınsaklık:</strong> Eğer $f(x) \\to +\\infty$ ($x \\to R^-$) ise $[0, R[$ üzerinde CVU <strong>olamaz</strong> (çünkü kısmi toplamlar sınırlı iken limit fonksiyon sınırsızdır — Ex 4).</li>\n      <li><strong>Uç noktalarda ($x = \\pm 1$) süreklilik (Ex 6):</strong> $p \\ge 2$ için $\\sum \\frac{1}{(2n+1)^p}$ yakınsak olduğundan $[-1, 1]$'de <strong>normal yakınsaklık</strong> vardır. $p = 1$ için ise $[-1, 1]$'de normal yakınsaklık yoktur, ancak $x = \\pm 1$'de Leibniz ile yakınsar ve <strong>Abel Radyal Teoremi</strong> (veya $F_1(x) = \\arctan x$) gereği $[-1, 1]$'e sürekli uzanır!</li>\n    </ul>\n  </div>\n</div>\n"
+    },
+    "seriler_mod10": {
+      "id": "seriler_mod10",
+      "title": "Modül 10: TD 11 - Séries Entières & Topologie de ℝⁿ ★ QUIZ",
+      "shortTitle": "TD-11: DSE & Topoloji (QUIZ)",
+      "badge": "TD 11 • QUIZ",
+      "breadcrumb": "MAT201 > Modül 10 > TD 11 ★ QUIZ",
+      "description": "YARINKİ QUIZ KONUSU 1! TD 11 (25 Kasım) tüm 6 soru: ∑ n/(n+1) xⁿ, Cauchy çarpımı eˣ/(1+x), sin/cos/e^{x²} & ∫e^{t²}dt, norm aksiyomları ve denkliği, mesafeler, birim yuvarlar B₁ ⊂ B₂ ⊂ B∞ ve yığılma noktaları.",
+      "concepts": [
+        "rayon_convergence_entieres",
+        "produit_cauchy_entieres",
+        "normes_equivalentes_rn",
+        "point_accumulation_rn"
+      ],
+      "theoryPages": [
+        {
+          "title": "1. TD 11 (Bölüm A): Kuvvet Serileri, Cauchy Çarpımı & DSE Refleksleri",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(245,158,11,0.14), rgba(16,185,129,0.10)); border-left: 4px solid #f59e0b; border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ QUIZ KONUSU 1 — TD 11 : Séries Entières &amp; Topologie de $\\mathbb{R}^n$</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Ex 1–3: Kuvvet serilerinin 5 altın adımı • Ex 4–6: Normlar, Birim Yuvarlar &amp; Yığılma Noktası.</p>\n</div>\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">Quiz'de Mutlaka Ezbere Bilmen Gereken 5 Temel DSE ($x \\to 0$)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li>$e^x = \\sum_{n=0}^{+\\infty} \\frac{x^n}{n!}$ ($R = +\\infty$) $\\implies e^{x^2} = \\sum_{n=0}^{+\\infty} \\frac{x^{2n}}{n!}$ ($R = +\\infty$).</li>\n      <li>$\\frac{1}{1-x} = \\sum_{n=0}^{+\\infty} x^n$ ($R = 1$), $\\quad \\frac{1}{1+x} = \\sum_{n=0}^{+\\infty} (-1)^n x^n$ ($R = 1$).</li>\n      <li>$-\\ln(1-x) = \\sum_{n=1}^{+\\infty} \\frac{x^n}{n}$ ($R = 1$), $\\quad \\ln(1+x) = \\sum_{n=1}^{+\\infty} \\frac{(-1)^{n-1} x^n}{n}$ ($R = 1$).</li>\n      <li>$\\sin x = \\sum_{n=0}^{+\\infty} \\frac{(-1)^n x^{2n+1}}{(2n+1)!}$ ($R = +\\infty$), $\\quad \\cos x = \\sum_{n=0}^{+\\infty} \\frac{(-1)^n x^{2n}}{(2n)!}$ ($R = +\\infty$).</li>\n    </ul>\n  </div>\n</div>\n<div class=\"theory-box tip\">\n  <div class=\"theory-box-title\">💡 Ex 1 &amp; Ex 2 Sınav Taktikleri</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Açık Toplam Bulma (Ex 1):</strong> $\\frac{n}{n+1}$ görünce hemen <strong>$1 - \\frac{1}{n+1}$</strong> diye ayır! İlki geometrik seri ($\\frac{x}{1-x}$), ikincisi $-\\frac{\\ln(1-x)}{x} - 1$ verir!</li>\n      <li><strong>Cauchy Çarpımında Yarıçap (Ex 2):</strong> $R_{A \\cdot B} \\ge \\min(R_A, R_B)$ yalnızca <strong>alt sınırdır</strong>! Kesin eşitliği ($R = 1$) göstermek için $|c_n| \\to e^{-1} \\neq 0$ olduğunu (yani $|x|=1$'de ıraksadığını $\\implies R \\le 1$) kanıtla!</li>\n    </ol>\n  </div>\n</div>\n"
+        },
+        {
+          "title": "2. TD 11 (Bölüm B): Normlar, Birim Yuvarlar, Yığılma Noktası & İnteraktif Arena",
+          "html": "\n<div class=\"theory-box defn\">\n  <div class=\"theory-box-title\">$\\mathbb{R}^n$'de Norm, Mesafe, Denklik ve Yığılma Noktası (Ex 4, 5, 6)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Normun 3 Aksiyomu ($N : \\mathbb{R}^n \\to \\mathbb{R}_+$):</strong> (1) <em>Séparation:</em> $N(x)=0 \\iff x=0$, (2) <em>Homogénéité:</em> $N(\\lambda x) = |\\lambda| N(x)$, (3) <em>Inégalité triangulaire:</em> $N(x+y) \\le N(x) + N(y)$.</li>\n      <li><strong>3 Klasik Norm:</strong> $\\|x\\|_1 = \\sum_{i=1}^n |x_i|$, $\\; \\|x\\|_2 = \\sqrt{\\sum_{i=1}^n x_i^2}$, $\\; \\|x\\|_\\infty = \\max_{1\\le i\\le n} |x_i|$.</li>\n      <li><strong>Normların Denkliği:</strong> $\\exists \\alpha, \\beta > 0, \\; \\forall x \\in \\mathbb{R}^n, \\; \\alpha N_2(x) \\le N_1(x) \\le \\beta N_2(x)$. Özel olarak:\n        $$\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1 \\le n \\|x\\|_\\infty$$\n      </li>\n      <li><strong>Birim Yuvarların Ters Kapsaması (Ex 5):</strong> Norm büyüdükçe birim yuvar <strong>küçülür!</strong>\n        $$\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1 \\implies \\mathbf{B_1(0,1) \\subset B_2(0,1) \\subset B_\\infty(0,1)}$$\n      </li>\n      <li><strong>Yığılma Noktası (Point d'accumulation — Ex 6):</strong> $a \\in \\mathbb{R}^n$, $A$'nın yığılma noktasıdır $\\iff$\n        $$\\forall \\varepsilon > 0, \\qquad \\big(B(a, \\varepsilon) \\setminus \\{a\\}\\big) \\cap A \\neq \\emptyset$$\n        <em>Dikkat:</em> $a$'nın $A$ içinde olması <strong>gerekmez</strong> ($(0,0) \\notin A$ ama yığılma noktasıdır!), buna karşın $A$ içindeki izole bir nokta ($(1,-1)$) yığılma noktası <strong>değildir</strong>!\n      </li>\n    </ul>\n  </div>\n</div>\n<div class=\"gt-arena\"><div class=\"gt-arena-header\"><div class=\"gt-arena-title\">🎮 TD 11 Quiz Arenası: Canlı Norm &amp; Birim Yuvar Laboratuvarı</div><span class=\"gt-score-pill ser-score-pill\">🏆 MAT201 XP: <span class=\"ser-xp-val\">0</span> &nbsp;|&nbsp; 🔥 Seri: <span class=\"ser-streak-val\">0</span></span></div><p class=\"gt-arena-desc\">Nokta $(x, y)$ koordinatlarını sürgülerle değiştir; kırmızı noktanın $B_1$ (baklava), $B_2$ (disk) ve $B_\\infty$ (kare) yuvarlarının hangisinde kaldığını ve $\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1 \\le 2\\|x\\|_\\infty$ zincirini canlı gör!</p>\n<div style=\"text-align:center; margin:16px 0; padding:14px; background:var(--bg-surface-elevated); border:1px solid var(--border-subtle); border-radius:10px;\">\n  <div style=\"font-size:0.88rem; font-weight:700; color:var(--text-main); margin-bottom:6px;\">$\\mathbb{R}^2$'de Birim Yuvarların Kapsaması: $B_1(0,1) \\subset B_2(0,1) \\subset B_\\infty(0,1)$</div>\n  <svg viewBox=\"0 0 260 260\" style=\"max-width:250px; width:100%; height:auto; font-family:'Inter',sans-serif;\">\n    <!-- B_inf square: [-1,1]x[-1,1] -> [50,210] -->\n    <rect x=\"50\" y=\"50\" width=\"160\" height=\"160\" fill=\"rgba(245,158,11,0.12)\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/>\n    <!-- B_2 disk: r=80 -->\n    <circle cx=\"130\" cy=\"130\" r=\"80\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <!-- B_1 diamond -->\n    <polygon points=\"130,50 210,130 130,210 50,130\" fill=\"rgba(16,185,129,0.20)\" stroke=\"#059669\" stroke-width=\"2.4\"/>\n    <!-- Axes -->\n    <line x1=\"20\" y1=\"130\" x2=\"242\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.6\"/>\n    <line x1=\"130\" y1=\"242\" x2=\"130\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.6\"/>\n    <!-- Labels -->\n    <text x=\"215\" y=\"124\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">1</text>\n    <text x=\"135\" y=\"44\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">1</text>\n    <text x=\"166\" y=\"66\" font-size=\"10.5\" font-weight=\"700\" fill=\"#d97706\">B∞</text>\n    <text x=\"172\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">B₂</text>\n    <text x=\"137\" y=\"114\" font-size=\"10.5\" font-weight=\"700\" fill=\"#059669\">B₁</text>\n    <!-- Interactive draggable/live point -->\n    <circle id=\"ser-ball-dot\" cx=\"170\" cy=\"90\" r=\"5.5\" fill=\"#e11d48\" stroke=\"#fff\" stroke-width=\"1.8\"/>\n  </svg>\n</div>\n<div class=\"gt-slider-wrap\"><div class=\"gt-slider-label\"><span>x koordinatı:</span><span id=\"ser-norm-x-lbl\" style=\"font-family:'JetBrains Mono',monospace;\">0.50</span></div><input type=\"range\" id=\"ser-norm-x\" class=\"gt-slider\" min=\"-1.2\" max=\"1.2\" step=\"0.05\" value=\"0.50\" oninput=\"SerilerGame.updateNormSim()\"><div class=\"gt-slider-label\" style=\"margin-top:8px;\"><span>y koordinatı:</span><span id=\"ser-norm-y-lbl\" style=\"font-family:'JetBrains Mono',monospace;\">0.50</span></div><input type=\"range\" id=\"ser-norm-y\" class=\"gt-slider\" min=\"-1.2\" max=\"1.2\" step=\"0.05\" value=\"0.50\" oninput=\"SerilerGame.updateNormSim()\"></div><div class=\"gt-cn-metrics\"><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">‖(x,y)‖∞ (Kare)</div><div class=\"gt-cn-stat-val\" id=\"ser-ninf-val\" style=\"color:#d97706;\">0.50</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">‖(x,y)‖₂ (Öklid)</div><div class=\"gt-cn-stat-val\" id=\"ser-n2-val\" style=\"color:#2563eb;\">0.71</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">‖(x,y)‖₁ (Manhattan)</div><div class=\"gt-cn-stat-val\" id=\"ser-n1-val\" style=\"color:#059669;\">1.00</div></div></div><div id=\"ser-ball-status\" class=\"gt-feedback gt-fb-ok\" style=\"display:block;\"></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚡ TD 11 Quiz Refleks 1: $S(x) = \\sum_{n=1}^{\\infty} \\frac{n}{n+1} x^n$ kuvvet serisinin yakınsaklık aralığı nedir?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'Dikkat! x = -1 noktasında genel terim |u_n| = n/(n+1) → 1 ≠ 0 olduğundan alterne seri bile kaba biçimde ıraksar!')\">[-1, 1[</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Harika! R = 1 ve her iki uçta da (x = ±1) genel terim 0\\'a gitmediği için seri ıraksar → Dom = ]-1, 1[!')\">]-1, 1[</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'x = 1 ve x = -1 noktalarının ikisinde de n/(n+1) → 1 ≠ 0!')\">[-1, 1]</button></div><div class=\"gt-feedback\"></div></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚡ TD 11 Quiz Refleks 2: $A = \\{(1/n, (-1)^n/n) : n \\ge 1\\}$ kümesinin $(1, -1)$ noktası neden yığılma noktası DEĞİLDİR?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'Bir noktanın kümenin içinde olması yığılma noktası olmasına engel değildir (örneğin [0,1] içindeki her nokta yığılma noktasıdır)!')\">Çünkü (1, -1) ∈ A</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Tam isabet! n ≥ 2 için tüm noktalar u₁=(1,-1)\\'den en az 1/2 uzaktadır → B(u₁, 1/2) ∩ (A \\\\ {u₁}) = ∅ (izole nokta)!')\">Çünkü ε = 1/2 yarıçaplı yuvarda A'nın başka noktası yoktur (izole nokta)</button></div><div class=\"gt-feedback\"></div></div></div>"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "s11_ex1",
+          "name": "TD 11 • Ex 1 : Série Entière S(x) = ∑ n/(n+1) xⁿ ★ QUIZ",
+          "subtitle": "Rayon R=1, uç noktalar, C^∞, S'(x), ∫S(t)dt ve açık toplam 1/(1-x) + ln(1-x)/x",
+          "tag": "TD 11 • QUIZ",
+          "concepts": [
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>TD 11 • Exercice 1 :</strong> On considère $S(x) = \\sum_{n=1}^{+\\infty} \\frac{n}{n+1} x^n$.<br>(1) Déterminer son rayon de convergence.<br>(2) Étudier la convergence aux extrémités.<br>(3) Justifier que $S \\in C^\\infty(]-R, R[)$.<br>(4) Exprimer $S'(x)$ sous forme de série entière.<br>(5) Calculer $\\int_0^x S(t)\\,dt$ sous forme de série entière.<br>(6) Déterminer une expression explicite de $S(x)$ pour $x \\neq 0$, puis retrouver $S(0)$.</p>",
+          "hint": "n/(n+1) = 1 - 1/(n+1) diye ayır! İkinci toplamı x ile çarpıp bölerek -ln(1-x) serisine benzet!",
+          "solTitle": "Ayrıntılı Sınav Çözümü (Rédaction Complète)",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayon de Convergence & Extrémités",
+              "content": "<p>(1) Posons $a_n = \\frac{n}{n+1} > 0$. Par la règle de d'Alembert :$$\\frac{a_{n+1}}{a_n} = \\frac{n+1}{n+2} \\cdot \\frac{n+1}{n} = \\frac{(n+1)^2}{n(n+2)} \\xrightarrow[n\\to+\\infty]{} 1 \\implies \\mathbf{R = 1}$$(2) Aux extrémités $x = 1$ et $x = -1$ : $\\left|\\frac{n}{n+1}(\\pm 1)^n\\right| = \\frac{n}{n+1} \\xrightarrow[n\\to\\infty]{} 1 \\neq 0$. Le terme général ne tend pas vers $0$, donc la série <strong>diverge grossièrement</strong> en $x = 1$ et en $x = -1$. Domaine de convergence : $\\mathbf{]-1, 1[}$.</p>"
+            },
+            {
+              "title": "Étape 2 : Classe C^∞, Dérivée S'(x) et Primitive ∫₀ˣ S(t) dt",
+              "content": "<p>(3) D'après le théorème de régularité des séries entières, la somme $S$ est de classe $\\mathbf{C^\\infty}$ sur son intervalle ouvert de convergence $]-1, 1[$ et se dérive / s'intègre terme à terme.<br>(4) Pour tout $x \\in ]-1, 1[$ :$$S'(x) = \\sum_{n=1}^{+\\infty} \\frac{n^2}{n+1} x^{n-1} = \\sum_{k=0}^{+\\infty} \\frac{(k+1)^2}{k+2} x^k$$(5) Pour tout $x \\in ]-1, 1[$ :$$\\int_0^x S(t)\\,dt = \\sum_{n=1}^{+\\infty} \\frac{n}{n+1} \\int_0^x t^n\\,dt = \\sum_{n=1}^{+\\infty} \\frac{n}{(n+1)^2} x^{n+1}$$</p>"
+            },
+            {
+              "title": "Étape 3 : Expression Explicite & Retour en x = 0",
+              "content": "<p>(6) Pour $x \\in ]-1, 1[\\setminus\\{0\\}$, écrivons $\\frac{n}{n+1} = 1 - \\frac{1}{n+1}$ :$$S(x) = \\sum_{n=1}^{+\\infty} x^n - \\sum_{n=1}^{+\\infty} \\frac{x^n}{n+1}$$• $\\sum_{n=1}^\\infty x^n = \\frac{x}{1-x}$.<br>• $\\sum_{n=1}^\\infty \\frac{x^n}{n+1} = \\frac{1}{x} \\sum_{n=1}^\\infty \\frac{x^{n+1}}{n+1} = \\frac{1}{x}\\left(\\sum_{k=1}^\\infty \\frac{x^k}{k} - x\\right) = \\frac{1}{x}\\big(-\\ln(1-x) - x\\big) = -\\frac{\\ln(1-x)}{x} - 1$.<br>Donc :$$S(x) = \\frac{x}{1-x} + \\frac{\\ln(1-x)}{x} + 1 = \\mathbf{\\frac{1}{1-x} + \\frac{\\ln(1-x)}{x}}$$<strong>Vérification en $0$ :</strong> Par continuité de $S$ en $0$, utilisons les DL en $0$ : $\\frac{1}{1-x} = 1 + x + o(x)$ et $\\frac{\\ln(1-x)}{x} = -1 - \\frac{x}{2} + o(x)$. Ainsi $S(x) = \\frac{x}{2} + o(x) \\xrightarrow[x\\to 0]{} \\mathbf{0 = S(0)}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s11_ex2",
+          "name": "TD 11 • Ex 2 : Produit de Cauchy eˣ · 1/(1+x), EDO & Rayon Exact ★ QUIZ",
+          "subtitle": "c_n + c_{n-1} = 1/n!, (1+x)f' + f = eˣ ve kesin yarıçap R = 1 ispatı",
+          "tag": "TD 11 • QUIZ",
+          "concepts": [
+            "produit_cauchy_entieres",
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>TD 11 • Exercice 2 :</strong> Soient $A(x) = \\sum_{n=0}^\\infty \\frac{x^n}{n!}$ et $B(x) = \\sum_{n=0}^\\infty (-1)^n x^n$.<br>(1) Rayons de convergence $R_A, R_B$.<br>(2) Par produit de Cauchy, exprimer $c_n$.<br>(3) Montrer que $\\forall n \\ge 1, \\; c_n + c_{n-1} = \\frac{1}{n!}$.<br>(4) Expression explicite de $f(x) = \\sum c_n x^n$.<br>(5) Montrer que $(1+x)f'(x) + f(x) = e^x$.<br>(6) Déterminer le rayon de convergence exact de $\\sum c_n x^n$.</p>",
+          "hint": "c_n = (-1)ⁿ ∑_{k=0}^n (-1)^k/k! olduğundan |c_n| → e⁻¹ ≠ 0! Bu yüzden |x|=1'de ıraksar ve R ≤ 1 ⇒ R = 1!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : Rayons & Produit de Cauchy",
+              "content": "<p>(1) $A(x) = e^x$ a pour rayon $\\mathbf{R_A = +\\infty}$ ; $B(x) = \\frac{1}{1+x}$ (série géométrique de raison $-x$) a pour rayon $\\mathbf{R_B = 1}$.<br>(2) Pour $|x| < \\min(R_A, R_B) = 1$, le produit de Cauchy $A(x)B(x) = \\sum_{n=0}^\\infty c_n x^n$ a pour coefficients :$$\\mathbf{c_n = \\sum_{k=0}^n \\frac{1}{k!}(-1)^{n-k} = (-1)^n \\sum_{k=0}^n \\frac{(-1)^k}{k!}}$$</p>"
+            },
+            {
+              "title": "Étape 2 : Récurrence, Fonction Somme & EDO",
+              "content": "<p>(3) Pour tout $n \\ge 1$ :$$c_n + c_{n-1} = \\sum_{k=0}^n \\frac{(-1)^{n-k}}{k!} + \\sum_{k=0}^{n-1} \\frac{(-1)^{n-1-k}}{k!} = \\frac{(-1)^0}{n!} + \\sum_{k=0}^{n-1} \\frac{\\overbrace{(-1)^{n-k} + (-1)^{n-1-k}}^{=\\,0}}{k!} = \\mathbf{\\frac{1}{n!}}$$(4) Sur $]-1, 1[$ : $\\mathbf{f(x) = A(x)B(x) = \\frac{e^x}{1+x}}$.<br>(5) Comme $(1+x)f(x) = e^x$ sur $]-1, 1[$, en dérivant le produit :$$\\mathbf{(1+x)f'(x) + f(x) = e^x}$$</p>"
+            },
+            {
+              "title": "Étape 3 : Rayon de Convergence Exact (R = 1)",
+              "content": "<p>(6) D'une part, par le théorème du produit de Cauchy, $R \\ge \\min(R_A, R_B) = 1$.<br>D'autre part, on reconnaît dans $|c_n|$ la somme partielle de $e^{-1}$ :$$|c_n| = \\left|\\sum_{k=0}^n \\frac{(-1)^k}{k!}\\right| \\xrightarrow[n\\to+\\infty]{} e^{-1} > 0$$Pour $x = 1$, $|c_n 1^n| = |c_n| \\to e^{-1} \\neq 0$, donc la série $\\sum c_n$ diverge grossièrement, ce qui implique $R \\le 1$.<br><strong>Conclusion :</strong> $\\mathbf{R = 1}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s11_ex3",
+          "name": "TD 11 • Ex 3 : DSE de sin x, cos x, e^{x²} & Intégrale ∫₀ˣ e^{t²} dt ★ QUIZ",
+          "subtitle": "Bilinen DSE'ler, terim terim türev doğrulaması ve sayısal integral yaklaşımı",
+          "tag": "TD 11 • QUIZ",
+          "concepts": [
+            "rayon_convergence_entieres"
+          ],
+          "enonce": "<p><strong>TD 11 • Exercice 3 :</strong> Soient $f(x) = \\sin x$, $g(x) = \\cos x$ et $h(x) = e^{x^2}$.<br>(1) Donner leurs DSE en $0$.<br>(2) Déterminer leurs rayons de convergence.<br>(3) Retrouver terme à terme $f' = g$ et $g' = -f$.<br>(4) Exprimer $\\int_0^x e^{t^2}\\,dt$ sous forme de série entière.<br>(5) Expliquer comment cette série permet d'approcher l'intégrale numériquement.</p>",
+          "hint": "e^u serisinde u = t² yaz, sonra terim terim 0'dan x'e integre et: ∑ x^{2n+1} / (n! (2n+1)).",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : DSE Usuels & Rayons (R = +∞)",
+              "content": "<p>(1)–(2) Pour tout $x \\in \\mathbb{R}$ ($\\mathbf{R = +\\infty}$ pour les trois séries, vérifiable par d'Alembert) :$$\\sin x = \\sum_{n=0}^{+\\infty} \\frac{(-1)^n}{(2n+1)!} x^{2n+1}, \\qquad \\cos x = \\sum_{n=0}^{+\\infty} \\frac{(-1)^n}{(2n)!} x^{2n}, \\qquad e^{x^2} = \\sum_{n=0}^{+\\infty} \\frac{x^{2n}}{n!}$$</p>"
+            },
+            {
+              "title": "Étape 2 : Dérivation Terme à Terme",
+              "content": "<p>(3) Les séries étant de rayon $+\\infty$, on dérive terme à terme sur $\\mathbb{R}$ :$$f'(x) = \\sum_{n=0}^\\infty \\frac{(-1)^n (2n+1)}{(2n+1)!} x^{2n} = \\sum_{n=0}^\\infty \\frac{(-1)^n}{(2n)!} x^{2n} = g(x)$$$$g'(x) = \\sum_{n=1}^\\infty \\frac{(-1)^n (2n)}{(2n)!} x^{2n-1} = \\sum_{n=1}^\\infty \\frac{(-1)^n}{(2n-1)!} x^{2n-1} \\underset{k=n-1}{=} -\\sum_{k=0}^\\infty \\frac{(-1)^k}{(2k+1)!} x^{2k+1} = -f(x)$$</p>"
+            },
+            {
+              "title": "Étape 3 : Primitive de e^{t²} & Approximation Numérique",
+              "content": "<p>(4) La série $\\sum \\frac{t^{2n}}{n!}$ converge normalement sur $[0, x]$ (car $R = +\\infty$), donc on intègre terme à terme :$$\\mathbf{\\int_0^x e^{t^2}\\,dt = \\sum_{n=0}^{+\\infty} \\frac{x^{2n+1}}{n!\\,(2n+1)} \\qquad (R = +\\infty)}$$(5) <strong>Intérêt numérique :</strong> $e^{t^2}$ n'admet pas de primitive exprimable par des fonctions élémentaires. En tronquant la série au rang $N$, le polynôme $S_N(x) = \\sum_{n=0}^N \\frac{x^{2n+1}}{n!(2n+1)}$ se calcule très facilement et converge extrêmement vite grâce à $n!$ au dénominateur ; de plus, on contrôle explicitement l'erreur $|R_N(x)| \\le \\frac{|x|^{2N+3}}{(N+1)!(2N+3)} e^{x^2}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s11_ex4",
+          "name": "TD 11 • Ex 4 : Normes ‖·‖₁ et ‖·‖∞ sur ℝⁿ & Équivalence ★ QUIZ",
+          "subtitle": "3 norm aksiyomunun ispatı ve ‖x‖∞ ≤ ‖x‖₁ ≤ n‖x‖∞ denkliği",
+          "tag": "TD 11 • QUIZ",
+          "concepts": [
+            "normes_equivalentes_rn"
+          ],
+          "enonce": "<p><strong>TD 11 • Exercice 4 :</strong> Pour $x = (x_1, \\dots, x_n) \\in \\mathbb{R}^n$, on pose $\\|x\\|_1 = \\sum_{i=1}^n |x_i|$ et $\\|x\\|_\\infty = \\max_{1\\le i\\le n} |x_i|$.<br>(1) Montrer que $\\|\\cdot\\|_1$ est une norme sur $\\mathbb{R}^n$.<br>(2) Montrer que $\\|\\cdot\\|_\\infty$ est une norme sur $\\mathbb{R}^n$.<br>(3) Montrer que $\\forall x \\in \\mathbb{R}^n, \\; \\|x\\|_\\infty \\le \\|x\\|_1 \\le n \\|x\\|_\\infty$.<br>(4) En déduire que ces deux normes sont équivalentes.</p>",
+          "hint": "Her norm için tam 3 aksiyomu madde madde yaz: (i) Séparation, (ii) Homogénéité, (iii) Inégalité triangulaire!",
+          "solTitle": "Ayrıntılı Sınav Çözümü (Rédaction Complète)",
+          "steps": [
+            {
+              "title": "Étape 1 : Preuve que ‖·‖₁ est une Norme",
+              "content": "<p>Pour tous $x, y \\in \\mathbb{R}^n$ et $\\lambda \\in \\mathbb{R}$, $\\|x\\|_1 \\ge 0$ et :<br>1. <strong>Séparation :</strong> $\\|x\\|_1 = 0 \\iff \\sum_{i=1}^n |x_i| = 0 \\iff \\forall i, \\, |x_i| = 0$ (somme de termes positifs) $\\iff x = 0_{\\mathbb{R}^n}$.<br>2. <strong>Homogénéité :</strong> $\\|\\lambda x\\|_1 = \\sum_{i=1}^n |\\lambda x_i| = \\sum_{i=1}^n |\\lambda|\\,|x_i| = |\\lambda| \\|x\\|_1$.<br>3. <strong>Inégalité triangulaire :</strong> $\\|x + y\\|_1 = \\sum_{i=1}^n |x_i + y_i| \\le \\sum_{i=1}^n (|x_i| + |y_i|) = \\|x\\|_1 + \\|y\\|_1$.</p>"
+            },
+            {
+              "title": "Étape 2 : Preuve que ‖·‖∞ est une Norme",
+              "content": "<p>Pour tous $x, y \\in \\mathbb{R}^n$ et $\\lambda \\in \\mathbb{R}$, $\\|x\\|_\\infty \\ge 0$ et :<br>1. <strong>Séparation :</strong> $\\|x\\|_\\infty = 0 \\iff \\max_i |x_i| = 0 \\iff \\forall i, \\, |x_i| = 0 \\iff x = 0_{\\mathbb{R}^n}$.<br>2. <strong>Homogénéité :</strong> $\\|\\lambda x\\|_\\infty = \\max_i |\\lambda x_i| = |\\lambda| \\max_i |x_i| = |\\lambda| \\|x\\|_\\infty$.<br>3. <strong>Inégalité triangulaire :</strong> Pour tout $i \\in \\{1, \\dots, n\\}$, $|x_i + y_i| \\le |x_i| + |y_i| \\le \\|x\\|_\\infty + \\|y\\|_\\infty$. En passant au maximum sur $i$ : $\\|x + y\\|_\\infty \\le \\|x\\|_\\infty + \\|y\\|_\\infty$.</p>"
+            },
+            {
+              "title": "Étape 3 : Double Inégalité & Équivalence des Normes",
+              "content": "<p>(3) Soit $x \\in \\mathbb{R}^n$.<br>• Pour tout $j \\in \\{1, \\dots, n\\}$, $|x_j| \\le \\sum_{i=1}^n |x_i| = \\|x\\|_1$. En prenant le maximum sur $j$, on obtient $\\mathbf{\\|x\\|_\\infty \\le \\|x\\|_1}$.<br>• Pour tout $i \\in \\{1, \\dots, n\\}$, $|x_i| \\le \\|x\\|_\\infty$. En sommant ces $n$ inégalités : $\\mathbf{\\|x\\|_1 = \\sum_{i=1}^n |x_i| \\le \\sum_{i=1}^n \\|x\\|_\\infty = n \\|x\\|_\\infty}$.<br>(4) Il existe donc deux constantes strictement positives $\\alpha = 1$ et $\\beta = n$ telles que $\\forall x \\in \\mathbb{R}^n, \\; \\alpha \\|x\\|_\\infty \\le \\|x\\|_1 \\le \\beta \\|x\\|_\\infty$ : <strong>les normes $\\|\\cdot\\|_1$ et $\\|\\cdot\\|_\\infty$ sont équivalentes</strong>. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s11_ex5",
+          "name": "TD 11 • Ex 5 : Distance Associée à une Norme & Boules Unités B₁ ⊂ B₂ ⊂ B∞ ★ QUIZ",
+          "subtitle": "d(x,y) = N(x-y) ispatı, a=(1,2) & b=(-2,4) mesafeleri ve yuvar kapsaması",
+          "tag": "TD 11 • QUIZ",
+          "concepts": [
+            "normes_equivalentes_rn"
+          ],
+          "enonce": "<p><strong>TD 11 • Exercice 5 :</strong> Soient $a = (1, 2)$ et $b = (-2, 4)$ dans $\\mathbb{R}^2$.<br>(1) Montrer que toute norme $N$ sur $\\mathbb{R}^n$ définit une distance par $d(x, y) = N(x - y)$.<br>(2) Calculer les distances entre $a$ et $b$ pour $\\|\\cdot\\|_1$, $\\|\\cdot\\|_2$ et $\\|\\cdot\\|_\\infty$.<br>(3) Dans $\\mathbb{R}^2$, montrer que $B_1(0, 1) \\subset B_2(0, 1) \\subset B_\\infty(0, 1)$.</p>",
+          "hint": "a - b = (3, -2). Yuvar kapsaması için önce ‖x‖∞ ≤ ‖x‖₂ ≤ ‖x‖₁ eşitsizliğini kanıtla (karelerini kıyasla)!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : Preuve que d(x, y) = N(x - y) est une Distance",
+              "content": "<p>Pour tous $x, y, z \\in \\mathbb{R}^n$, $d(x, y) = N(x - y) \\ge 0$ et :<br>1. <strong>Séparation :</strong> $d(x, y) = 0 \\iff N(x - y) = 0 \\iff x - y = 0 \\iff x = y$.<br>2. <strong>Symétrie :</strong> $d(x, y) = N(x - y) = N(-(y - x)) = |-1| N(y - x) = N(y - x) = d(y, x)$.<br>3. <strong>Inégalité triangulaire :</strong> $d(x, z) = N(x - z) = N((x - y) + (y - z)) \\le N(x - y) + N(y - z) = d(x, y) + d(y, z)$.</p>"
+            },
+            {
+              "title": "Étape 2 : Calcul des 3 Distances entre a = (1, 2) et b = (-2, 4)",
+              "content": "<p>On calcule d'abord $a - b = (1 - (-2), \\, 2 - 4) = (3, -2)$ :<br>• $\\mathbf{d_1(a, b) = \\|a - b\\|_1 = |3| + |-2| = 5}$.<br>• $\\mathbf{d_2(a, b) = \\|a - b\\|_2 = \\sqrt{3^2 + (-2)^2} = \\sqrt{13}}$.<br>• $\\mathbf{d_\\infty(a, b) = \\|a - b\\|_\\infty = \\max(|3|, |-2|) = 3}$.<br><em>(Vérification : $3 \\le \\sqrt{13} \\approx 3.61 \\le 5$ ✓)</em></p>"
+            },
+            {
+              "title": "Étape 3 : Inclusions des Boules Unités B₁(0,1) ⊂ B₂(0,1) ⊂ B∞(0,1)",
+              "content": "<p>Montrons d'abord que pour tout $x = (x_1, x_2) \\in \\mathbb{R}^2$, $\\mathbf{\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1}$ :<br>• $x_1^2 \\le x_1^2 + x_2^2$ et $x_2^2 \\le x_1^2 + x_2^2 \\implies |x_1| \\le \\|x\\|_2$ et $|x_2| \\le \\|x\\|_2 \\implies \\|x\\|_\\infty \\le \\|x\\|_2$.<br>• $\\|x\\|_2^2 = x_1^2 + x_2^2 \\le x_1^2 + 2|x_1||x_2| + x_2^2 = (|x_1| + |x_2|)^2 = \\|x\\|_1^2 \\implies \\|x\\|_2 \\le \\|x\\|_1$.<br>Par conséquent, pour la boule unité ouverte (ou fermée) :$$x \\in B_1(0,1) \\implies \\|x\\|_1 < 1 \\implies \\|x\\|_2 < 1 \\implies x \\in B_2(0,1) \\implies \\|x\\|_\\infty < 1 \\implies x \\in B_\\infty(0,1)$$D'où $\\mathbf{B_1(0,1) \\subset B_2(0,1) \\subset B_\\infty(0,1)}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s11_ex6",
+          "name": "TD 11 • Ex 6 : Points d'Accumulation de A = {(1/n, (-1)ⁿ/n)} ★ QUIZ",
+          "subtitle": "(0,0) yığılma noktasıdır ama A'da değildir; (1,-1) izoledir; tek yığılma noktası ispatı",
+          "tag": "TD 11 • QUIZ",
+          "concepts": [
+            "point_accumulation_rn",
+            "normes_equivalentes_rn"
+          ],
+          "enonce": "<p><strong>TD 11 • Exercice 6 :</strong> On considère $A = \\left\\{ u_n = \\left(\\frac{1}{n}, \\frac{(-1)^n}{n}\\right) : n \\ge 1 \\right\\} \\subset \\mathbb{R}^2$.<br>(1) Par la définition, montrer que $(0, 0)$ est un point d'accumulation de $A$.<br>(2) Le point $(0, 0)$ appartient-il à $A$ ?<br>(3) Montrer que $(1, -1)$ n'est pas un point d'accumulation de $A$.<br>(4) Déterminer tous les points d'accumulation de $A$.</p>",
+          "hint": "Normların denkliğinden ‖·‖∞ kullanmak hesapları çok kolaylaştırır: ‖u_n - (0,0)‖∞ = 1/n! İzole nokta (1,-1) için ε = 1/2 seç!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (0,0) est Point d'Accumulation & (0,0) ∉ A",
+              "content": "<p>Travaillons avec la norme $\\|\\cdot\\|_\\infty$ (toutes les normes sur $\\mathbb{R}^2$ sont équivalentes et définissent les mêmes points d'accumulation).<br>(1) Soit $\\varepsilon > 0$. Par la propriété d'Archimède, il existe un entier $n \\ge 1$ tel que $\\frac{1}{n} < \\varepsilon$. Alors $u_n \\in A$, $u_n \\neq (0,0)$ (car $\\frac{1}{n} > 0$) et :$$\\|u_n - (0,0)\\|_\\infty = \\max\\left(\\frac{1}{n}, \\frac{1}{n}\\right) = \\frac{1}{n} < \\varepsilon \\implies u_n \\in \\big(B_\\infty((0,0), \\varepsilon) \\setminus \\{(0,0)\\}\\big) \\cap A$$Donc $\\mathbf{(0,0)}$ <strong>est un point d'accumulation de $A$</strong>.<br>(2) <strong>Non</strong>, $(0,0) \\notin A$ car la première coordonnée $\\frac{1}{n}$ est strictement positive pour tout $n \\ge 1$.</p>"
+            },
+            {
+              "title": "Étape 2 : (1, -1) n'est pas Point d'Accumulation (Point Isolé)",
+              "content": "<p>(3) Remarquons que $u_1 = (1, -1) \\in A$. Pour tout $n \\ge 2$, on a $\\frac{1}{n} \\le \\frac{1}{2}$, donc :$$\\|u_n - u_1\\|_\\infty \\ge \\left|1 - \\frac{1}{n}\\right| = 1 - \\frac{1}{n} \\ge \\frac{1}{2}$$En choisissant $\\varepsilon = \\frac{1}{2} > 0$, aucun point $u_n$ ($n \\ge 2$) n'appartient à $B_\\infty(u_1, 1/2)$. Ainsi $\\big(B_\\infty(u_1, 1/2) \\setminus \\{u_1\\}\\big) \\cap A = \\emptyset$ : <strong>$(1, -1)$ n'est pas un point d'accumulation de $A$</strong>.</p>"
+            },
+            {
+              "title": "Étape 3 : Détermination de Tous les Points d'Accumulation",
+              "content": "<p>(4) Montrons que $\\mathbf{(0,0)}$ <strong>est l'unique point d'accumulation de $A$</strong>.<br>Soit $p \\in \\mathbb{R}^2 \\setminus \\{(0,0)\\}$ et posons $r = \\|p\\|_\\infty > 0$. Comme $\\|u_n\\|_\\infty = \\frac{1}{n} \\to 0$, il existe $N \\ge 1$ tel que pour tout $n > N$, $\\|u_n\\|_\\infty < \\frac{r}{2}$, donc par inégalité triangulaire inversée :$$\\|u_n - p\\|_\\infty \\ge \\|p\\|_\\infty - \\|u_n\\|_\\infty > \\frac{r}{2}$$Seuls un nombre fini de points ($u_1, \\dots, u_N$) peuvent être à distance $\\le \\frac{r}{2}$ de $p$. Posons $\\varepsilon = \\min\\left(\\frac{r}{2}, \\min\\{ \\|u_n - p\\|_\\infty : 1 \\le n \\le N, \\, u_n \\neq p \\}\\right) > 0$. Alors $\\big(B_\\infty(p, \\varepsilon) \\setminus \\{p\\}\\big) \\cap A = \\emptyset$, donc $p$ n'est pas point d'accumulation. L'ensemble des points d'accumulation est $\\mathbf{A' = \\{(0,0)\\}}$. $\\blacksquare$</p>"
+            }
+          ]
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(245,158,11,0.14), rgba(16,185,129,0.10)); border-left: 4px solid #f59e0b; border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ QUIZ KONUSU 1 — TD 11 : Séries Entières &amp; Topologie de $\\mathbb{R}^n$</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Ex 1–3: Kuvvet serilerinin 5 altın adımı • Ex 4–6: Normlar, Birim Yuvarlar &amp; Yığılma Noktası.</p>\n</div>\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">Quiz'de Mutlaka Ezbere Bilmen Gereken 5 Temel DSE ($x \\to 0$)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li>$e^x = \\sum_{n=0}^{+\\infty} \\frac{x^n}{n!}$ ($R = +\\infty$) $\\implies e^{x^2} = \\sum_{n=0}^{+\\infty} \\frac{x^{2n}}{n!}$ ($R = +\\infty$).</li>\n      <li>$\\frac{1}{1-x} = \\sum_{n=0}^{+\\infty} x^n$ ($R = 1$), $\\quad \\frac{1}{1+x} = \\sum_{n=0}^{+\\infty} (-1)^n x^n$ ($R = 1$).</li>\n      <li>$-\\ln(1-x) = \\sum_{n=1}^{+\\infty} \\frac{x^n}{n}$ ($R = 1$), $\\quad \\ln(1+x) = \\sum_{n=1}^{+\\infty} \\frac{(-1)^{n-1} x^n}{n}$ ($R = 1$).</li>\n      <li>$\\sin x = \\sum_{n=0}^{+\\infty} \\frac{(-1)^n x^{2n+1}}{(2n+1)!}$ ($R = +\\infty$), $\\quad \\cos x = \\sum_{n=0}^{+\\infty} \\frac{(-1)^n x^{2n}}{(2n)!}$ ($R = +\\infty$).</li>\n    </ul>\n  </div>\n</div>\n<div class=\"theory-box tip\">\n  <div class=\"theory-box-title\">💡 Ex 1 &amp; Ex 2 Sınav Taktikleri</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Açık Toplam Bulma (Ex 1):</strong> $\\frac{n}{n+1}$ görünce hemen <strong>$1 - \\frac{1}{n+1}$</strong> diye ayır! İlki geometrik seri ($\\frac{x}{1-x}$), ikincisi $-\\frac{\\ln(1-x)}{x} - 1$ verir!</li>\n      <li><strong>Cauchy Çarpımında Yarıçap (Ex 2):</strong> $R_{A \\cdot B} \\ge \\min(R_A, R_B)$ yalnızca <strong>alt sınırdır</strong>! Kesin eşitliği ($R = 1$) göstermek için $|c_n| \\to e^{-1} \\neq 0$ olduğunu (yani $|x|=1$'de ıraksadığını $\\implies R \\le 1$) kanıtla!</li>\n    </ol>\n  </div>\n</div>\n<hr style=\"margin: 28px 0; border: none; border-top: 1px dashed var(--border-subtle);\">\n<div class=\"theory-box defn\">\n  <div class=\"theory-box-title\">$\\mathbb{R}^n$'de Norm, Mesafe, Denklik ve Yığılma Noktası (Ex 4, 5, 6)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Normun 3 Aksiyomu ($N : \\mathbb{R}^n \\to \\mathbb{R}_+$):</strong> (1) <em>Séparation:</em> $N(x)=0 \\iff x=0$, (2) <em>Homogénéité:</em> $N(\\lambda x) = |\\lambda| N(x)$, (3) <em>Inégalité triangulaire:</em> $N(x+y) \\le N(x) + N(y)$.</li>\n      <li><strong>3 Klasik Norm:</strong> $\\|x\\|_1 = \\sum_{i=1}^n |x_i|$, $\\; \\|x\\|_2 = \\sqrt{\\sum_{i=1}^n x_i^2}$, $\\; \\|x\\|_\\infty = \\max_{1\\le i\\le n} |x_i|$.</li>\n      <li><strong>Normların Denkliği:</strong> $\\exists \\alpha, \\beta > 0, \\; \\forall x \\in \\mathbb{R}^n, \\; \\alpha N_2(x) \\le N_1(x) \\le \\beta N_2(x)$. Özel olarak:\n        $$\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1 \\le n \\|x\\|_\\infty$$\n      </li>\n      <li><strong>Birim Yuvarların Ters Kapsaması (Ex 5):</strong> Norm büyüdükçe birim yuvar <strong>küçülür!</strong>\n        $$\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1 \\implies \\mathbf{B_1(0,1) \\subset B_2(0,1) \\subset B_\\infty(0,1)}$$\n      </li>\n      <li><strong>Yığılma Noktası (Point d'accumulation — Ex 6):</strong> $a \\in \\mathbb{R}^n$, $A$'nın yığılma noktasıdır $\\iff$\n        $$\\forall \\varepsilon > 0, \\qquad \\big(B(a, \\varepsilon) \\setminus \\{a\\}\\big) \\cap A \\neq \\emptyset$$\n        <em>Dikkat:</em> $a$'nın $A$ içinde olması <strong>gerekmez</strong> ($(0,0) \\notin A$ ama yığılma noktasıdır!), buna karşın $A$ içindeki izole bir nokta ($(1,-1)$) yığılma noktası <strong>değildir</strong>!\n      </li>\n    </ul>\n  </div>\n</div>\n<div class=\"gt-arena\"><div class=\"gt-arena-header\"><div class=\"gt-arena-title\">🎮 TD 11 Quiz Arenası: Canlı Norm &amp; Birim Yuvar Laboratuvarı</div><span class=\"gt-score-pill ser-score-pill\">🏆 MAT201 XP: <span class=\"ser-xp-val\">0</span> &nbsp;|&nbsp; 🔥 Seri: <span class=\"ser-streak-val\">0</span></span></div><p class=\"gt-arena-desc\">Nokta $(x, y)$ koordinatlarını sürgülerle değiştir; kırmızı noktanın $B_1$ (baklava), $B_2$ (disk) ve $B_\\infty$ (kare) yuvarlarının hangisinde kaldığını ve $\\|x\\|_\\infty \\le \\|x\\|_2 \\le \\|x\\|_1 \\le 2\\|x\\|_\\infty$ zincirini canlı gör!</p>\n<div style=\"text-align:center; margin:16px 0; padding:14px; background:var(--bg-surface-elevated); border:1px solid var(--border-subtle); border-radius:10px;\">\n  <div style=\"font-size:0.88rem; font-weight:700; color:var(--text-main); margin-bottom:6px;\">$\\mathbb{R}^2$'de Birim Yuvarların Kapsaması: $B_1(0,1) \\subset B_2(0,1) \\subset B_\\infty(0,1)$</div>\n  <svg viewBox=\"0 0 260 260\" style=\"max-width:250px; width:100%; height:auto; font-family:'Inter',sans-serif;\">\n    <!-- B_inf square: [-1,1]x[-1,1] -> [50,210] -->\n    <rect x=\"50\" y=\"50\" width=\"160\" height=\"160\" fill=\"rgba(245,158,11,0.12)\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/>\n    <!-- B_2 disk: r=80 -->\n    <circle cx=\"130\" cy=\"130\" r=\"80\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n    <!-- B_1 diamond -->\n    <polygon points=\"130,50 210,130 130,210 50,130\" fill=\"rgba(16,185,129,0.20)\" stroke=\"#059669\" stroke-width=\"2.4\"/>\n    <!-- Axes -->\n    <line x1=\"20\" y1=\"130\" x2=\"242\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.6\"/>\n    <line x1=\"130\" y1=\"242\" x2=\"130\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-opacity=\"0.6\"/>\n    <!-- Labels -->\n    <text x=\"215\" y=\"124\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">1</text>\n    <text x=\"135\" y=\"44\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">1</text>\n    <text x=\"166\" y=\"66\" font-size=\"10.5\" font-weight=\"700\" fill=\"#d97706\">B∞</text>\n    <text x=\"172\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">B₂</text>\n    <text x=\"137\" y=\"114\" font-size=\"10.5\" font-weight=\"700\" fill=\"#059669\">B₁</text>\n    <!-- Interactive draggable/live point -->\n    <circle id=\"ser-ball-dot\" cx=\"170\" cy=\"90\" r=\"5.5\" fill=\"#e11d48\" stroke=\"#fff\" stroke-width=\"1.8\"/>\n  </svg>\n</div>\n<div class=\"gt-slider-wrap\"><div class=\"gt-slider-label\"><span>x koordinatı:</span><span id=\"ser-norm-x-lbl\" style=\"font-family:'JetBrains Mono',monospace;\">0.50</span></div><input type=\"range\" id=\"ser-norm-x\" class=\"gt-slider\" min=\"-1.2\" max=\"1.2\" step=\"0.05\" value=\"0.50\" oninput=\"SerilerGame.updateNormSim()\"><div class=\"gt-slider-label\" style=\"margin-top:8px;\"><span>y koordinatı:</span><span id=\"ser-norm-y-lbl\" style=\"font-family:'JetBrains Mono',monospace;\">0.50</span></div><input type=\"range\" id=\"ser-norm-y\" class=\"gt-slider\" min=\"-1.2\" max=\"1.2\" step=\"0.05\" value=\"0.50\" oninput=\"SerilerGame.updateNormSim()\"></div><div class=\"gt-cn-metrics\"><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">‖(x,y)‖∞ (Kare)</div><div class=\"gt-cn-stat-val\" id=\"ser-ninf-val\" style=\"color:#d97706;\">0.50</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">‖(x,y)‖₂ (Öklid)</div><div class=\"gt-cn-stat-val\" id=\"ser-n2-val\" style=\"color:#2563eb;\">0.71</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">‖(x,y)‖₁ (Manhattan)</div><div class=\"gt-cn-stat-val\" id=\"ser-n1-val\" style=\"color:#059669;\">1.00</div></div></div><div id=\"ser-ball-status\" class=\"gt-feedback gt-fb-ok\" style=\"display:block;\"></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚡ TD 11 Quiz Refleks 1: $S(x) = \\sum_{n=1}^{\\infty} \\frac{n}{n+1} x^n$ kuvvet serisinin yakınsaklık aralığı nedir?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'Dikkat! x = -1 noktasında genel terim |u_n| = n/(n+1) → 1 ≠ 0 olduğundan alterne seri bile kaba biçimde ıraksar!')\">[-1, 1[</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Harika! R = 1 ve her iki uçta da (x = ±1) genel terim 0\\'a gitmediği için seri ıraksar → Dom = ]-1, 1[!')\">]-1, 1[</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'x = 1 ve x = -1 noktalarının ikisinde de n/(n+1) → 1 ≠ 0!')\">[-1, 1]</button></div><div class=\"gt-feedback\"></div></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚡ TD 11 Quiz Refleks 2: $A = \\{(1/n, (-1)^n/n) : n \\ge 1\\}$ kümesinin $(1, -1)$ noktası neden yığılma noktası DEĞİLDİR?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'Bir noktanın kümenin içinde olması yığılma noktası olmasına engel değildir (örneğin [0,1] içindeki her nokta yığılma noktasıdır)!')\">Çünkü (1, -1) ∈ A</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Tam isabet! n ≥ 2 için tüm noktalar u₁=(1,-1)\\'den en az 1/2 uzaktadır → B(u₁, 1/2) ∩ (A \\\\ {u₁}) = ∅ (izole nokta)!')\">Çünkü ε = 1/2 yarıçaplı yuvarda A'nın başka noktası yoktur (izole nokta)</button></div><div class=\"gt-feedback\"></div></div></div>"
+    },
+    "seriler_mod11": {
+      "id": "seriler_mod11",
+      "title": "Modül 11: TD 12 - Fonctions de Plusieurs Variables & Limites ★ QUIZ",
+      "shortTitle": "TD-12: Çok Değişkenli Limit (QUIZ)",
+      "badge": "TD 12 • QUIZ",
+      "breadcrumb": "MAT201 > Modül 11 > TD 12 ★ QUIZ",
+      "description": "YARINKİ QUIZ KONUSU 2! TD 12 (2 Aralık) tüm 9 alıştırma: Tanım kümeleri (Ex 1–2), seviye eğrileri (Ex 3), ε-δ ispatı (Ex 4), dizisel çürütme (Ex 4-bis), yollar & y=x³ tuzağı (Ex 5), majorasyonlar (Ex 6), kutupsal koordinatlar (Ex 7) ve α parametreli limit (Ex 8).",
+      "concepts": [
+        "lignes_niveau_domaine",
+        "limites_plusieurs_variables",
+        "normes_equivalentes_rn"
+      ],
+      "theoryPages": [
+        {
+          "title": "1. Tanım Kümesi, Seviye Eğrileri & Çok Değişkenli Limit Karar Ağacı",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(139,92,246,0.10)); border-left: 4px solid var(--accent-blue); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ QUIZ KONUSU 2 — TD 12 : Domaines, Lignes de Niveau &amp; Limites en $(0,0)$</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">TD 12'nin tüm 9 sorusu için kesin sınav karar ağacı ve altın majorasyonlar.</p>\n</div>\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ ALTIN KARAR AĞACI: $(0,0)$'da Limit Sorusu Geldiğinde 30 Saniyede Ne Yaparsın?</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Önce kafandan Kutupsal Testi yap ($x = r\\cos\\theta, \\, y = r\\sin\\theta$):</strong> $f(r\\cos\\theta, r\\sin\\theta) = r^p \\, g(\\theta)$ biçimine geliyorsa:\n        <ul>\n          <li><strong>$p > 0$ ve $g(\\theta)$ sınırlı ($|g(\\theta)| \\le M$) ise $\\implies$ LİMİT = 0!</strong> Bunu sınavda ya <em>Majorasyon (Ex 6)</em> ya da <em>Kutupsal üniform sınır $|f(r\\cos\\theta, r\\sin\\theta)| \\le M r^p \\to 0$ (Ex 7–8)</em> ile kanıtla!</li>\n          <li><strong>$p \\le 0$ ise $\\implies$ LİMİT YOKTUR!</strong> İki farklı yol seç ($y=0$ vs $y=x$, veya dizi $u_n, v_n$) ve iki farklı limit çıktığını göster (Ex 4-bis, Ex 5a, Ex 7a, Ex 8).</li>\n        </ul>\n      </li>\n      <li><strong>Paydada farklı kuvvetler varsa ($x^6 + y^2$, Ex 5b):</strong> Kutupsal/doğrular ($y=mx$) <strong>YETMEZ!</strong> Paydadaki iki terimin derecelerini eşitleyen eğriyi seç: $x^6 = y^2 \\implies \\mathbf{y = x^3}$!</li>\n      <li><strong>Sınavın 4 Altın Majorasyonu (Ex 6):</strong>\n        $$|xy| \\le \\frac{x^2 + y^2}{2}, \\qquad |x| \\le \\sqrt{x^2+y^2}, \\qquad |\\sin u| \\le 1, \\qquad 0 \\le 1 - \\cos u \\le \\frac{u^2}{2}$$\n      </li>\n    </ol>\n  </div>\n</div>\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ EN BÜYÜK QUIZ TUZAĞI: Kutupsalda $r \\to 0^+$ İken \"Her $\\theta$ Sabiti İçin Limit $0$\" Demek Yetmez!</div>\n  <div class=\"theory-box-body\">\n    Kutupsal koordinatlarda $\\lim_{(x,y)\\to(0,0)} f(x,y) = \\ell$ olmasının <strong>gerek ve yeter şartı</strong> $\\theta$'dan <strong>bağımsız (üniform)</strong> bir $\\varphi(r) \\to 0$ üst sınırı bulmaktır:\n    $$\\forall \\theta \\in [0, 2\\pi], \\qquad |f(r\\cos\\theta, r\\sin\\theta) - \\ell| \\le \\varphi(r) \\xrightarrow[r\\to 0^+]{} 0$$\n    Sadece sabit $\\theta$ için $r \\to 0$ almak yalnızca doğrular ($y = mx$) boyunca limite bakmaktır — Ex 5b'de olduğu gibi yanlış sonuç verebilir!\n  </div>\n</div>\n"
+        },
+        {
+          "title": "2. TD 12 İnteraktif Quiz Arenası (α-Parametre Simülatörü & Tuzak Testi)",
+          "html": "<div class=\"gt-arena\"><div class=\"gt-arena-header\"><div class=\"gt-arena-title\">🎯 TD 12 Quiz Arenası: $f_\\alpha(x,y) = \\frac{xy}{(x^2+y^2)^\\alpha}$ Canlı Kutupsal Limit Simülatörü</div><span class=\"gt-score-pill ser-score-pill\">🏆 MAT201 XP: <span class=\"ser-xp-val\">0</span> &nbsp;|&nbsp; 🔥 Seri: <span class=\"ser-streak-val\">0</span></span></div><p class=\"gt-arena-desc\"><strong>TD 12 Ex 8'i yaşayarak öğren!</strong> $\\alpha$ parametresini ve $r$ yarıçapını sürgüyle değiştir; $f_\\alpha(r\\cos\\theta, r\\sin\\theta) = \\frac{1}{2} r^{2-2\\alpha} \\sin(2\\theta)$ ifadesinin $\\alpha < 1$, $\\alpha = 1$ ve $\\alpha > 1$ durumlarında $y=x$ boyunca nasıl davrandığını gör:</p><div class=\"gt-slider-wrap\"><div class=\"gt-slider-label\"><span>Parametre α (&gt; 0):</span><span id=\"ser-alpha-val\" style=\"color:#0891b2; font-family:'JetBrains Mono',monospace;\">0.75</span></div><input type=\"range\" id=\"ser-alpha-slider\" class=\"gt-slider\" min=\"0.20\" max=\"1.60\" step=\"0.05\" value=\"0.75\" oninput=\"SerilerGame.updateAlphaSim()\"><div class=\"gt-slider-label\" style=\"margin-top:8px;\"><span>Yarıçap r → 0⁺:</span><span id=\"ser-r-val\" style=\"color:#2563eb; font-family:'JetBrains Mono',monospace;\">0.050</span></div><input type=\"range\" id=\"ser-r-slider\" class=\"gt-slider\" min=\"0.005\" max=\"0.50\" step=\"0.005\" value=\"0.05\" oninput=\"SerilerGame.updateAlphaSim()\"></div><div class=\"gt-cn-metrics\"><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">r üssü (2 − 2α)</div><div class=\"gt-cn-stat-val\" id=\"ser-exp-val\">0.50</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">Eksenler (x=0, y=0)</div><div class=\"gt-cn-stat-val\" style=\"color:#059669;\">0.0000</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">y = x Boyunca</div><div class=\"gt-cn-stat-val\" id=\"ser-diag-val\" style=\"color:#7c3aed;\">0.1118</div></div></div><div id=\"ser-alpha-status\" class=\"gt-br-status gt-br-indiff\"></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚠️ TD 12 Ex 5b Tuzağı: $f(x,y) = \\frac{x^3 y}{x^6 + y^2}$ fonksiyonu orijinden geçen TÜM $y = mx$ doğruları boyunca $0$'a gidiyor. O halde $(0,0)$'da limiti $0$ mıdır?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'KLASİK QUIZ TUZAĞI! Doğrular asla yetmez: paydadaki x⁶ ve y² derecelerini eşitleyen y = x³ eğrisi boyunca f(x, x³) = x⁶/(2x⁶) = 1/2 ≠ 0 çıkar → LİMİT YOKTUR!')\">Evet, tüm doğrular 0 veriyor</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Süper! y = x³ eğrisi boyunca f(x, x³) = 1/2 ≠ 0 olduğundan (0,0)\\'da LİMİT YOKTUR! Sınavda paydadaki terimlerin derecelerini eşitleyen eğriyi (y = x^k) her zaman kontrol et!')\">Hayır! y = x³ eğrisi boyunca 1/2 çıktığı için limit YOKTUR</button></div><div class=\"gt-feedback\"></div></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚡ TD 12 Ex 7 Hızlı Test: $g(x,y) = \\frac{x^2 y}{(x^2+y^2)^{3/2}}$ ve $h(x,y) = \\frac{x^2 y^2}{(x^2+y^2)^{3/2}}$ için hangisi doğrudur?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'g(r,θ) = cos²θ sinθ — r tamamen sadeleşip θ\\'ya bağlı kaldığı için g\\'nin limiti YOKTUR!')\">İkisinin de limiti 0'dır</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Mükemmel! g\\'de r³/r³ = 1 (θ\\'ya bağlı → limit YOK), h\\'de ise r⁴/r³ = r → |h| ≤ r → 0 (üniform → limit = 0)!')\">g'nin limiti YOKTUR, h'nin limiti 0'dır</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'h(r,θ) = r cos²θ sin²θ ve |h| ≤ r → 0 olduğundan h\\'nin limiti 0\\'dır!')\">İkisinin de limiti yoktur</button></div><div class=\"gt-feedback\"></div></div></div>"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "s12_ex1",
+          "name": "TD 12 • Ex 1 : Domaines de Définition Maximaux dans ℝ² ★ QUIZ",
+          "subtitle": "f(x,y) = ln(y-x²)/(x²+y²-1) ve 1/√(y-x²) tanım kümeleri ve grafiksel betimleme",
+          "tag": "TD 12 • QUIZ",
+          "concepts": [
+            "lignes_niveau_domaine"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 1 :</strong> Déterminer le domaine de définition maximal de chacune des fonctions suivantes et le représenter graphiquement :<br>(a) $f(x, y) = \\dfrac{\\ln(y - x^2)}{x^2 + y^2 - 1}$<br>(b) $f(x, y) = \\dfrac{1}{\\sqrt{y - x^2}}$</p>",
+          "hint": "ln(u) için u > 0, payda ≠ 0, 1/√u için u > 0 (hem karekök hem payda sıfır olamaz!).",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) f(x, y) = ln(y - x²) / (x² + y² - 1)",
+              "content": "<p>Deux conditions simultanées doivent être vérifiées :<br>1. L'argument du logarithme est strictement positif : $y - x^2 > 0 \\iff y > x^2$.<br>2. Le dénominateur est non nul : $x^2 + y^2 - 1 \\neq 0 \\iff x^2 + y^2 \\neq 1$.<br>Donc $\\mathbf{D_f = \\{(x, y) \\in \\mathbb{R}^2 : y > x^2 \\text{ et } x^2 + y^2 \\neq 1\\}}$.<br><strong>Représentation graphique :</strong> C'est l'intérieur strict situé au-dessus de la parabole $y = x^2$ (tracé en pointillés), privé de l'arc du cercle unité $x^2 + y^2 = 1$ contenu dans cette région (également en pointillés).</p>"
+            },
+            {
+              "title": "Étape 2 : (b) f(x, y) = 1 / √(y - x²)",
+              "content": "<p>Pour que la racine carrée existe et que le dénominateur ne s'annule pas, il faut et il suffit que $y - x^2 > 0 \\iff y > x^2$.<br>Donc $\\mathbf{D_f = \\{(x, y) \\in \\mathbb{R}^2 : y > x^2\\}}$.<br><strong>Représentation graphique :</strong> La région ouverte strictement au-dessus de la parabole $y = x^2$ (parabole exclue, en pointillés). $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex2",
+          "name": "TD 12 • Ex 2 : Fonctions Vectorielles & Espaces de Départ / Arrivée ★ QUIZ",
+          "subtitle": "F: D ⊂ ℝ² → ℝ³ ve F: D ⊂ ℝ³ → ℝ² tanım kümeleri",
+          "tag": "TD 12 • QUIZ",
+          "concepts": [
+            "lignes_niveau_domaine"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 2 :</strong> Déterminer le domaine de définition maximal et préciser les espaces euclidiens de départ et d'arrivée :<br>(a) $F(x, y) = \\left(\\ln(x+y), \\, \\sqrt{x-y}, \\, \\dfrac{1}{x^2+y^2}\\right)$<br>(b) $F(x, y, z) = \\left(\\sqrt{1 - x^2 - y^2 - z^2}, \\, \\ln z\\right)$</p>",
+          "hint": "Vektörel fonksiyonun tanım kümesi, tüm bileşenlerin tanım kümelerinin KESİŞİMİDİR! Çıkış uzayının boyutu bileşen sayısıdır.",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) F : D_F ⊂ ℝ² → ℝ³",
+              "content": "<p>• <strong>Espaces :</strong> Départ $\\mathbb{R}^2$, arrivée $\\mathbb{R}^3$.<br>• <strong>Conditions :</strong> (1) $x + y > 0 \\iff y > -x$ ; (2) $x - y \\ge 0 \\iff y \\le x$ ; (3) $x^2 + y^2 \\neq 0 \\iff (x, y) \\neq (0, 0)$.<br>Remarquons que $(0,0)$ est déjà exclu par la condition stricte $x + y > 0$ (et de plus $-x < y \\le x \\implies x > 0$).<br>Donc $\\mathbf{D_F = \\{(x, y) \\in \\mathbb{R}^2 : -x < y \\le x\\}}$ (secteur angulaire entre la droite $y = -x$ exclue et la droite $y = x$ incluse, pour $x > 0$).</p>"
+            },
+            {
+              "title": "Étape 2 : (b) F : D_F ⊂ ℝ³ → ℝ²",
+              "content": "<p>• <strong>Espaces :</strong> Départ $\\mathbb{R}^3$, arrivée $\\mathbb{R}^2$.<br>• <strong>Conditions :</strong> (1) $1 - x^2 - y^2 - z^2 \\ge 0 \\iff x^2 + y^2 + z^2 \\le 1$ (boule unité fermée de $\\mathbb{R}^3$) ; (2) $z > 0$.<br>Donc $\\mathbf{D_F = \\{(x, y, z) \\in \\mathbb{R}^3 : x^2 + y^2 + z^2 \\le 1 \\text{ et } z > 0\\}}$ (demi-boule unité supérieure fermée, privée de sa base équatoriale $z = 0$). $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex3",
+          "name": "TD 12 • Ex 3 : Lignes de Niveau L_c (Seviye Eğrileri) ★ QUIZ",
+          "subtitle": "(a) y-x² (paraboller), (b) x/y (doğrular), (c) ln(x²+y²) (çemberler)",
+          "tag": "TD 12 • QUIZ",
+          "concepts": [
+            "lignes_niveau_domaine"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 3 :</strong> Déterminer le domaine $D_f$, la ligne de niveau $L_c = \\{(x,y)\\in D_f : f(x,y) = c\\}$, et les valeurs de $c \\in \\mathbb{R}$ pour lesquelles $L_c \\neq \\emptyset$ :<br>(a) $f(x, y) = y - x^2$, $\\quad$ (b) $f(x, y) = \\dfrac{x}{y}$, $\\quad$ (c) $f(x, y) = \\ln(x^2 + y^2)$.</p>",
+          "hint": "Her üç fonksiyonda da f(x,y) = c denkleminin tüm c ∈ ℝ için çözümü vardır! (b)'de (0,0) noktasını çıkarmayı unutma!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) f(x, y) = y - x²",
+              "content": "<p>$D_f = \\mathbb{R}^2$. Ligne de niveau $c$ : $y - x^2 = c \\iff \\mathbf{y = x^2 + c}$.<br>Ce sont des <strong>paraboles</strong> translatées verticalement de $c$. $L_c \\neq \\emptyset$ pour <strong>tout $c \\in \\mathbb{R}$</strong>.</p>"
+            },
+            {
+              "title": "Étape 2 : (b) f(x, y) = x / y",
+              "content": "<p>$D_f = \\{(x,y) \\in \\mathbb{R}^2 : y \\neq 0\\}$. Ligne de niveau $c$ : $\\frac{x}{y} = c$ avec $y \\neq 0 \\iff \\mathbf{x = c y \\text{ et } y \\neq 0}$.<br>Ce sont les <strong>droites passant par l'origine privées de $(0,0)$</strong> (d'équation $x = cy$, incluant l'axe $Oy$ pour $c=0$, mais jamais l'axe $Ox$). $L_c \\neq \\emptyset$ pour <strong>tout $c \\in \\mathbb{R}$</strong>.</p>"
+            },
+            {
+              "title": "Étape 3 : (c) f(x, y) = ln(x² + y²)",
+              "content": "<p>$D_f = \\mathbb{R}^2 \\setminus \\{(0,0)\\}$. Ligne de niveau $c$ : $\\ln(x^2 + y^2) = c \\iff \\mathbf{x^2 + y^2 = e^c}$.<br>Comme $e^c > 0$ pour tout $c \\in \\mathbb{R}$, $L_c$ est le <strong>cercle de centre $(0,0)$ et de rayon $R_c = e^{c/2}$</strong>. Elle est non vide pour <strong>tout $c \\in \\mathbb{R}$</strong>. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex4a",
+          "name": "TD 12 • Ex 4 : Définition ε - δ de la Limite (xy → 0 et xy → 2) ★ QUIZ",
+          "subtitle": "Açık δ(ε) seçimi ile (0,0)'da ve (1,2)'de limit ispatı",
+          "tag": "TD 12 • QUIZ",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 4 :</strong> En utilisant la définition ($\\varepsilon$–$\\delta$) de la limite, montrer que :<br>(a) $\\lim_{(x,y) \\to (0,0)} xy = 0$, $\\qquad$ (b) $\\lim_{(x,y) \\to (1,2)} xy = 2$.</p>",
+          "hint": "(b)'de xy - 2 = (x-1)(y-2) + 2(x-1) + (y-2) diye (x-1) ve (y-2) cinsinden aç! Sonra δ ≤ 1 kısıtıyla δ² ≤ δ yapıp 4δ < ε ⇒ δ = min(1, ε/4) seç!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) lim_{(x,y)→(0,0)} xy = 0",
+              "content": "<p>Soit $\\varepsilon > 0$. Utilisons la norme $\\|\\cdot\\|_\\infty$ (ou $\\|\\cdot\\|_2$). Posons $\\mathbf{\\delta = \\sqrt{\\varepsilon} > 0}$.<br>Pour tout $(x, y) \\in \\mathbb{R}^2$ tel que $\\|(x,y) - (0,0)\\|_\\infty < \\delta$, on a $|x| < \\delta$ et $|y| < \\delta$, d'où :$$|xy - 0| = |x|\\,|y| < \\delta^2 = \\varepsilon$$Ainsi $\\lim_{(x,y)\\to(0,0)} xy = 0$.</p>"
+            },
+            {
+              "title": "Étape 2 : (b) lim_{(x,y)→(1,2)} xy = 2",
+              "content": "<p>Soit $\\varepsilon > 0$. Exprimons $xy - 2$ en fonction de $h = x - 1$ et $k = y - 2$ :$$xy - 2 = (1 + h)(2 + k) - 2 = 2h + k + hk$$Par l'inégalité triangulaire : $|xy - 2| \\le 2|h| + |k| + |h|\\,|k|$.<br>Posons $\\mathbf{\\delta = \\min\\left(1, \\frac{\\varepsilon}{4}\\right) > 0}$. Si $\\|(x,y) - (1,2)\\|_\\infty < \\delta$, alors $|h| < \\delta \\le 1$ et $|k| < \\delta$, donc $|h|\\,|k| < \\delta^2 \\le \\delta$, et :$$|xy - 2| < 2\\delta + \\delta + \\delta = 4\\delta \\le \\varepsilon$$Cela démontre rigoureusement que $\\mathbf{\\lim_{(x,y)\\to(1,2)} xy = 2}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex4b",
+          "name": "TD 12 • Ex 4 (bis) : Caractérisation Séquentielle — Non-Existence de Limite ★ QUIZ",
+          "subtitle": "İki farklı dizi (u_n, v_n → (0,0)) ile x²/(x²+y²) ve sin(1/(x²+y²)) çürütmesi",
+          "tag": "TD 12 • QUIZ",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 4 (bis) :</strong> En utilisant la <strong>caractérisation séquentielle</strong> de la limite, montrer que les fonctions suivantes n'admettent pas de limite en $(0,0)$ :<br>(a) $f(x, y) = \\dfrac{x^2}{x^2 + y^2}$, $\\qquad$ (b) $f(x, y) = \\sin\\left(\\dfrac{1}{x^2 + y^2}\\right)$.</p>",
+          "hint": "(b)'de sin(2nπ) = 0 ve sin(2nπ + π/2) = 1 olması için x² + y² = 1/(2nπ) ve x² + y² = 1/(2nπ + π/2) seç!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) f(x, y) = x² / (x² + y²)",
+              "content": "<p>Considérons deux suites de $\\mathbb{R}^2 \\setminus \\{(0,0)\\}$ qui convergent vers $(0,0)$ :<br>• $u_n = \\left(\\frac{1}{n}, 0\\right) \\to (0,0)$ : $f(u_n) = \\frac{1/n^2}{1/n^2 + 0} = 1 \\xrightarrow[n\\to\\infty]{} 1$.<br>• $v_n = \\left(0, \\frac{1}{n}\\right) \\to (0,0)$ : $f(v_n) = \\frac{0}{0 + 1/n^2} = 0 \\xrightarrow[n\\to\\infty]{} 0$.<br>Comme $1 \\neq 0$, d'après la caractérisation séquentielle, <strong>$f$ n'admet pas de limite en $(0,0)$</strong>.</p>"
+            },
+            {
+              "title": "Étape 2 : (b) f(x, y) = sin(1 / (x² + y²))",
+              "content": "<p>Considérons deux suites tendant vers $(0,0)$ ($n \\ge 1$) :<br>• $u_n = \\left(\\frac{1}{\\sqrt{2n\\pi}}, \\, 0\\right) \\to (0,0)$ : $f(u_n) = \\sin(2n\\pi) = 0 \\to 0$.<br>• $v_n = \\left(\\frac{1}{\\sqrt{2n\\pi + \\frac{\\pi}{2}}}, \\, 0\\right) \\to (0,0)$ : $f(v_n) = \\sin\\left(2n\\pi + \\frac{\\pi}{2}\\right) = 1 \\to 1$.<br>Comme $0 \\neq 1$, <strong>$f$ n'admet pas de limite en $(0,0)$</strong>. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex5",
+          "name": "TD 12 • Ex 5 : Étude par Chemins & Piège de la Courbe y = x³ ★ QUIZ",
+          "subtitle": "(a) x²y²/(x⁴+y⁴) ve (b) x³y/(x⁶+y²) — Tüm doğrular 0 ama y=x³ → 1/2!",
+          "tag": "TD 12 • BANKO QUIZ",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 5 :</strong> Étudier l'existence des limites en $(0,0)$ par chemins :<br>(a) $\\dfrac{x^2 y^2}{x^4 + y^4}$, $\\qquad$ (b) $\\dfrac{x^3 y}{x^6 + y^2}$.<br>Pour (b), étudier d'abord la limite suivant toute droite passant par l'origine, puis suivant la courbe $y = x^3$.</p>",
+          "hint": "Tüm doğrular (x=0 ve y=mx) 0 verse de, y=x³ seçildiğinde pay ve payda x⁶ mertebesinde dengelenip 1/2 çıkar!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) x²y² / (x⁴ + y⁴) — Pas de Limite",
+              "content": "<p>• Suivant l'axe $y = 0$ ($x \\neq 0$) : $f(x, 0) = 0 \\xrightarrow[x\\to 0]{} 0$.<br>• Suivant la bissectrice $y = x$ ($x \\neq 0$) : $f(x, x) = \\frac{x^4}{2x^4} = \\frac{1}{2} \\xrightarrow[x\\to 0]{} \\frac{1}{2}$.<br>Puisque $0 \\neq \\frac{1}{2}$, <strong>la fonction n'admet pas de limite en $(0,0)$</strong>.</p>"
+            },
+            {
+              "title": "Étape 2 : (b) x³y / (x⁶ + y²) — Droites vs Courbe y = x³",
+              "content": "<p><strong>1. Suivant toute droite passant par $(0,0)$ :</strong><br>• Droite verticale $x = 0$ ($y \\neq 0$) : $f(0, y) = 0 \\to 0$.<br>• Droite $y = mx$ ($m \\in \\mathbb{R}$, $x \\neq 0$) : si $m = 0$, $f(x,0) = 0 \\to 0$ ; si $m \\neq 0$ :$$f(x, mx) = \\frac{m x^4}{x^6 + m^2 x^2} = \\frac{m x^2}{x^4 + m^2} \\xrightarrow[x\\to 0]{} \\frac{0}{m^2} = 0$$Ainsi, la limite suivant <em>toute droite</em> passant par $(0,0)$ existe et vaut $0$ !<br><strong>2. Suivant la courbe $y = x^3$ ($x \\neq 0$) :</strong>$$f(x, x^3) = \\frac{x^3 \\cdot x^3}{x^6 + (x^3)^2} = \\frac{x^6}{2x^6} = \\frac{1}{2} \\xrightarrow[x\\to 0]{} \\frac{1}{2} \\neq 0$$<strong>Conclusion :</strong> Bien que toutes les limites directionnelles (droites) soient nulles, <strong>$f$ n'admet PAS de limite en $(0,0)$</strong> ! $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex6",
+          "name": "TD 12 • Ex 6 : Calcul de Limites par Majorations Appropriées ★ QUIZ",
+          "subtitle": "(a) xy/√(x²+y²), (b) (x²+y²)sin(1/(x²+y²)), (c) (1-cos(xy))/(x²+y²) → tümü 0!",
+          "tag": "TD 12 • QUIZ",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 6 :</strong> En utilisant des majorations appropriées, calculer les limites en $(0,0)$ :<br>(a) $\\dfrac{xy}{\\sqrt{x^2 + y^2}}$, $\\qquad$ (b) $(x^2 + y^2)\\sin\\left(\\dfrac{1}{x^2 + y^2}\\right)$, $\\qquad$ (c) $\\dfrac{1 - \\cos(xy)}{x^2 + y^2}$.</p>",
+          "hint": "(a) |xy| ≤ (x²+y²)/2, (b) |sin u| ≤ 1, (c) 0 ≤ 1 - cos u ≤ u²/2 eşitsizliğini u = xy için uygula!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) xy / √(x² + y²) → 0",
+              "content": "<p>Comme $|xy| \\le \\frac{1}{2}(x^2 + y^2)$ (ou $|x| \\le \\sqrt{x^2+y^2}$), pour tout $(x, y) \\neq (0,0)$ :$$0 \\le \\left|\\frac{xy}{\\sqrt{x^2 + y^2}}\\right| \\le \\frac{1}{2}\\sqrt{x^2 + y^2} \\xrightarrow[(x,y)\\to(0,0)]{} 0$$Par le théorème des gendarmes, $\\mathbf{\\lim_{(x,y)\\to(0,0)} \\frac{xy}{\\sqrt{x^2+y^2}} = 0}$.</p>"
+            },
+            {
+              "title": "Étape 2 : (b) (x² + y²) sin(1/(x² + y²)) → 0",
+              "content": "<p>Pour tout $(x, y) \\neq (0,0)$, puisque $|\\sin u| \\le 1$ :$$0 \\le \\left|(x^2 + y^2)\\sin\\left(\\frac{1}{x^2 + y^2}\\right)\\right| \\le x^2 + y^2 \\xrightarrow[(x,y)\\to(0,0)]{} 0$$Par le théorème des gendarmes, la limite vaut $\\mathbf{0}$.</p>"
+            },
+            {
+              "title": "Étape 3 : (c) (1 - cos(xy)) / (x² + y²) → 0",
+              "content": "<p>Rappelons l'inégalité classique : pour tout $u \\in \\mathbb{R}$, $0 \\le 1 - \\cos u = 2\\sin^2\\left(\\frac{u}{2}\\right) \\le 2\\left(\\frac{u}{2}\\right)^2 = \\frac{u^2}{2}$.<br>Appliquée à $u = xy$ pour $(x, y) \\neq (0,0)$ :$$0 \\le \\frac{1 - \\cos(xy)}{x^2 + y^2} \\le \\frac{x^2 y^2}{2(x^2 + y^2)} = \\frac{x^2}{2} \\cdot \\underbrace{\\frac{y^2}{x^2 + y^2}}_{\\le\\, 1} \\le \\frac{x^2}{2} \\xrightarrow[(x,y)\\to(0,0)]{} 0$$Par encadrement, $\\mathbf{\\lim_{(x,y)\\to(0,0)} \\frac{1 - \\cos(xy)}{x^2 + y^2} = 0}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex7",
+          "name": "TD 12 • Ex 7 : Limites en Coordonnées Polaires ★ QUIZ",
+          "subtitle": "(a) x²y/(x²+y²)^{3/2} (limit yok) vs (b) x²y²/(x²+y²)^{3/2} (limit = 0)",
+          "tag": "TD 12 • QUIZ",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 7 :</strong> En passant en coordonnées polaires, étudier l'existence des limites en $(0,0)$ :<br>(a) $\\dfrac{x^2 y}{(x^2 + y^2)^{3/2}}$, $\\qquad$ (b) $\\dfrac{x^2 y^2}{(x^2 + y^2)^{3/2}}$.</p>",
+          "hint": "x = r cos θ, y = r sin θ, x²+y² = r² yaz. (a)'da r tamamen sadeleşir (θ'ya bağlı ⇒ limit YOK), (b)'de bir r kalır ve |cos²θ sin²θ| ≤ 1 ile üniform 0'a gider!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étape 1 : (a) x²y / (x² + y²)^{3/2} — Pas de Limite",
+              "content": "<p>Posons $x = r\\cos\\theta$, $y = r\\sin\\theta$ ($r > 0$). Alors $(x^2 + y^2)^{3/2} = r^3$ et :$$f(r\\cos\\theta, r\\sin\\theta) = \\frac{r^3 \\cos^2\\theta \\sin\\theta}{r^3} = \\cos^2\\theta \\sin\\theta$$Cette expression est indépendante de $r$ et <strong>dépend de $\\theta$</strong> :<br>• Pour $\\theta = 0$ : vaut $0 \\to 0$.<br>• Pour $\\theta = \\frac{\\pi}{4}$ : vaut $\\left(\\frac{\\sqrt{2}}{2}\\right)^3 = \\frac{\\sqrt{2}}{4} \\neq 0$.<br>Donc <strong>$f$ n'admet pas de limite en $(0,0)$</strong>.</p>"
+            },
+            {
+              "title": "Étape 2 : (b) x²y² / (x² + y²)^{3/2} — Limite = 0",
+              "content": "<p>En coordonnées polaires ($r > 0$) :$$g(r\\cos\\theta, r\\sin\\theta) = \\frac{r^4 \\cos^2\\theta \\sin^2\\theta}{r^3} = r \\cos^2\\theta \\sin^2\\theta$$Puisque $|\\cos^2\\theta \\sin^2\\theta| \\le 1$ pour tout $\\theta \\in \\mathbb{R}$, on obtient la majoration <strong>indépendante de $\\theta$</strong> :$$|g(r\\cos\\theta, r\\sin\\theta)| \\le r \\xrightarrow[r\\to 0^+]{} 0$$Donc $\\mathbf{\\lim_{(x,y)\\to(0,0)} \\frac{x^2 y^2}{(x^2+y^2)^{3/2}} = 0}$. $\\blacksquare$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s12_ex8",
+          "name": "TD 12 • Ex 8 : Discussion Paramétrique f_α(x, y) = xy / (x² + y²)^α ★ BANKO QUIZ",
+          "subtitle": "Kutupsal form, eksenler & y=x, ve 0 < α < 1 ⇔ limit = 0 ispatı",
+          "tag": "TD 12 • BANKO QUIZ",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 12 • Exercice 8 :</strong> Pour $\\alpha > 0$, on considère $f_\\alpha(x, y) = \\dfrac{xy}{(x^2 + y^2)^\\alpha}$ pour $(x, y) \\neq (0,0)$.<br>(1) Exprimer $f_\\alpha$ en coordonnées polaires.<br>(2) Étudier la limite de $f_\\alpha$ en $(0,0)$ suivant les axes et suivant $y = x$.<br>(3) Déterminer toutes les valeurs de $\\alpha > 0$ pour lesquelles $f_\\alpha$ admet une limite en $(0,0)$ et la calculer.</p>",
+          "hint": "f_α(r cos θ, r sin θ) = (1/2) r^{2 - 2α} sin(2θ). Kritik eşik 2 - 2α = 0 ⇔ α = 1! 0 < α < 1 için üniform 0, α ≥ 1 için limit YOK!",
+          "solTitle": "Ayrıntılı Sınav Çözümü (Rédaction Complète)",
+          "steps": [
+            {
+              "title": "Étape 1 : Expression en Coordonnées Polaires",
+              "content": "<p>(1) Pour $x = r\\cos\\theta$, $y = r\\sin\\theta$ ($r > 0$) :$$f_\\alpha(r\\cos\\theta, r\\sin\\theta) = \\frac{r^2 \\cos\\theta \\sin\\theta}{r^{2\\alpha}} = r^{2 - 2\\alpha} \\cos\\theta \\sin\\theta = \\mathbf{\\frac{1}{2}\\, r^{2 - 2\\alpha} \\sin(2\\theta)}$$</p>"
+            },
+            {
+              "title": "Étape 2 : Limites Suivant les Axes et Suivant y = x",
+              "content": "<p>(2) • <strong>Suivant les axes ($x=0$ ou $y=0$) :</strong> $f_\\alpha(x, 0) = f_\\alpha(0, y) = 0 \\to \\mathbf{0}$ pour tout $\\alpha > 0$.<br>• <strong>Suivant la droite $y = x$ ($x > 0$, i.e. $\\theta = \\frac{\\pi}{4}$) :</strong> $f_\\alpha(x, x) = \\frac{x^2}{(2x^2)^\\alpha} = \\frac{1}{2^\\alpha} x^{2 - 2\\alpha}$ :<br>  – Si $0 < \\alpha < 1$ ($2 - 2\\alpha > 0$) : $\\lim_{x\\to 0^+} f_\\alpha(x, x) = 0$.<br>  – Si $\\alpha = 1$ ($2 - 2\\alpha = 0$) : $f_1(x, x) = \\frac{1}{2} \\to \\frac{1}{2} \\neq 0$.<br>  – Si $\\alpha > 1$ ($2 - 2\\alpha < 0$) : $\\lim_{x\\to 0^+} f_\\alpha(x, x) = +\\infty \\neq 0$.</p>"
+            },
+            {
+              "title": "Étape 3 : Condition Nécessaire et Suffisante sur α",
+              "content": "<p>(3) • <strong>Si $\\alpha \\ge 1$ :</strong> D'après (2), les limites suivant les axes ($0$) et suivant $y = x$ ($\\frac{1}{2}$ ou $+\\infty$) diffèrent $\\implies$ <strong>$f_\\alpha$ n'admet pas de limite en $(0,0)$</strong>.<br>• <strong>Si $0 < \\alpha < 1$ :</strong> Alors $2 - 2\\alpha > 0$, et pour tout $\\theta \\in \\mathbb{R}$ :$$|f_\\alpha(r\\cos\\theta, r\\sin\\theta)| = \\frac{1}{2}\\, r^{2 - 2\\alpha} |\\sin(2\\theta)| \\le \\frac{1}{2}\\, r^{2 - 2\\alpha} \\xrightarrow[r\\to 0^+]{} 0$$Cette majoration étant <strong>indépendante de $\\theta$</strong>, $f_\\alpha$ admet une limite en $(0,0)$ égale à $\\mathbf{0}$.<br><strong>Conclusion :</strong> $f_\\alpha$ admet une limite en $(0,0)$ si et seulement si $\\mathbf{0 < \\alpha < 1}$, et cette limite vaut $\\mathbf{0}$. $\\blacksquare$</p>"
+            }
+          ]
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(139,92,246,0.10)); border-left: 4px solid var(--accent-blue); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ QUIZ KONUSU 2 — TD 12 : Domaines, Lignes de Niveau &amp; Limites en $(0,0)$</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">TD 12'nin tüm 9 sorusu için kesin sınav karar ağacı ve altın majorasyonlar.</p>\n</div>\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ ALTIN KARAR AĞACI: $(0,0)$'da Limit Sorusu Geldiğinde 30 Saniyede Ne Yaparsın?</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Önce kafandan Kutupsal Testi yap ($x = r\\cos\\theta, \\, y = r\\sin\\theta$):</strong> $f(r\\cos\\theta, r\\sin\\theta) = r^p \\, g(\\theta)$ biçimine geliyorsa:\n        <ul>\n          <li><strong>$p > 0$ ve $g(\\theta)$ sınırlı ($|g(\\theta)| \\le M$) ise $\\implies$ LİMİT = 0!</strong> Bunu sınavda ya <em>Majorasyon (Ex 6)</em> ya da <em>Kutupsal üniform sınır $|f(r\\cos\\theta, r\\sin\\theta)| \\le M r^p \\to 0$ (Ex 7–8)</em> ile kanıtla!</li>\n          <li><strong>$p \\le 0$ ise $\\implies$ LİMİT YOKTUR!</strong> İki farklı yol seç ($y=0$ vs $y=x$, veya dizi $u_n, v_n$) ve iki farklı limit çıktığını göster (Ex 4-bis, Ex 5a, Ex 7a, Ex 8).</li>\n        </ul>\n      </li>\n      <li><strong>Paydada farklı kuvvetler varsa ($x^6 + y^2$, Ex 5b):</strong> Kutupsal/doğrular ($y=mx$) <strong>YETMEZ!</strong> Paydadaki iki terimin derecelerini eşitleyen eğriyi seç: $x^6 = y^2 \\implies \\mathbf{y = x^3}$!</li>\n      <li><strong>Sınavın 4 Altın Majorasyonu (Ex 6):</strong>\n        $$|xy| \\le \\frac{x^2 + y^2}{2}, \\qquad |x| \\le \\sqrt{x^2+y^2}, \\qquad |\\sin u| \\le 1, \\qquad 0 \\le 1 - \\cos u \\le \\frac{u^2}{2}$$\n      </li>\n    </ol>\n  </div>\n</div>\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ EN BÜYÜK QUIZ TUZAĞI: Kutupsalda $r \\to 0^+$ İken \"Her $\\theta$ Sabiti İçin Limit $0$\" Demek Yetmez!</div>\n  <div class=\"theory-box-body\">\n    Kutupsal koordinatlarda $\\lim_{(x,y)\\to(0,0)} f(x,y) = \\ell$ olmasının <strong>gerek ve yeter şartı</strong> $\\theta$'dan <strong>bağımsız (üniform)</strong> bir $\\varphi(r) \\to 0$ üst sınırı bulmaktır:\n    $$\\forall \\theta \\in [0, 2\\pi], \\qquad |f(r\\cos\\theta, r\\sin\\theta) - \\ell| \\le \\varphi(r) \\xrightarrow[r\\to 0^+]{} 0$$\n    Sadece sabit $\\theta$ için $r \\to 0$ almak yalnızca doğrular ($y = mx$) boyunca limite bakmaktır — Ex 5b'de olduğu gibi yanlış sonuç verebilir!\n  </div>\n</div>\n<hr style=\"margin: 28px 0; border: none; border-top: 1px dashed var(--border-subtle);\"><div class=\"gt-arena\"><div class=\"gt-arena-header\"><div class=\"gt-arena-title\">🎯 TD 12 Quiz Arenası: $f_\\alpha(x,y) = \\frac{xy}{(x^2+y^2)^\\alpha}$ Canlı Kutupsal Limit Simülatörü</div><span class=\"gt-score-pill ser-score-pill\">🏆 MAT201 XP: <span class=\"ser-xp-val\">0</span> &nbsp;|&nbsp; 🔥 Seri: <span class=\"ser-streak-val\">0</span></span></div><p class=\"gt-arena-desc\"><strong>TD 12 Ex 8'i yaşayarak öğren!</strong> $\\alpha$ parametresini ve $r$ yarıçapını sürgüyle değiştir; $f_\\alpha(r\\cos\\theta, r\\sin\\theta) = \\frac{1}{2} r^{2-2\\alpha} \\sin(2\\theta)$ ifadesinin $\\alpha < 1$, $\\alpha = 1$ ve $\\alpha > 1$ durumlarında $y=x$ boyunca nasıl davrandığını gör:</p><div class=\"gt-slider-wrap\"><div class=\"gt-slider-label\"><span>Parametre α (&gt; 0):</span><span id=\"ser-alpha-val\" style=\"color:#0891b2; font-family:'JetBrains Mono',monospace;\">0.75</span></div><input type=\"range\" id=\"ser-alpha-slider\" class=\"gt-slider\" min=\"0.20\" max=\"1.60\" step=\"0.05\" value=\"0.75\" oninput=\"SerilerGame.updateAlphaSim()\"><div class=\"gt-slider-label\" style=\"margin-top:8px;\"><span>Yarıçap r → 0⁺:</span><span id=\"ser-r-val\" style=\"color:#2563eb; font-family:'JetBrains Mono',monospace;\">0.050</span></div><input type=\"range\" id=\"ser-r-slider\" class=\"gt-slider\" min=\"0.005\" max=\"0.50\" step=\"0.005\" value=\"0.05\" oninput=\"SerilerGame.updateAlphaSim()\"></div><div class=\"gt-cn-metrics\"><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">r üssü (2 − 2α)</div><div class=\"gt-cn-stat-val\" id=\"ser-exp-val\">0.50</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">Eksenler (x=0, y=0)</div><div class=\"gt-cn-stat-val\" style=\"color:#059669;\">0.0000</div></div><div class=\"gt-cn-stat\"><div class=\"gt-cn-stat-lbl\">y = x Boyunca</div><div class=\"gt-cn-stat-val\" id=\"ser-diag-val\" style=\"color:#7c3aed;\">0.1118</div></div></div><div id=\"ser-alpha-status\" class=\"gt-br-status gt-br-indiff\"></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚠️ TD 12 Ex 5b Tuzağı: $f(x,y) = \\frac{x^3 y}{x^6 + y^2}$ fonksiyonu orijinden geçen TÜM $y = mx$ doğruları boyunca $0$'a gidiyor. O halde $(0,0)$'da limiti $0$ mıdır?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'KLASİK QUIZ TUZAĞI! Doğrular asla yetmez: paydadaki x⁶ ve y² derecelerini eşitleyen y = x³ eğrisi boyunca f(x, x³) = x⁶/(2x⁶) = 1/2 ≠ 0 çıkar → LİMİT YOKTUR!')\">Evet, tüm doğrular 0 veriyor</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Süper! y = x³ eğrisi boyunca f(x, x³) = 1/2 ≠ 0 olduğundan (0,0)\\'da LİMİT YOKTUR! Sınavda paydadaki terimlerin derecelerini eşitleyen eğriyi (y = x^k) her zaman kontrol et!')\">Hayır! y = x³ eğrisi boyunca 1/2 çıktığı için limit YOKTUR</button></div><div class=\"gt-feedback\"></div></div><div class=\"gt-quiz-card\"><div class=\"gt-quiz-q\">⚡ TD 12 Ex 7 Hızlı Test: $g(x,y) = \\frac{x^2 y}{(x^2+y^2)^{3/2}}$ ve $h(x,y) = \\frac{x^2 y^2}{(x^2+y^2)^{3/2}}$ için hangisi doğrudur?</div><div class=\"gt-btn-row\"><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'g(r,θ) = cos²θ sinθ — r tamamen sadeleşip θ\\'ya bağlı kaldığı için g\\'nin limiti YOKTUR!')\">İkisinin de limiti 0'dır</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, true, 'Mükemmel! g\\'de r³/r³ = 1 (θ\\'ya bağlı → limit YOK), h\\'de ise r⁴/r³ = r → |h| ≤ r → 0 (üniform → limit = 0)!')\">g'nin limiti YOKTUR, h'nin limiti 0'dır</button><button type=\"button\" class=\"gt-opt-btn\" onclick=\"SerilerGame.quickQuiz(this, false, 'h(r,θ) = r cos²θ sin²θ ve |h| ≤ r → 0 olduğundan h\\'nin limiti 0\\'dır!')\">İkisinin de limiti yoktur</button></div><div class=\"gt-feedback\"></div></div></div>"
     }
   }
 };

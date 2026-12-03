@@ -72,7 +72,7 @@ async function ensureCourseLoaded(courseKey) {
     loadedCoursePromises[courseKey] = (async () => {
         try {
             if (window.location.protocol !== 'file:') {
-                const res = await fetch(`data/courses/${courseKey}.json?v=43`);
+                const res = await fetch(`data/courses/${courseKey}.json?v=44`);
                 if (res.ok) {
                     const data = await res.json();
                     window.COURSES_DB[courseKey] = data;
@@ -87,7 +87,7 @@ async function ensureCourseLoaded(courseKey) {
         }
         
         try {
-            await loadScriptAsync(`data/courses/${courseKey}.js?v=43`);
+            await loadScriptAsync(`data/courses/${courseKey}.js?v=44`);
             if (window.coursesData && window.coursesData[courseKey]) {
                 window.COURSES_DB[courseKey] = window.coursesData[courseKey];
             }
@@ -2208,7 +2208,11 @@ Donc $f$ est injectif.<br>
                             { title: 'TD-3 (Sept 30) Orijinal Soru Föyü (PDF)', desc: 'Critères de Convergence (Comparaison, Équivalents, D\'Alembert)', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-3.pdf' },
                             { title: 'TD-4 (Oct 7) Orijinal Soru Föyü (PDF)', desc: 'Séries à Termes Quelconques, Leibniz & Cauchy', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-4.pdf' },
                             { title: 'TD-5 (Oct 14) Orijinal Soru Föyü (PDF)', desc: 'Séries Conditionnelles & Suites de Fonctions', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-5.pdf' },
-                            { title: 'TD-6 (Oct 21) Orijinal Soru Föyü (PDF)', desc: 'Suites et Séries de Fonctions, Continuité & Cauchy Uniforme', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-6.pdf' }
+                            { title: 'TD-6 (Oct 21) Orijinal Soru Föyü (PDF)', desc: 'Suites et Séries de Fonctions, Continuité & Cauchy Uniforme', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-6.pdf' },
+                            { title: 'TD-10 (Nov 18) Orijinal Soru Föyü (PDF)', desc: 'Séries Entières II (Cauchy, Fibonacci, EDO & F_p)', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-10.pdf' },
+                            { title: 'TD-11 (Nov 25) Orijinal Soru Föyü ★ QUIZ (PDF)', desc: 'Séries Entières, Normes, Boules & Points d\'Accumulation', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-11.pdf' },
+                            { title: 'TD-12 (Dec 2) Orijinal Soru Föyü ★ QUIZ (PDF)', desc: 'Domaines, Lignes de Niveau & Limites en (0,0)', type: 'PDF', file: 'dersler/MAT201_Seriler/TD-12.pdf' },
+                            { title: 'MAT201 Quiz 2 Master Özeti — TD 11 & TD 12 (Overleaf LaTeX)', desc: 'Yarınki Quiz İçin Tam Çözüm & Karar Ağacı Fasikülü (.tex)', type: 'TEX', file: 'dersler/MAT201_Seriler/Quiz2_Ozeti_TD11_TD12.tex' }
                         ]
                     },
                     'fiz101_fizik': {
@@ -3374,6 +3378,9 @@ Donc $f$ est injectif.<br>
         function renderMath() {
             if (window.GTGame && typeof window.GTGame.hydrateAll === 'function') {
                 window.GTGame.hydrateAll();
+            }
+            if (window.SerilerGame && typeof window.SerilerGame.hydrateAll === 'function') {
+                window.SerilerGame.hydrateAll();
             }
             if (typeof renderMathInElement !== 'undefined') {
                 renderMathInElement(document.body, {
@@ -4560,11 +4567,47 @@ Donc $f$ est injectif.<br>
             // Default: MAT201 Seriler
             return {
                 courseCode: "MAT201",
-                title: "🚀 MAT201 Vize Hızlı Çalışma Rotası (Speed-Run)",
+                title: "🚀 MAT201 Quiz 2 (TD 11 & TD 12) + Vize Hızlı Çalışma Rotası",
                 accentColor: "var(--accent-emerald, #10b981)",
-                introTitle: "Sınavlara Az Vakti Olanlar İçin Hızlı Geçiş Stratejisi",
-                introDesc: "Başka sınavların da varken 60 soruyu tek tek çözmek imkansızdır ve buna gerek de yoktur. Aşağıdaki <strong>12 soru</strong>, MAT201 vizesinde sorulan soruların <strong>%90'ını</strong> temsil eden temel soru kalıplarıdır (arketip). Her föyden sadece bu 2 soruya bak, yanındaki butona basarak çözüm adımlarını ve Fransızca rédaction cümlelerini incele, ardından hiç vakit kaybetmeden bir sonraki aşamaya geç!",
+                introTitle: "Yarınki MAT201 Quiz 2 (TD 11 & TD 12) İçin Hızlı Geçiş Stratejisi",
+                introDesc: "Quiz 2 <strong>son 2 TD'den (TD 11: Kuvvet Serileri &amp; ℝⁿ Topolojisi + TD 12: Çok Değişkenli Limitler)</strong> geliyor! Aşağıdaki ilk 3 aşamadaki <strong>8 banko soruyu</strong> çözerek yarınki quize %100 hazır ol; alt aşamalarda önceki vize modülleri de duruyor.",
                 steps: [
+                    {
+                        stage: "🔥 QUIZ Aşama 1",
+                        tdName: "TD 11 (Bölüm A) — Kuvvet Serileri, Açık Toplam & Cauchy Çarpımı",
+                        modKey: "seriler_mod10",
+                        goal: "D'Alembert ile R bulma, uç nokta kontrolü, açık toplam (1 - 1/(n+1)) ve Cauchy çarpımında kesin R=1 ispatı.",
+                        badge: "3 Banko Soru",
+                        questions: [
+                            { idKey: "s11_ex1", title: "TD 11 • Ex 1 : S(x) = ∑ n/(n+1) xⁿ (R, Uçlar, S', ∫S, Açık Formül)", desc: "n/(n+1) = 1 - 1/(n+1) parçalanışı ile S(x) = 1/(1-x) + ln(1-x)/x.", tip: "x = ±1 uçlarında genel terim 1'e gittiği için seri ıraksar!" },
+                            { idKey: "s11_ex2", title: "TD 11 • Ex 2 : Cauchy Çarpımı eˣ · 1/(1+x), EDO & Kesin R = 1", desc: "c_n + c_{n-1} = 1/n!, (1+x)f' + f = eˣ ve |c_n| → e⁻¹ ≠ 0 ⇒ R = 1.", tip: "R ≥ min(R_A, R_B) = 1 alt sınırdır; |c_n| ↛ 0 diyerek R ≤ 1 göster!" },
+                            { idKey: "s11_ex3", title: "TD 11 • Ex 3 : sin, cos, e^{x²} DSE & ∫₀ˣ e^{t²} dt", desc: "Terim terim türev/integral ve n! sayesinde hızlı sayısal yaklaşım.", tip: "∫₀ˣ e^{t²} dt = ∑ x^{2n+1} / (n!(2n+1)), R = +∞." }
+                        ]
+                    },
+                    {
+                        stage: "🔥 QUIZ Aşama 2",
+                        tdName: "TD 11 (Bölüm B) — Normlar, Birim Yuvarlar & Yığılma Noktası",
+                        modKey: "seriler_mod10",
+                        goal: "Norm aksiyomları, ‖x‖∞ ≤ ‖x‖₂ ≤ ‖x‖₁ ≤ n‖x‖∞, B₁ ⊂ B₂ ⊂ B∞ ve yığılma noktası tanımı.",
+                        badge: "3 Banko Soru",
+                        questions: [
+                            { idKey: "s11_ex4", title: "TD 11 • Ex 4 : ‖·‖₁ ve ‖·‖∞ Norm Aksiyomları & Denkliği", desc: "Séparation, Homogénéité, Inégalité triangulaire + ‖x‖∞ ≤ ‖x‖₁ ≤ n‖x‖∞.", tip: "α = 1 ve β = n sabitlerini açıkça yaz!" },
+                            { idKey: "s11_ex5", title: "TD 11 • Ex 5 : Mesafeler & Birim Yuvarlar B₁(0,1) ⊂ B₂(0,1) ⊂ B∞(0,1)", desc: "a=(1,2), b=(-2,4) için d₁=5, d₂=√13, d∞=3 ve yuvar kapsaması.", tip: "Norm büyüdükçe birim yuvar küçülür: Baklava ⊂ Disk ⊂ Kare!" },
+                            { idKey: "s11_ex6", title: "TD 11 • Ex 6 : A = {(1/n, (-1)ⁿ/n)} Yığılma Noktaları", desc: "(0,0) yığılma noktasıdır ama A'da değildir; (1,-1) izoledir (ε=1/2).", tip: "‖·‖∞ normuyla ‖u_n‖∞ = 1/n < ε seçmek ispatı 3 satıra indirir!" }
+                        ]
+                    },
+                    {
+                        stage: "🔥 QUIZ Aşama 3",
+                        tdName: "TD 12 — Çok Değişkenli Limitler (Yollar, Majorasyon & Kutupsal)",
+                        modKey: "seriler_mod11",
+                        goal: "Tanım kümesi, seviye eğrisi, y=x³ tuzağı, 3 altın majorasyon ve α-parametreli kutupsal limit!",
+                        badge: "3 Banko Soru",
+                        questions: [
+                            { idKey: "s12_ex5", title: "TD 12 • Ex 5 : Yollar & y = x³ Tuzağı (x³y / (x⁶ + y²))", desc: "Tüm y=mx doğruları 0 verir ama y=x³ eğrisinde 1/2 ≠ 0 çıkar → Limit YOK!", tip: "Paydadaki kuvvetleri eşitleyen eğriyi (x⁶ = y² ⇒ y = x³) daima dene!" },
+                            { idKey: "s12_ex6", title: "TD 12 • Ex 6 : Majorasyonla Limit = 0 (3 Altın Eşitsizlik)", desc: "|xy| ≤ (x²+y²)/2, |sin u| ≤ 1 ve 0 ≤ 1 - cos u ≤ u²/2.", tip: "(1 - cos(xy))/(x²+y²) ≤ x²y²/(2(x²+y²)) ≤ x²/2 → 0!" },
+                            { idKey: "s12_ex8", title: "TD 12 • Ex 8 : f_α(x,y) = xy/(x²+y²)^α (Kutupsal & α Parametresi)", desc: "f_α = (1/2) r^{2-2α} sin(2θ) ⇒ 0 < α < 1 için limit = 0, α ≥ 1 için limit YOK!", tip: "Kutupsalda θ'dan BAĞIMSIZ (üniform) r^{2-2α} → 0 sınırını mutlaka vurgula!" }
+                        ]
+                    },
                     {
                         stage: "1. Aşama",
                         tdName: "TD 0 — Rappels sur les Suites (Diziler)",
