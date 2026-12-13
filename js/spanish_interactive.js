@@ -417,7 +417,14 @@ window.SpanishGame = (function () {
             btn.classList.toggle('active', btn.getAttribute('data-p2') === speechPerson2);
         });
 
-        container.innerHTML = SPEECH_BLOCKS.map((b, idx) => {
+        const clozeToolbar = speechMode === 'cloze'
+            ? `<div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+                   <button class="esp-reveal-btn" onclick="SpanishGame.revealAllCloze(true)">👁️ Tüm Boşlukları Aç</button>
+                   <button class="esp-reveal-btn" onclick="SpanishGame.revealAllCloze(false)">🙈 Tümünü Gizle (Sıfırla)</button>
+               </div>`
+            : '';
+
+        container.innerHTML = clozeToolbar + SPEECH_BLOCKS.map((b, idx) => {
             const esText = getBlockEs(b);
             const trText = getBlockTr(b);
             let bodyHtml = '';

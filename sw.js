@@ -5,7 +5,7 @@
  * Network-only for /api/ sync calls.
  */
 
-const CACHE_NAME = 'mathportal-v46';
+const CACHE_NAME = 'mathportal-v47';
 
 const PRECACHE_ASSETS = [
     './',
