@@ -3425,3 +3425,519 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* ================= ESP101 INTERACTIVE SPEAKING & CRASH COURSE STUDIO ================= */
+.esp-studio {
+    margin: 20px 0;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: var(--bg-card);
+    border: 1.5px solid rgba(244, 63, 94, 0.35);
+    box-shadow: 0 4px 20px rgba(244, 63, 94, 0.08);
+}
+
+.esp-studio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.esp-studio-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--accent-rose);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.esp-tts-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.esp-tts-btn {
+    background: rgba(244, 63, 94, 0.12);
+    color: var(--accent-rose);
+    border: 1px solid rgba(244, 63, 94, 0.35);
+    padding: 5px 11px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.esp-tts-btn:hover {
+    background: var(--accent-rose);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.esp-tts-btn.slow {
+    background: rgba(2, 132, 199, 0.1);
+    color: var(--accent-blue);
+    border-color: rgba(2, 132, 199, 0.3);
+}
+
+.esp-tts-btn.slow:hover {
+    background: var(--accent-blue);
+    color: #fff;
+}
+
+.esp-tts-btn.stop {
+    background: rgba(100, 116, 139, 0.12);
+    color: var(--text-secondary);
+    border-color: var(--border-subtle);
+}
+
+/* Numbers Board */
+.esp-num-preview {
+    background: var(--bg-surface-elevated);
+    border: 1.5px solid rgba(244, 63, 94, 0.35);
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    min-height: 56px;
+}
+
+.esp-num-big {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--accent-rose);
+    background: rgba(244, 63, 94, 0.12);
+    padding: 2px 12px;
+    border-radius: 8px;
+}
+
+.esp-num-word {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.esp-num-phon {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.esp-num-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.esp-num-tile {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 9px;
+    padding: 8px 6px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    color: var(--text-main);
+}
+
+.esp-num-tile:hover {
+    border-color: var(--accent-rose);
+    background: rgba(244, 63, 94, 0.1);
+    transform: translateY(-2px);
+}
+
+.esp-num-tile.exam-age {
+    border: 1.5px solid var(--accent-rose);
+    background: rgba(244, 63, 94, 0.08);
+}
+
+.esp-num-tile .n-dig {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 800;
+    font-size: 1.02rem;
+    color: var(--accent-rose);
+}
+
+.esp-num-tile .n-txt {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+    margin-top: 2px;
+    line-height: 1.2;
+}
+
+.esp-num-quiz-target {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--accent-rose);
+    text-align: center;
+    padding: 12px;
+    background: var(--bg-surface-elevated);
+    border-radius: 12px;
+    border: 1px dashed rgba(244, 63, 94, 0.45);
+    margin-bottom: 12px;
+}
+
+/* Speech Timer & Studio */
+.esp-timer-panel {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+}
+
+.esp-timer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.esp-timer-clock {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--accent-rose);
+}
+
+.esp-timer-track {
+    height: 8px;
+    border-radius: 99px;
+    background: var(--border-subtle);
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.esp-timer-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #f43f5e, #f59e0b, #10b981);
+    transition: width 0.4s ease;
+}
+
+.esp-timer-stage {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.esp-mode-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.esp-mode-btn, .esp-p2-btn, .esp-unit-filter-btn {
+    background: var(--bg-surface-elevated);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-subtle);
+    padding: 7px 13px;
+    border-radius: 9px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.16s ease;
+}
+
+.esp-mode-btn.active, .esp-p2-btn.active, .esp-unit-filter-btn.active {
+    background: var(--accent-rose);
+    color: #fff;
+    border-color: var(--accent-rose);
+    box-shadow: 0 2px 10px rgba(244, 63, 94, 0.28);
+}
+
+.esp-speech-card {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 15px 16px;
+    margin-bottom: 14px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.esp-speech-card.active-timer-block {
+    border: 2px solid var(--accent-rose);
+    box-shadow: 0 0 18px rgba(244, 63, 94, 0.18);
+}
+
+.esp-speech-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.esp-time-pill {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.74rem;
+    font-weight: 700;
+    background: rgba(244, 63, 94, 0.14);
+    color: var(--accent-rose);
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-right: 6px;
+}
+
+.esp-block-title {
+    font-size: 0.96rem;
+    color: var(--text-main);
+}
+
+.esp-speech-es {
+    font-size: 1.03rem;
+    line-height: 1.78;
+    color: var(--text-main);
+    background: var(--bg-card);
+    padding: 12px 14px;
+    border-radius: 9px;
+    border-left: 3.5px solid var(--accent-rose);
+}
+
+.esp-speech-tr {
+    margin-top: 10px;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(125, 125, 125, 0.06);
+}
+
+.esp-cloze-blank {
+    display: inline-block;
+    background: rgba(139, 92, 246, 0.18);
+    border: 1.5px dashed #8b5cf6;
+    color: transparent;
+    padding: 0 8px;
+    margin: 0 2px;
+    border-radius: 6px;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s ease;
+    font-weight: 700;
+}
+
+.esp-cloze-blank:hover {
+    background: rgba(139, 92, 246, 0.28);
+}
+
+.esp-cloze-blank.revealed {
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.14);
+    border-style: solid;
+    border-color: #10b981;
+}
+
+.esp-cloze-hint {
+    margin-top: 8px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.esp-cue-list {
+    background: var(--bg-card);
+    border: 1px dashed rgba(244, 63, 94, 0.4);
+    border-radius: 9px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+}
+
+.esp-cue-title {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--accent-rose);
+    margin-bottom: 6px;
+}
+
+.esp-cue-list ul {
+    margin: 0;
+    padding-left: 18px;
+    line-height: 1.65;
+    font-size: 0.92rem;
+    color: var(--text-main);
+}
+
+.esp-reveal-btn {
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.esp-reveal-btn:hover {
+    border-color: var(--accent-rose);
+    color: var(--accent-rose);
+}
+
+/* Live Speaking Exam Simulator */
+.esp-exam-card {
+    background: var(--bg-surface-elevated);
+    border: 1.5px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.esp-exam-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.esp-unit-pill {
+    background: rgba(244, 63, 94, 0.15);
+    color: var(--accent-rose);
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.esp-ex-question {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--text-main);
+    background: var(--bg-card);
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid var(--accent-rose);
+    margin-bottom: 14px;
+}
+
+.esp-ex-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.esp-ex-tr-box {
+    background: rgba(2, 132, 199, 0.1);
+    border: 1px solid rgba(2, 132, 199, 0.25);
+    color: var(--text-main);
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 0.92rem;
+    margin-bottom: 10px;
+}
+
+.esp-ex-ans-box {
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    color: var(--text-main);
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.esp-ex-ans-text {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.esp-ex-tip-line {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    padding-top: 8px;
+    border-top: 1px dashed rgba(16, 185, 129, 0.3);
+}
+
+.esp-done-btn {
+    background: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-subtle);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.esp-done-btn.done {
+    background: rgba(16, 185, 129, 0.18);
+    border-color: #10b981;
+    color: #059669;
+}
+
+.esp-pron-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 9px;
+    padding: 7px 12px;
+    margin: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--text-main);
+    transition: all 0.16s ease;
+}
+
+.esp-pron-chip:hover {
+    border-color: var(--accent-rose);
+    background: rgba(244, 63, 94, 0.08);
+}
+
+/* Light-mode readable polish for existing chat-simulator & tiles */
+:root[data-theme="light"] .chat-simulator {
+    background: var(--bg-surface-elevated);
+    border-color: var(--border-subtle);
+}
+:root[data-theme="light"] .bot-bubble {
+    background: var(--bg-card);
+    border-color: var(--border-subtle);
+    color: var(--text-main);
+}
+:root[data-theme="light"] .tile-btn {
+    background: var(--bg-surface-elevated);
+    color: var(--text-main);
+    border-color: var(--border-subtle);
+}
+:root[data-theme="light"] .game-opt-btn {
+    background: var(--bg-surface-elevated);
+    color: var(--text-main);
+    border-color: var(--border-subtle);
+}
+
+@media (max-width: 600px) {
+    .esp-studio {
+        padding: 14px 12px;
+    }
+    .esp-num-grid {
+        grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+    }
+    .esp-ex-question {
+        font-size: 1.05rem;
+    }
+}

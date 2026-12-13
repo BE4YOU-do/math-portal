@@ -258,10 +258,34 @@ window.COURSES_MANIFEST = {
         "title": "Modül 5: Clase 5 • Unidad 3: Coğrafya, Hay/Está, Muy/Mucho & Süperlatif",
         "shortTitle": "5. Coğrafya, Hay/Está & Muy/Mucho",
         "exerciseCount": 2
+      },
+      {
+        "id": "ispanyolca_mod6",
+        "title": "Modül 6: 🚨 Sıfırdan Kurtarma • Sayılar (0–100), Düzensiz Fiiller & İyelik",
+        "shortTitle": "6. 🚨 Sayılar & Düzensiz Fiiller",
+        "exerciseCount": 3
+      },
+      {
+        "id": "ispanyolca_mod7",
+        "title": "Modül 7: 👨‍👩‍👧‍👦 Ünite 4 & 5 • Betimleme, Kıyafetler, Hava Durumu & Gustar",
+        "shortTitle": "7. Betimleme, Kıyafet & Gustar",
+        "exerciseCount": 3
+      },
+      {
+        "id": "ispanyolca_mod8",
+        "title": "Modül 8: 🎤 Telafi Sunumu (50 Puan) • \"Mi familia y yo\" İnteraktif Stüdyo",
+        "shortTitle": "8. 🎤 5 Dk Sunum Stüdyosu",
+        "exerciseCount": 3
+      },
+      {
+        "id": "ispanyolca_mod9",
+        "title": "Modül 9: 🎯 5 Dk Konuşma Sınavı • Canlı Hoca Simülatörü & Soru Bankası",
+        "shortTitle": "9. 🎯 Konuşma Sınavı Simülatörü",
+        "exerciseCount": 3
       }
     ],
-    "totalExercises": 9,
-    "instructor": "Aula Internacional Plus 1 (Sayfa 1-46 & Workbook)"
+    "totalExercises": 21,
+    "instructor": "Öğr. Gör. Gülşah Hoca • Ünite 1–5 & Konuşma Sınavı"
   },
   "oyun_teorisi": {
     "code": "INF354",

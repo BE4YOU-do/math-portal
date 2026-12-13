@@ -3383,6 +3383,9 @@ Donc $f$ est injectif.<br>
             if (window.SerilerGame && typeof window.SerilerGame.hydrateAll === 'function') {
                 window.SerilerGame.hydrateAll();
             }
+            if (window.SpanishGame && typeof window.SpanishGame.hydrateAll === 'function') {
+                window.SpanishGame.hydrateAll();
+            }
             if (typeof renderMathInElement !== 'undefined') {
                 renderMathInElement(document.body, {
                     delimiters: [
@@ -4459,40 +4462,54 @@ Donc $f$ est injectif.<br>
             if (courseKey === 'esp101_ispanyolca') {
                 return {
                     courseCode: "ESP101",
-                    title: "🚀 ESP101 Vize Hızlı Çalışma Rotası (Speed-Run)",
+                    title: "🚀 ESP101 Konuşma Sınavı & Telafi Acil Gece Rotası (Sabaha Hazır!)",
                     accentColor: "var(--accent-rose, #f43f5e)",
-                    introTitle: "İspanyolca (A1.1): Vizeye Az Vakti Olanlar İçin Hızlı Geçiş Stratejisi",
-                    introDesc: "Aula Internacional Plus 1 (Unidad 1 - 3) vize sınavı için en kritik gramer konuları ve pratik diyalog kalıpları.",
+                    introTitle: "Sıfırdan 10 Dakikalık Sınava (5 Dk Telafi + 5 Dk Konuşma Sınavı) 4 Aşamalı Hazırlık",
+                    introDesc: "Sayıları bile unuttuysan hiç sorun değil! Aşağıdaki 4 modülü sırayla geç — her modülde <strong>sesli telaffuz (🔊), interaktif hız testleri, 5:00 kronometreli ezber stüdyosu ve canlı Gülşah Hoca sınav simülatörü</strong> hazır.",
                     steps: [
                         {
-                            stage: "1. Aşama",
-                            tdName: "Clase 1 & 2 — Tanıtma, Ser/Estar, Fonetik & Hay",
-                            modKey: "ispanyolca_mod1",
-                            goal: "SER fiili ile meslek/uyruk, ESTAR ile konum/durum.",
-                            badge: "2 Soru",
+                            stage: "1. Aşama (20 Dk)",
+                            tdName: "Modül 6 — 🚨 Sayılar (0–100), 10 Düzensiz Fiil & İyelik Sıfatları",
+                            modKey: "ispanyolca_mod6",
+                            goal: "Önce sesli sayı tahtasından 0–100'ü (özellikle 20, 23, 52, 55) geri kazan, 10 düzensiz fiilin yo/él/nosotros çekimini ve mi/mis/nuestra farkını oturt.",
+                            badge: "3 Alıştırma",
                             questions: [
-                                { idKey: "esp101_c1_ex1", title: "Soru 1 : Llamarse, Ser, Tener & Kendini Tanıtma", desc: "¿Cómo te llamas? Yo soy..., Tengo ... años.", tip: "Tener yaş belirtirken kullanılır!" },
-                                { idKey: "esp101_c1_ex2", title: "Soru 2 : Sayılar, Fonetik & Alfabe Kuralları", desc: "C/Z ve G/J telaffuz kuralları ve sayılar.", tip: "ce/ci peltek, ca/co/cu sert okunur." }
+                                { idKey: "esp101_c6_ex1", title: "Alıştırma 1 : 4 Kritik Yaş Sayısı (23, 55, 52, 20)", desc: "Tengo veintitrés años, cincuenta y cinco, cincuenta y dos, veinte.", tip: "Yaşta asla SER deme, daima TENER!" },
+                                { idKey: "esp101_c6_ex2", title: "Alıştırma 2 : 10 Düzensiz Fiil (voy, hacemos, prefiero, salimos, vemos)", desc: "Sunumda kullanacağın en kritik fiiller.", tip: "Yo hago, yo salgo, yo prefiero, nosotros hacemos!" }
                             ]
                         },
                         {
-                            stage: "2. Aşama",
-                            tdName: "Clase 3 — Düzenli Fiil Çekimleri (-AR, -ER, -IR)",
-                            modKey: "ispanyolca_mod3",
-                            goal: "Geniş zaman düzenli fiil çekimleri.",
-                            badge: "1 Soru",
+                            stage: "2. Aşama (20 Dk)",
+                            tdName: "Modül 7 — 👨‍👩‍👧‍👦 Betimleme (SER/TENER/LLEVAR), Gustar, Kıyafet & Hava Durumu",
+                            modKey: "ispanyolca_mod7",
+                            goal: "Ünite 4–5'i tek seferde toparla: betimleme eşleştirme oyunu + me gusta/gustan + también/tampoco + hava durumu & kıyafetler.",
+                            badge: "3 Alıştırma",
                             questions: [
-                                { idKey: "esp101_c3_ex1", title: "Soru : Hablar, Comer, Vivir Çekimleri", desc: "Yo hablo, tú hablas, él habla; Yo como, vivo...", tip: "-AR fiillerinde nosotros -amos, -ER'de -emos, -IR'de -imos!" }
+                                { idKey: "esp101_c7_ex1", title: "Alıştırma 1 : SER / TENER / LLEVAR Betimleme", desc: "es alta / tiene el pelo largo / lleva gafas y barba.", tip: "Sıfat SER, saç-göz TENER, gözlük-sakal LLEVAR!" },
+                                { idKey: "esp101_c7_ex2", title: "Alıştırma 2 : Gustar & También / Tampoco Tuzağı", desc: "Olumsuz cümleye katılırken A mí tampoco!", tip: "Me gustan las películas (çoğul → gustan)!" }
                             ]
                         },
                         {
-                            stage: "3. Aşama",
-                            tdName: "Clase 4 & 5 — Por vs Para & Unidad 3 Coğrafya / Hay / Está",
-                            modKey: "ispanyolca_mod4",
-                            goal: "Por (neden) vs Para (amaç) ve Hay (varlık) vs Está (konum).",
-                            badge: "1 Soru",
+                            stage: "3. Aşama (45 Dk)",
+                            tdName: "Modül 8 — 🎤 Telafi Sunumu (50 Puan): 'Mi familia y yo' 5 Dk Stüdyo",
+                            modKey: "ispanyolca_mod8",
+                            goal: "3 modla ezberle: Tam Metin Dinle (🔊) → Boşluk Doldurma → Kağıtsız Sınav Modu + 5:00 Kronometre ile 2 tam prova!",
+                            badge: "3 Prova",
                             questions: [
-                                { idKey: "esp101_c4_ex1", title: "Soru : ¿Por qué estudias español? (Por vs Para)", desc: "Estudio español por mi trabajo / para viajar.", tip: "Para + mastar fiil amaç belirtir!" }
+                                { idKey: "esp101_c8_ex1", title: "Prova 1 : Blok 1 (Ben) & Blok 2 (Ailem: Hasan, Rukiye, Sena)", desc: "İlk 2 dakika — kendini tanıtma + 4 kişilik aile.", tip: "Blok 2 geçişi: Ahora voy a hablar de mi familia." },
+                                { idKey: "esp101_c8_ex2", title: "Prova 2 : Blok 3 (Sena & Hasan / Kuzen Yusuf Betimleme)", desc: "Dişil + Eril sıfat uyumu ve süperlatif.", tip: "Yusuf'u seçersen 'mi primo Yusuf' de (aile üyesi şartı)!" },
+                                { idKey: "esp101_c8_ex3", title: "Prova 3 : Blok 4 (Aktiviteler) & Blok 5 (Fitness, Escalada, No Correr)", desc: "Son 2 dakika + kapanış cümlesi.", tip: "Para terminar, voy a hablar de mis gustos y preferencias." }
+                            ]
+                        },
+                        {
+                            stage: "4. Aşama (30 Dk)",
+                            tdName: "Modül 9 — 🎯 5 Dk Konuşma Sınavı: Canlı Gülşah Hoca Simülatörü (Ünite 1–5)",
+                            modKey: "ispanyolca_mod9",
+                            goal: "16 soruluk sesli simülatörde 'Sadece Dinle 🎧' modunu aç, kulaktan anlayıp tam cümlelerle cevap ver ve 5 adımlı chat provasını bitir!",
+                            badge: "3 Set",
+                            questions: [
+                                { idKey: "esp101_c9_ex2", title: "Sınav Seti 2 : Ünite 3 & 4 (Şehir, Hava Durumu, Kıyafetler, Tener que)", desc: "Sunumda olmayan ama hocanın kesin soracağı sorular!", tip: "Hace frío, llevo ropa cómoda, tengo que estudiar." },
+                                { idKey: "esp101_c9_ex3", title: "Sınav Seti 3 : Ünite 5 (Arkadaşın Yusuf & Zevkler)", desc: "Mi mejor amigo se llama Yusuf + A mí tampoco!", tip: "Anlamazsan: Perdón, ¿puede repetir la pregunta, por favor?" }
                             ]
                         }
                     ]
