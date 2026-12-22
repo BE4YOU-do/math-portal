@@ -56,6 +56,12 @@ window.COURSES_MANIFEST = {
     "jsUrl": "data/courses/mat201_seriler.js",
     "moduleList": [
       {
+        "id": "seriler_mod0",
+        "title": "Modül 0: 🚨 Sıfırdan Final Kurtarma (Yolda Okuma + 5 Altın Şablon)",
+        "shortTitle": "🚨 SIFIRDAN FİNAL KURTARMA",
+        "exerciseCount": 5
+      },
+      {
         "id": "seriler_mod1",
         "title": "Modül 1: TD 0 - Rappels sur les Suites (Diziler ve Yakınsaklık)",
         "shortTitle": "TD-0: Diziler & Yakınsaklık",
@@ -126,9 +132,27 @@ window.COURSES_MANIFEST = {
         "title": "Modül 12: 🎯 Quiz 2 Tahmini Prova Sınavları (Hoca Tarzı • 40 Dk)",
         "shortTitle": "🎯 Quiz 2 Provaları (Hoca DNA)",
         "exerciseCount": 6
+      },
+      {
+        "id": "seriler_mod13",
+        "title": "Modül 13: TD 13 - Dérivées Partielles, Directionnelles & Différentiabilité ★ FİNAL",
+        "shortTitle": "TD-13: Kısmi/Yönlü Türev & Diff ★ FİNAL",
+        "exerciseCount": 8
+      },
+      {
+        "id": "seriler_mod14",
+        "title": "Modül 14: TD 14 - Matrice Jacobienne, Gradient, Plan Tangent & Classe C¹ ★ FİNAL",
+        "shortTitle": "TD-14: Jakobiyen, Gradyan & Teğet ★ FİNAL",
+        "exerciseCount": 8
+      },
+      {
+        "id": "seriler_mod15",
+        "title": "Modül 15: 🏆 Quiz 2 Corrigé & 16 Aralık Rattrapage (Resmi Sınav Arşivi) ★ FİNAL",
+        "shortTitle": "🏆 Quiz 2 & Rattrapage Arşivi",
+        "exerciseCount": 7
       }
     ],
-    "totalExercises": 91
+    "totalExercises": 118
   },
   "fiz101_fizik": {
     "code": "FIZ101",

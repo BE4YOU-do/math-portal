@@ -566,5 +566,37 @@ const conceptsDB = {
         definition: "• **Pour prouver la NON-existence :** Exhiber deux suites $u_n, v_n \\to (0,0)$ ou deux chemins ($y=0$, $y=x$, $y=x^k$) donnant des limites différentes.\n• **Pour prouver l'existence ($=\\ell$) :** Majoration indépendante de la direction ($|xy| \\le \\frac{x^2+y^2}{2}$, $1-\\cos u \\le \\frac{u^2}{2}$) ou coordonnées polaires **uniformes en $\\theta$** : $|f(r\\cos\\theta, r\\sin\\theta) - \\ell| \\le \\varphi(r) \\to 0$.",
         intuition: "Sınavın 1 numaralı tuzağı (TD 12 Ex 5b): Tüm $y = mx$ doğrularında limit $0$ çıksa bile limit olmayabilir ($y = x^3$ eğrisini dene)! Kutupsalda $r^p g(\\theta)$ için $p > 0$ ve $g$ sınırlıysa limit $0$, $p \\le 0$ ise limit YOK!",
         redaction: "En coordonnées polaires, $|f(r\\cos\\theta, r\\sin\\theta)| \\le \\varphi(r) \\xrightarrow[r\\to 0^+]{} 0$ uniformément en $\\theta$, donc $\\lim_{(x,y)\\to(0,0)} f(x,y) = 0$."
+    },
+    'derivees_partielles_directionnelles': {
+        title: "Dérivées Partielles & Dérivées Directionnelles (Kısmi ve Yönlü Türevler)",
+        course: "mat201_seriler",
+        badge: "Tanım • MAT201",
+        definition: "Soit $f : U \\subset \\mathbb{R}^n \\to \\mathbb{R}^p$ et $\\mathbf{v} \\in \\mathbb{R}^n \\setminus \\{\\mathbf{0}\\}$. La **dérivée directionnelle** de $f$ en $\\mathbf{a}$ suivant $\\mathbf{v}$ est : $$D_{\\mathbf{v}} f(\\mathbf{a}) = \\lim_{t \\to 0} \\frac{f(\\mathbf{a} + t\\mathbf{v}) - f(\\mathbf{a})}{t}$$ Les **dérivées partielles** sont les cas particuliers $\\frac{\\partial f}{\\partial x_i}(\\mathbf{a}) = D_{\\mathbf{e}_i} f(\\mathbf{a})$.",
+        intuition: "Parçalı tanımlı fonksiyonlarda $(0,0)$ noktasında kısmi/yönlü türev sorulduğunda ASLA genel türev formülünü yerine koyma; her zaman doğrudan limit tanımını ($t \\to 0$) kullan! Fonksiyon diferansiyellenebilir ise $D_{\\mathbf{v}} f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) = \\nabla f(\\mathbf{a}) \\cdot \\mathbf{v}$.",
+        redaction: "Par définition de la dérivée directionnelle en $\\mathbf{a}$ suivant $\\mathbf{v}$, $D_{\\mathbf{v}} f(\\mathbf{a}) = \\lim_{t \\to 0} \\frac{f(\\mathbf{a}+t\\mathbf{v}) - f(\\mathbf{a})}{t}$."
+    },
+    'differentiabilite_classe_c1': {
+        title: "Différentiabilité & Théorème de Classe C¹ (Diferansiyellenebilirlik Zinciri)",
+        course: "mat201_seriler",
+        badge: "Teorem • MAT201",
+        definition: "$f$ est **différentiable en $\\mathbf{a}$** s'il existe une application linéaire $L : \\mathbb{R}^n \\to \\mathbb{R}^p$ telle que : $$\\lim_{\\mathbf{h} \\to \\mathbf{0}} \\frac{\\|f(\\mathbf{a}+\\mathbf{h}) - f(\\mathbf{a}) - L(\\mathbf{h})\\|}{\\|\\mathbf{h}\\|} = 0$$ **Chaîne d'implications :** $\\mathcal{C}^1 \\implies \\text{Différentiable} \\implies \\begin{cases} \\text{Continue} \\\\ \\forall \\mathbf{v},\\; D_{\\mathbf{v}}f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) \\text{ linéaire en } \\mathbf{v} \\end{cases}$ *(aucune réciproque n'est vraie en général !)*",
+        intuition: "Sınavın 3 klasik karşı-örneğini ezbere bil: (1) $y^2/x$ ve $x^3y/(x^6+y^2)$: her yönde türev var ama sürekli değil. (2) $x^2y/(x^2+y^2)$ ve $x^3y/(x^4+y^2)$: sürekli + her yönde türev var ama diferansiyellenebilir değil. (3) $x^2\\sin(1/x)+y^2$: diferansiyellenebilir ama $\\mathcal{C}^1$ değil!",
+        redaction: "Les dérivées partielles de $f$ existent et sont continues sur l'ouvert $U$, donc $f$ est de classe $\\mathcal{C}^1$ sur $U$, et par conséquent différentiable sur $U$."
+    },
+    'matrice_jacobienne_gradient': {
+        title: "Matrice Jacobienne & Interprétation Géométrique du Gradient (Jakobiyen & Gradyan)",
+        course: "mat201_seriler",
+        badge: "Teorem • MAT201",
+        definition: "Pour $f = (f_1, \\dots, f_p) : U \\subset \\mathbb{R}^n \\to \\mathbb{R}^p$, la **matrice jacobienne** est $J_f(\\mathbf{a}) = \\left(\\frac{\\partial f_i}{\\partial x_j}(\\mathbf{a})\\right) \\in \\mathcal{M}_{p,n}(\\mathbb{R})$ et $d_{\\mathbf{a}}f(\\mathbf{v}) = J_f(\\mathbf{a})\\mathbf{v}$.\nPour $p=1$, le **gradient** $\\nabla f(\\mathbf{a}) = \\left(\\frac{\\partial f}{\\partial x_1}(\\mathbf{a}), \\dots, \\frac{\\partial f}{\\partial x_n}(\\mathbf{a})\\right)$ vérifie $D_{\\mathbf{u}}f(\\mathbf{a}) = \\nabla f(\\mathbf{a}) \\cdot \\mathbf{u} = \\|\\nabla f(\\mathbf{a})\\|\\cos\\theta$ (pour $\\|\\mathbf{u}\\|=1$).",
+        intuition: "Birim yön $\\mathbf{u}$ için: En hızlı artış yönü $+\\nabla f / \\|\\nabla f\\|$ (oran $+\\|\\nabla f\\|$), en hızlı azalış yönü $-\\nabla f / \\|\\nabla f\\|$ (oran $-\\|\\nabla f\\|$), 1. mertebeden sıfır değişim yönleri $\\nabla f(\\mathbf{a})$'ya dik (seviye eğrisine teğet) birim vektörlerdir!",
+        redaction: "Le gradient $\\nabla f(\\mathbf{a})$ indique la direction de plus forte croissance ; la direction unitaire associée est $\\mathbf{u} = \\frac{\\nabla f(\\mathbf{a})}{\\|\\nabla f(\\mathbf{a})\\|}$ avec un taux de variation maximal égal à $\\|\\nabla f(\\mathbf{a})\\|$."
+    },
+    'approximation_affine_plan_tangent': {
+        title: "Approximation Affine & Plan Tangent (Doğrusal Yaklaşım & Teğet Düzlem)",
+        course: "mat201_seriler",
+        badge: "Formül • MAT201",
+        definition: "Si $f : U \\subset \\mathbb{R}^2 \\to \\mathbb{R}$ est différentiable en $\\mathbf{a} = (a, b)$ :\n• **Approximation affine :** $T_{\\mathbf{a}}f(x, y) = f(a, b) + \\frac{\\partial f}{\\partial x}(a, b)(x - a) + \\frac{\\partial f}{\\partial y}(a, b)(y - b)$\n• **Plan tangent au graphe en $P = (a, b, f(a,b))$ :** $z = T_{\\mathbf{a}}f(x, y)$\n• **Vecteur normal au plan tangent :** $\\mathbf{N} = \\left(\\frac{\\partial f}{\\partial x}(a,b), \\; \\frac{\\partial f}{\\partial y}(a,b), \\; -1\\right)$.",
+        intuition: "TD 13 Ex 8 ve TD 14 Ex 6–7'deki $f(1.02, 0.99)$ gibi sayısal tahmin sorularında hemen $(h, k) = (x-a, y-b)$ farkını yaz ve $f(a+h, b+k) \\approx f(a,b) + d_{\\mathbf{a}}f(h,k)$ formülüne yerleştir!",
+        redaction: "Par l'approximation affine au premier ordre en $\\mathbf{a}$, $f(\\mathbf{a}+\\mathbf{h}) \\approx f(\\mathbf{a}) + d_{\\mathbf{a}}f(\\mathbf{h})$, et l'équation du plan tangent au graphe en $P$ est $z = f(a,b) + \\frac{\\partial f}{\\partial x}(a,b)(x-a) + \\frac{\\partial f}{\\partial y}(a,b)(y-b)$."
     }
 };

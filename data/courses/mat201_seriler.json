@@ -6,6 +6,168 @@
   "color": "#10b981",
   "icon": "courseSeriler",
   "modules": {
+    "seriler_mod0": {
+      "id": "seriler_mod0",
+      "title": "Modül 0: 🚨 Sıfırdan Final Kurtarma (Yolda Okuma + 5 Altın Şablon)",
+      "shortTitle": "🚨 SIFIRDAN FİNAL KURTARMA",
+      "badge": "BURADAN BAŞLA",
+      "breadcrumb": "MAT201 > 🚨 Sıfırdan Final Kurtarma",
+      "description": "Derse hiç girmediysen ve vize konularını unuttuysan BURADAN BAŞLA! Yolda telefondan 35 dakikada okunacak 6 sıfırdan özet sayfa + kütüphanede kâğıda çözeceğin 5 garanti sınav şablon sorusu.",
+      "concepts": [
+        "lignes_niveau_domaine",
+        "limites_plusieurs_variables",
+        "derivees_partielles_directionnelles",
+        "differentiabilite_classe_c1",
+        "matrice_jacobienne_gradient",
+        "approximation_affine_plan_tangent"
+      ],
+      "theoryPages": [
+        {
+          "title": "1/6 • Vize Temeli: Sayısal Seri 4 Kural & Taylor Tuzağı",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(239,68,68,0.16), rgba(245,158,11,0.14)); border-left: 4px solid #ef4444; border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">🚨 1/6 — Yolda Okuma: Sıfırdan Vize Temeli (Sayısal Seri 4 Altın Kuralı)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Hiçbir şey hatırlamıyorsan buradan başla! Bu 4 kural hem sayısal serilerde, hem fonksiyon serilerinde, hem kuvvet serisi uçlarında karşına çıkacak.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">🧰 4 ALTIN KURAL (Defterinin İlk Sayfasına Yaz!)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Kaba Iraksaklık (<em>Divergence grossière</em>):</strong> $\\displaystyle\\lim_{n\\to\\infty} u_n \\neq 0 \\implies \\sum u_n$ <strong>KESİN IRAKSAK!</strong><br>\n      <em>Örnek (16 Ara Rattrapage Q1):</em> $u_n = \\left(\\frac{2n}{2n+1}\\right)^n \\to e^{-1/2} \\neq 0 \\implies$ <strong>IRAKSAK!</strong><br>\n      <em>⚠️ Dikkat:</em> $u_n \\to 0$ çıkarsa yakınsak demek <strong>DEĞİLDİR</strong>, teste devam edilir!</li>\n      <li><strong>Riemann Serisi ($\\sum \\frac{1}{n^p}$):</strong>\n        <ul>\n          <li><strong>$p > 1 \\implies$ YAKINSAK</strong> (örn. $\\sum \\frac{1}{n^2}$, $\\sum \\frac{1}{n^{3/2}}$)</li>\n          <li><strong>$p \\le 1 \\implies$ IRAKSAK</strong> (örn. Harmonik seri $\\sum \\frac{1}{n}$ ve $\\sum \\frac{1}{\\sqrt{n}}$ <strong>IRAKSAK</strong>!)</li>\n        </ul>\n      </li>\n      <li><strong>Eşdeğerlik (<em>Équivalence — SADECE pozitif terimlerde!</em>):</strong> $u_n, v_n > 0$ ve $\\frac{u_n}{v_n} \\to 1$ ($u_n \\sim v_n$) ise aynı karakterdedirler.<br>\n      <em>Kısayol:</em> Polinom oranında sadece en büyük dereceleri al: $\\frac{n+1}{n^2+1} \\sim \\frac{1}{n} \\implies$ <strong>ıraksak!</strong></li>\n      <li><strong>Alterne Seri Kriteri (<em>CSSA / Leibniz</em> — $\\sum (-1)^n b_n$):</strong> Şu 3 şart varsa <strong>YAKINSAK:</strong>\n        <br>(i) $b_n > 0$, &nbsp; (ii) $b_n$ azalan ($b_{n+1} \\le b_n$), &nbsp; (iii) $\\lim b_n = 0$.\n        <br><strong>Mutlak mı, Koşullu mu?</strong> $\\sum b_n$ yakınsaksa <strong>Mutlak</strong>, ıraksaksa <strong>Koşullu yakınsak!</strong>\n        <br><strong>Kalan tahmini (çok önemli!):</strong> $|R_N| = \\left|\\sum_{n=N+1}^\\infty (-1)^n b_n\\right| \\le b_{N+1}$.\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ 20 PUANLIK BÜYÜK TUZAK (16 Aralık Rattrapage Q2): İşaret Değiştiren Seride Eşdeğerlik YASAK!</div>\n  <div class=\"theory-box-body\">\n    $\\sum \\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right)$ gelirse asla \"$\\sim \\frac{(-1)^n}{\\sqrt{n}}$, o halde yakınsak\" DEME! <strong>Taylor açılımı</strong> yap ($\\ln(1+t) = t - \\frac{t^2}{2} + O(t^3)$):\n    $$\\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right) = \\underbrace{\\frac{(-1)^n}{\\sqrt{n}}}_{\\text{CSSA: yakınsak}} \\underbrace{- \\frac{1}{2n}}_{\\text{Harmonik: IRAKSAK!}} + \\underbrace{O\\left(\\frac{1}{n^{3/2}}\\right)}_{\\text{Riemann: yakınsak}} \\implies \\mathbf{\\text{IRAKSAK!}}$$\n    Ama paydada $2n$ olsaydı: $\\ln\\left(1 + \\frac{(-1)^n}{2n}\\right) = \\frac{(-1)^n}{2n} - \\frac{1}{8n^2} + O(n^{-3}) \\implies$ 2. terim yakınsadığı için <strong>KOŞULLU YAKINSAK!</strong>\n  </div>\n</div>\n"
+        },
+        {
+          "title": "2/6 • Kuvvet Serileri Sıfırdan (5 Adımlı Şablon)",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(16,185,129,0.15), rgba(6,182,212,0.12)); border-left: 4px solid var(--accent-green); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📗 2/6 — Sıfırdan Kuvvet Serileri (Garanti 15–20 Puan!)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Meral Hoca'nın hem Quiz 2'de hem Rattrapage'da birebir sorduğu en kolay, en mekanik 5 adımlı şablon.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ KUVVET SERİSİ 5 ADIMLI ŞABLON: $S(x) = \\sum a_n (x - x_0)^n$</div>\n  <div class=\"theory-box-body\">\n    <p>Sonsuz polinom gibi düşün: $x_0$ = <strong>merkez</strong>, $a_n$ = <strong>katsayı</strong> (içinde $x$ yok!).</p>\n    <ol>\n      <li><strong>Yarıçap $R$'yi bul (d'Alembert):</strong>\n        $$\\lim_{n\\to\\infty} \\left|\\frac{a_{n+1}}{a_n}\\right| = \\ell \\implies \\mathbf{R = \\frac{1}{\\ell}}$$\n        <em>($\\ell = 0 \\implies R = +\\infty$; $\\ell = +\\infty \\implies R = 0$.)</em><br>\n        <strong>Açık aralık:</strong> $|x - x_0| < R \\iff \\mathbf{]x_0 - R,\\; x_0 + R[}$ (burada kesin <strong>mutlak yakınsak</strong>; dışarıda kesin <strong>ıraksak</strong>!).\n      </li>\n      <li><strong>İki uç noktayı ($x_0 - R$ ve $x_0 + R$) TEK TEK yerine koy:</strong> Sayfa 1'deki 4 Altın Kural ile (Riemann / Eşdeğerlik / CSSA) hangisinin yakınsak, hangisinin ıraksak olduğunu bul.</li>\n      <li><strong>Yakınsaklık kümesi vs Mutlak yakınsaklık kümesi:</strong> Açık aralık ikisinde de ortak; koşullu yakınsayan uç sadece yakınsaklık kümesine girer, mutlak yakınsayan uç ikisine de girer!</li>\n      <li><strong>Süreklilik / CVN sorulursa:</strong> Eğer iki uçta da mutlak yakınsıyorsa $[x_0-R, x_0+R]$ üzerinde $|a_n(x-x_0)^n| \\le |a_n|R^n$ yaz → sağ taraf yakınsak $\\implies$ <strong>CVN $\\implies$ sürekli!</strong></li>\n      <li><strong>$\\mathcal{C}^\\infty$ ve Türev $S'(x)$:</strong> Açık aralıkta $S \\in \\mathcal{C}^\\infty$ ve polinom gibi terim terim türevlenir:\n        $$S'(x) = \\sum n a_n (x - x_0)^{n-1}$$\n        <strong>⚠️ Altın kural:</strong> Türev alınca <strong>$R$ DEĞİŞMEZ</strong>, ama uç noktalar değişebilir — sorarsa tekrar kontrol et!\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box\">\n  <div class=\"theory-box-title\">⚡ 30 Saniyelik Örnek (16 Aralık Rattrapage Q5)</div>\n  <div class=\"theory-box-body\">\n    $S(x) = \\sum_{n=1}^\\infty \\frac{(x-1)^n}{n(n+1)}$ → $x_0 = 1$, $a_n = \\frac{1}{n(n+1)}$.<br>\n    • $\\frac{a_{n+1}}{a_n} = \\frac{n}{n+2} \\to 1 \\implies R = 1$, açık aralık $]0, 2[$.<br>\n    • $x=2$: $\\sum \\frac{1}{n(n+1)}$ yakınsak ($p=2$). $x=0$: $\\sum \\frac{(-1)^n}{n(n+1)}$ mutlak yakınsak. Küme = <strong>$[0, 2]$</strong>.<br>\n    • Türev: $S'(x) = \\sum_{n=1}^\\infty \\frac{(x-1)^{n-1}}{n+1}$ ($R=1$ aynı, ama $x=2$'de harmonik ıraksar $\\implies$ küme <strong>$[0, 2[$</strong>!).\n  </div>\n</div>\n"
+        },
+        {
+          "title": "3/6 • Fonksiyon Serisi 6'lı Paketi (CVS/CVN/CVU/C¹)",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(99,102,241,0.12)); border-left: 4px solid var(--accent-blue); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📘 3/6 — Fonksiyon Serisi 6'lı Paketi (Rattrapage'da 25 Puan!)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">$\\sum f_n(x)$ sorusu gelirse 4 kavramın sırasını bilmen yeter: CVS → CVN → CVU → Süreklilik / $\\mathcal{C}^1$!</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ 4 KAVRAMIN SÜPER BASİT ANLAMI ($\\sum f_n(x)$, $I$ aralığında)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>CVS (Basit Yakınsaklık):</strong> $x$'i sabit bir sayı gibi düşün, sayısal seri $\\sum f_n(x)$ yakınsıyor mu bak.</li>\n      <li><strong>CVN (Normal Yakınsaklık — EN GÜÇLÜSÜ!):</strong> Her $n$ için $x$ üzerindeki tepe değeri bul:\n        $$\\|f_n\\|_\\infty = \\sup_{x \\in I} |f_n(x)|$$\n        Eğer $\\sum \\|f_n\\|_\\infty$ sayısal serisi yakınsaksa $\\implies$ <strong>CVN VAR</strong> (ve otomatik olarak <strong>CVU da VAR!</strong>).\n      </li>\n      <li><strong>CVU (Üniform Yakınsaklık):</strong> CVN çıkmazsa (mesela alterne seride), kalanın tepe değerine bak:\n        $$\\|R_N\\|_\\infty = \\sup_{x \\in I} \\left|\\sum_{n=N+1}^\\infty f_n(x)\\right| \\xrightarrow[N\\to\\infty]{} 0 \\iff \\mathbf{\\text{CVU VAR!}}$$\n        <em>Altın numara (CSSA):</em> Alterne seride $|R_N(x)| \\le b_{N+1}(x)$ yaz, bunun $x$'teki maksimumu $0$'a gidiyorsa CVU bitti!\n      </li>\n      <li><strong>Süreklilik &amp; $\\mathcal{C}^1$ (Türev Teoremi):</strong>\n        <ul>\n          <li>Her $f_n$ sürekli + <strong>CVU</strong> $\\implies$ Toplam $S(x)$ <strong>sürekli!</strong></li>\n          <li>Her $f_n \\in \\mathcal{C}^1$ + $\\sum f_n$ CVS + <strong>$\\sum f_n'$ CVU (veya CVN!)</strong> $\\implies S \\in \\mathcal{C}^1$ ve $S'(x) = \\sum f_n'(x)$!</li>\n        </ul>\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box\">\n  <div class=\"theory-box-title\">⚡ 30 Saniyelik Örnek (16 Aralık Rattrapage Q3): $f_n(x) = \\frac{(-1)^n}{n+x}$ ($x \\ge 0$)</div>\n  <div class=\"theory-box-body\">\n    • <strong>CVS:</strong> Sabit $x\\ge 0$ için $\\frac{1}{n+x}$ pozitif, azalan, $\\to 0$ $\\implies$ CSSA ile yakınsak.<br>\n    • <strong>CVN:</strong> $\\sup_{x\\ge 0} \\frac{1}{n+x} = \\frac{1}{n}$ ($x=0$'da). $\\sum \\frac{1}{n}$ ıraksak $\\implies$ <strong>CVN YOK!</strong><br>\n    • <strong>CVU:</strong> CSSA kalanı $|R_N(x)| \\le \\frac{1}{N+1+x} \\le \\frac{1}{N+1} \\to 0 \\implies$ <strong>CVU VAR!</strong> $\\implies$ $S$ <strong>sürekli!</strong><br>\n    • <strong>$\\mathcal{C}^1$:</strong> $f_n'(x) = \\frac{(-1)^{n+1}}{(n+x)^2} \\implies |f_n'(x)| \\le \\frac{1}{n^2}$ (Riemann yakınsak!) $\\implies \\sum f_n'$ <strong>CVN</strong> $\\implies S \\in \\mathcal{C}^1$!\n  </div>\n</div>\n"
+        },
+        {
+          "title": "4/6 • Çok Değişkenli: Tanım, Seviye Eğrisi & (0,0) Limit",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(139,92,246,0.15), rgba(37,99,235,0.12)); border-left: 4px solid var(--accent-purple); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📙 4/6 — Çok Değişkenli: Tanım Kümesi, Seviye Eğrisi &amp; $(0,0)$ Limitleri</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Quiz 2'de 60 puan, Rattrapage'da 25 puan geldi — finalde garanti banko puan!</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">1️⃣ Tanım Kümesi + \"Açık mı?\" + Seviye Eğrisi (Bedava 15 Puan)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Tanım Kümesi $D_f$:</strong> 3 yasak kuralı yaz: (i) $\\ln(A) \\implies A > 0$, (ii) $\\sqrt{A} \\implies A \\ge 0$, (iii) Payda $B \\neq 0$.</li>\n      <li><strong>\"Bu küme açık mı?\" (Meral Hoca'nın favorisi!):</strong>\n        <ul>\n          <li>Koşullarda hep <strong>kesin</strong> eşitsizlik ($<, >, \\neq$) varsa $\\implies$ <strong>AÇIK!</strong></li>\n          <li>Bir tane bile <strong>$\\le$ veya $\\ge$</strong> varsa sınırda bir nokta $a \\in D_f$ seç ve şunu yaz: <em>\"Her $r > 0$ için $B(a, r)$ yuvarında $D_f$'nin dışına taşan bir nokta vardır (örn. $(0, -r/2)$), dolayısıyla $a$ iç nokta değildir $\\implies D_f$ açık DEĞİLDİR!\"</em></li>\n        </ul>\n      </li>\n      <li><strong>Seviye Eğrisi $L_c$:</strong> $f(x,y) = c$ denklemini çöz (gerekirse tam kareye tamamla: $x^2 - 2x = (x-1)^2 - 1$).<br>\n      <em>Sık çıkan şekiller:</em> $x^2+y^2=k$ (çember), $(x-1)^2-y^2=k$ (hiperbol), $(x+y-1)^2=k$ (paralel doğrular). $L_c \\neq \\emptyset$ şartı genelde $k \\ge 0$!</li>\n    </ul>\n  </div>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">2️⃣ $(0,0)$'da Limit Karar Ağacı (30 Saniyede Çöz!)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Pay ve payda derecelerini karşılaştır ($x = r\\cos\\theta, y = r\\sin\\theta$):</strong>\n        <ul>\n          <li><strong>Pay derecesi &gt; Payda derecesi</strong> (ve payda sadece $(0,0)$'da sıfır oluyorsa): Limit <strong>$= 0$</strong>! Kanıt için şu 3 altın eşitsizlikten birini kullan:\n            $$|xy| \\le \\frac{x^2+y^2}{2}, \\qquad |x| \\le \\sqrt{x^2+y^2}, \\qquad 2x^2y^2 \\le x^4+y^4$$\n          </li>\n          <li><strong>Pay derecesi $\\le$ Payda derecesi:</strong> Limit <strong>YOK!</strong> İki farklı yol dene ($y = 0$ ve $y = x$), farklı iki sayı bul → bitti!</li>\n        </ul>\n      </li>\n      <li><strong>⚠️ 2 BÜYÜK TUZAK (Bunlara asla düşme!):</strong>\n        <ul>\n          <li><strong>Farklı kuvvetli payda ($x^6 + y^2$ veya $x^4 + y^2$):</strong> Tüm doğrular $0$ verir! Paydadaki iki terimi eşitleyen eğriyi seç: $x^6 = y^2 \\implies \\mathbf{y = x^3}$ (veya $y = x^2$).</li>\n          <li><strong>Eksi işaretli payda ($\\frac{x^3}{x^2-y^2}$, Rattrapage Q4c!):</strong> $y=x$ doğrusu paydayı $0$ yapıyor! O doğruya yapışan $\\mathbf{y = x - x^2}$ yolunu seç: $f(x, x-x^2) = \\frac{1}{2-x} \\to \\frac{1}{2} \\neq 0 \\implies$ <strong>LİMİT YOK!</strong></li>\n        </ul>\n      </li>\n    </ol>\n  </div>\n</div>\n"
+        },
+        {
+          "title": "5/6 • TD 13 Sıfırdan: Türev, Diff & 4 Karşı-Örnek",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(236,72,153,0.14), rgba(139,92,246,0.14)); border-left: 4px solid #ec4899; border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📕 5/6 — TD 13 Sıfırdan: Kısmi/Yönlü Türev, Diferansiyellenebilirlik &amp; 3 Karşı-Örnek</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Quiz 2'den sonra işlenen ana final konusu! Mantığı çok net — sadece 1 zinciri ve 4 adımı bil.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ 3 TEMEL TANIM (Tek Değişkenlinin Doğal Uzantısı)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Kısmi türev ($\\frac{\\partial f}{\\partial x}, \\frac{\\partial f}{\\partial y}$):</strong> $x$'e göre türev alırken $y$'yi sabit sayı gibi tut! <em>Parçalı fonksiyonda $(0,0)$ noktasında formül yerine ASLA koyma — doğrudan limit tanımını kullan:</em>\n        $$\\frac{\\partial f}{\\partial x}(0,0) = \\lim_{h\\to 0}\\frac{f(h,0) - f(0,0)}{h}, \\qquad \\frac{\\partial f}{\\partial y}(0,0) = \\lim_{k\\to 0}\\frac{f(0,k) - f(0,0)}{k}$$\n      </li>\n      <li><strong>Yönlü türev ($D_{\\mathbf{v}}f(\\mathbf{a})$):</strong> $\\mathbf{a}$ noktasından $\\mathbf{v}$ yönünde giderken anlık değişim:\n        $$D_{\\mathbf{v}}f(\\mathbf{a}) = \\lim_{t\\to 0}\\frac{f(\\mathbf{a} + t\\mathbf{v}) - f(\\mathbf{a})}{t}$$\n        <em>(Eğer $f$ diferansiyellenebilir ise çok kolay: $D_{\\mathbf{v}}f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) = \\nabla f(\\mathbf{a}) \\cdot \\mathbf{v}$!)</em>\n      </li>\n      <li><strong>Diferansiyellenebilirlik:</strong> Tek değişkenlide teğet doğru neyse, çok değişkenlide <strong>teğet düzlem (lineer yaklaşım $L$)</strong> odur!\n        $$\\lim_{(h,k)\\to(0,0)} \\frac{|f(a+h, b+k) - f(a,b) - L(h,k)|}{\\sqrt{h^2 + k^2}} = 0$$\n        Burada tek aday: $L(h,k) = \\partial_x f(a,b)\\,h + \\partial_y f(a,b)\\,k$.\n      </li>\n    </ul>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⭐ ALTIN ZİNCİR &amp; EZBERLENECEK 4 KARŞI-ÖRNEK (TD 13–14'ün Özeti!)</div>\n  <div class=\"theory-box-body\">\n    $$\\mathbf{\\mathcal{C}^1} \\implies \\mathbf{\\text{Différentiable}} \\implies \\begin{cases} \\mathbf{\\text{Continue}} \\\\ \\mathbf{\\forall \\mathbf{v},\\; D_{\\mathbf{v}}f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) \\text{ (lineer!)}} \\end{cases}$$\n    <p><strong>Terslerin hepsi YANLIŞ! İşte Meral Hoca'nın 4 standart karşı-örneği:</strong></p>\n    <ul>\n      <li><strong>$y^2/x$ (TD 13 Ex 4)</strong> veya <strong>$\\frac{x^3y}{x^6+y^2}$ (TD 14 Ex 4):</strong> Her yönde yönlü türev VAR, ama <em>sürekli bile değil</em> ($x=y^2$ veya $y=x^3$) $\\implies$ <strong>Diff DEĞİL!</strong></li>\n      <li><strong>$\\frac{x^2y}{x^2+y^2}$ (TD 13 Ex 5a):</strong> Sürekli + her yönde yönlü türev var, ama $D_{(a,b)}f(0,0) = \\frac{a^2b}{a^2+b^2}$ <em>lineer değil</em> ($D_{(1,1)}=1/2 \\neq 0$) $\\implies$ <strong>Diff DEĞİL!</strong></li>\n      <li><strong>$\\frac{x^3y}{x^4+y^2}$ (TD 13 Ex 6):</strong> Sürekli + tüm yönlü türevler $0$, AMA $y=x^2$ yolunda $\\frac{|f(x,x^2)|}{\\sqrt{x^2+x^4}} \\to \\frac{1}{2} \\neq 0 \\implies$ <strong>Diff DEĞİL!</strong></li>\n      <li><strong>$x^2\\sin(1/x) + y^2$ (TD 14 Ex 5):</strong> Tanımdan <strong>DİFERANSİYELLENEBİLİR</strong> ($\\frac{|f|}{\\sqrt{h^2+k^2}} \\le \\sqrt{h^2+k^2} \\to 0$), AMA $\\partial_x f = 2x\\sin(1/x) - \\cos(1/x)$ süreksiz $\\implies$ <strong>$\\mathcal{C}^1$ DEĞİL!</strong></li>\n    </ul>\n  </div>\n</div>\n"
+        },
+        {
+          "title": "6/6 • TD 14 Sıfırdan: Jakobiyen, Gradyan, Teğet & Plan",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(245,158,11,0.16), rgba(16,185,129,0.14)); border-left: 4px solid var(--accent-amber); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">🏆 6/6 — TD 14 Sıfırdan: Jakobiyen, Gradyan, Teğet Düzlem &amp; Kütüphane Planı</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Müfredatın SON konusu (Schwarz / Hessian / Zincir Kuralı YOK!). En kolay, en yüksek puan getiren hesaplama bölümü.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ 4 FORMÜLLE TÜM TD 14'Ü BİTİR!</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Jakobiyen Matrisi ($f = (f_1, \\dots, f_p) : \\mathbb{R}^n \\to \\mathbb{R}^p$):</strong>\n        Satırlar = bileşenler ($f_1, f_2, \\dots$), Sütunlar = değişkenler ($x, y, z$). Örn. $f(x,y,z) = (xy+z^2, xe^z)$:\n        $$J_f(x,y,z) = \\begin{pmatrix} y & x & 2z \\\\ e^z & 0 & xe^z \\end{pmatrix} \\quad \\text{ve} \\quad d_{\\mathbf{a}}f(\\mathbf{v}) = J_f(\\mathbf{a})\\mathbf{v}$$\n      </li>\n      <li><strong>Gradyan ($\\nabla f$) — Sadece skaler $f : \\mathbb{R}^n \\to \\mathbb{R}$ için:</strong> $\\nabla f(\\mathbf{a}) = (\\partial_x f, \\partial_y f, \\dots)$.\n        <ul>\n          <li><strong>En hızlı artış birim yönü:</strong> $\\mathbf{u}_+ = +\\dfrac{\\nabla f(\\mathbf{a})}{\\|\\nabla f(\\mathbf{a})\\|}$ (değişim oranı: $+\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>En hızlı azalış birim yönü:</strong> $\\mathbf{u}_- = -\\mathbf{u}_+$ (değişim oranı: $-\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>Sıfır değişim yönleri (1. mertebe):</strong> $\\nabla f(\\mathbf{a}) \\cdot \\mathbf{w} = 0$ (seviye eğrisine <strong>teğet</strong>, gradyana <strong>dik</strong>!).</li>\n          <li><em>Not (TD 14 Ex 3):</em> Birim olmayan $\\mathbf{v}$ için $D_{\\mathbf{v}}f(\\mathbf{a}) = \\|\\mathbf{v}\\| D_{\\mathbf{u}}f(\\mathbf{a})$.</li>\n        </ul>\n      </li>\n      <li><strong>Afin Yaklaşım (Sayısal Tahmin — TD 13 Ex 8, TD 14 Ex 6–7):</strong>\n        $$f(a+h, b+k) \\approx T_{\\mathbf{a}}f(a+h, b+k) = f(a,b) + \\partial_x f(a,b)\\cdot h + \\partial_y f(a,b)\\cdot k$$\n        <em>(Hemen $(h,k) = (x-a, y-b)$ farkını bulup yerine koy — örn. $(1.02, 0.99)$ için $(h,k)=(0.02, -0.01)$!)</em>\n      </li>\n      <li><strong>Teğet Düzlem &amp; Normal Vektör ($P = (a, b, f(a,b))$):</strong>\n        $$z = f(a,b) + \\partial_x f(a,b)(x-a) + \\partial_y f(a,b)(y-b), \\qquad \\mathbf{N} = \\big(\\partial_x f(a,b),\\; \\partial_y f(a,b),\\; -1\\big)$$\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box\">\n  <div class=\"theory-box-title\">🗓️ KÜTÜPHANEYE VARINCA TAM UYGULAMA PLANI (22 Aralık 15:00 → 23 Aralık 12:30)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>🚌 Şimdi Yolda (30–40 dk):</strong> Sadece bu modülün <strong>6 sayfasını</strong> telefondan sırayla oku (kalem gerekmez, mantığı oturt).</li>\n      <li><strong>📚 Kütüphane 1. Tur (15:00 – 17:30):</strong> Aşağıdaki <strong>5 Altın Şablon Sorusunu</strong> kağıda kendin çözmeye çalış + <strong>Modül 15 (Rattrapage Q1–Q5)</strong> tüm çözümleri incele.</li>\n      <li><strong>📚 Kütüphane 2. Tur (18:00 – 20:30):</strong> <strong>Modül 13 (TD 13)</strong> Ex 4, 5, 6, 7 + <strong>Modül 14 (TD 14)</strong> Ex 2, 5, 6, 7, 8 kâğıtta el alıştırması!</li>\n      <li><strong>🌙 Akşam (21:00 – 22:30):</strong> <strong>ESP101 (İspanyolca)</strong> hızlı tekrar + uyku!</li>\n      <li><strong>☀️ Yarın 11:00 – 12:15 (İspanyolca → Seriler arası):</strong> Sadece bu Modül 0'daki 6 özet sayfasına hızlı göz atıp sınava gir!</li>\n    </ul>\n  </div>\n</div>\n"
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(239,68,68,0.16), rgba(245,158,11,0.14)); border-left: 4px solid #ef4444; border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">🚨 1/6 — Yolda Okuma: Sıfırdan Vize Temeli (Sayısal Seri 4 Altın Kuralı)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Hiçbir şey hatırlamıyorsan buradan başla! Bu 4 kural hem sayısal serilerde, hem fonksiyon serilerinde, hem kuvvet serisi uçlarında karşına çıkacak.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">🧰 4 ALTIN KURAL (Defterinin İlk Sayfasına Yaz!)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Kaba Iraksaklık (<em>Divergence grossière</em>):</strong> $\\displaystyle\\lim_{n\\to\\infty} u_n \\neq 0 \\implies \\sum u_n$ <strong>KESİN IRAKSAK!</strong><br>\n      <em>Örnek (16 Ara Rattrapage Q1):</em> $u_n = \\left(\\frac{2n}{2n+1}\\right)^n \\to e^{-1/2} \\neq 0 \\implies$ <strong>IRAKSAK!</strong><br>\n      <em>⚠️ Dikkat:</em> $u_n \\to 0$ çıkarsa yakınsak demek <strong>DEĞİLDİR</strong>, teste devam edilir!</li>\n      <li><strong>Riemann Serisi ($\\sum \\frac{1}{n^p}$):</strong>\n        <ul>\n          <li><strong>$p > 1 \\implies$ YAKINSAK</strong> (örn. $\\sum \\frac{1}{n^2}$, $\\sum \\frac{1}{n^{3/2}}$)</li>\n          <li><strong>$p \\le 1 \\implies$ IRAKSAK</strong> (örn. Harmonik seri $\\sum \\frac{1}{n}$ ve $\\sum \\frac{1}{\\sqrt{n}}$ <strong>IRAKSAK</strong>!)</li>\n        </ul>\n      </li>\n      <li><strong>Eşdeğerlik (<em>Équivalence — SADECE pozitif terimlerde!</em>):</strong> $u_n, v_n > 0$ ve $\\frac{u_n}{v_n} \\to 1$ ($u_n \\sim v_n$) ise aynı karakterdedirler.<br>\n      <em>Kısayol:</em> Polinom oranında sadece en büyük dereceleri al: $\\frac{n+1}{n^2+1} \\sim \\frac{1}{n} \\implies$ <strong>ıraksak!</strong></li>\n      <li><strong>Alterne Seri Kriteri (<em>CSSA / Leibniz</em> — $\\sum (-1)^n b_n$):</strong> Şu 3 şart varsa <strong>YAKINSAK:</strong>\n        <br>(i) $b_n > 0$, &nbsp; (ii) $b_n$ azalan ($b_{n+1} \\le b_n$), &nbsp; (iii) $\\lim b_n = 0$.\n        <br><strong>Mutlak mı, Koşullu mu?</strong> $\\sum b_n$ yakınsaksa <strong>Mutlak</strong>, ıraksaksa <strong>Koşullu yakınsak!</strong>\n        <br><strong>Kalan tahmini (çok önemli!):</strong> $|R_N| = \\left|\\sum_{n=N+1}^\\infty (-1)^n b_n\\right| \\le b_{N+1}$.\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ 20 PUANLIK BÜYÜK TUZAK (16 Aralık Rattrapage Q2): İşaret Değiştiren Seride Eşdeğerlik YASAK!</div>\n  <div class=\"theory-box-body\">\n    $\\sum \\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right)$ gelirse asla \"$\\sim \\frac{(-1)^n}{\\sqrt{n}}$, o halde yakınsak\" DEME! <strong>Taylor açılımı</strong> yap ($\\ln(1+t) = t - \\frac{t^2}{2} + O(t^3)$):\n    $$\\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right) = \\underbrace{\\frac{(-1)^n}{\\sqrt{n}}}_{\\text{CSSA: yakınsak}} \\underbrace{- \\frac{1}{2n}}_{\\text{Harmonik: IRAKSAK!}} + \\underbrace{O\\left(\\frac{1}{n^{3/2}}\\right)}_{\\text{Riemann: yakınsak}} \\implies \\mathbf{\\text{IRAKSAK!}}$$\n    Ama paydada $2n$ olsaydı: $\\ln\\left(1 + \\frac{(-1)^n}{2n}\\right) = \\frac{(-1)^n}{2n} - \\frac{1}{8n^2} + O(n^{-3}) \\implies$ 2. terim yakınsadığı için <strong>KOŞULLU YAKINSAK!</strong>\n  </div>\n</div>\n\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(16,185,129,0.15), rgba(6,182,212,0.12)); border-left: 4px solid var(--accent-green); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📗 2/6 — Sıfırdan Kuvvet Serileri (Garanti 15–20 Puan!)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Meral Hoca'nın hem Quiz 2'de hem Rattrapage'da birebir sorduğu en kolay, en mekanik 5 adımlı şablon.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ KUVVET SERİSİ 5 ADIMLI ŞABLON: $S(x) = \\sum a_n (x - x_0)^n$</div>\n  <div class=\"theory-box-body\">\n    <p>Sonsuz polinom gibi düşün: $x_0$ = <strong>merkez</strong>, $a_n$ = <strong>katsayı</strong> (içinde $x$ yok!).</p>\n    <ol>\n      <li><strong>Yarıçap $R$'yi bul (d'Alembert):</strong>\n        $$\\lim_{n\\to\\infty} \\left|\\frac{a_{n+1}}{a_n}\\right| = \\ell \\implies \\mathbf{R = \\frac{1}{\\ell}}$$\n        <em>($\\ell = 0 \\implies R = +\\infty$; $\\ell = +\\infty \\implies R = 0$.)</em><br>\n        <strong>Açık aralık:</strong> $|x - x_0| < R \\iff \\mathbf{]x_0 - R,\\; x_0 + R[}$ (burada kesin <strong>mutlak yakınsak</strong>; dışarıda kesin <strong>ıraksak</strong>!).\n      </li>\n      <li><strong>İki uç noktayı ($x_0 - R$ ve $x_0 + R$) TEK TEK yerine koy:</strong> Sayfa 1'deki 4 Altın Kural ile (Riemann / Eşdeğerlik / CSSA) hangisinin yakınsak, hangisinin ıraksak olduğunu bul.</li>\n      <li><strong>Yakınsaklık kümesi vs Mutlak yakınsaklık kümesi:</strong> Açık aralık ikisinde de ortak; koşullu yakınsayan uç sadece yakınsaklık kümesine girer, mutlak yakınsayan uç ikisine de girer!</li>\n      <li><strong>Süreklilik / CVN sorulursa:</strong> Eğer iki uçta da mutlak yakınsıyorsa $[x_0-R, x_0+R]$ üzerinde $|a_n(x-x_0)^n| \\le |a_n|R^n$ yaz → sağ taraf yakınsak $\\implies$ <strong>CVN $\\implies$ sürekli!</strong></li>\n      <li><strong>$\\mathcal{C}^\\infty$ ve Türev $S'(x)$:</strong> Açık aralıkta $S \\in \\mathcal{C}^\\infty$ ve polinom gibi terim terim türevlenir:\n        $$S'(x) = \\sum n a_n (x - x_0)^{n-1}$$\n        <strong>⚠️ Altın kural:</strong> Türev alınca <strong>$R$ DEĞİŞMEZ</strong>, ama uç noktalar değişebilir — sorarsa tekrar kontrol et!\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box\">\n  <div class=\"theory-box-title\">⚡ 30 Saniyelik Örnek (16 Aralık Rattrapage Q5)</div>\n  <div class=\"theory-box-body\">\n    $S(x) = \\sum_{n=1}^\\infty \\frac{(x-1)^n}{n(n+1)}$ → $x_0 = 1$, $a_n = \\frac{1}{n(n+1)}$.<br>\n    • $\\frac{a_{n+1}}{a_n} = \\frac{n}{n+2} \\to 1 \\implies R = 1$, açık aralık $]0, 2[$.<br>\n    • $x=2$: $\\sum \\frac{1}{n(n+1)}$ yakınsak ($p=2$). $x=0$: $\\sum \\frac{(-1)^n}{n(n+1)}$ mutlak yakınsak. Küme = <strong>$[0, 2]$</strong>.<br>\n    • Türev: $S'(x) = \\sum_{n=1}^\\infty \\frac{(x-1)^{n-1}}{n+1}$ ($R=1$ aynı, ama $x=2$'de harmonik ıraksar $\\implies$ küme <strong>$[0, 2[$</strong>!).\n  </div>\n</div>\n\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(99,102,241,0.12)); border-left: 4px solid var(--accent-blue); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📘 3/6 — Fonksiyon Serisi 6'lı Paketi (Rattrapage'da 25 Puan!)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">$\\sum f_n(x)$ sorusu gelirse 4 kavramın sırasını bilmen yeter: CVS → CVN → CVU → Süreklilik / $\\mathcal{C}^1$!</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ 4 KAVRAMIN SÜPER BASİT ANLAMI ($\\sum f_n(x)$, $I$ aralığında)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>CVS (Basit Yakınsaklık):</strong> $x$'i sabit bir sayı gibi düşün, sayısal seri $\\sum f_n(x)$ yakınsıyor mu bak.</li>\n      <li><strong>CVN (Normal Yakınsaklık — EN GÜÇLÜSÜ!):</strong> Her $n$ için $x$ üzerindeki tepe değeri bul:\n        $$\\|f_n\\|_\\infty = \\sup_{x \\in I} |f_n(x)|$$\n        Eğer $\\sum \\|f_n\\|_\\infty$ sayısal serisi yakınsaksa $\\implies$ <strong>CVN VAR</strong> (ve otomatik olarak <strong>CVU da VAR!</strong>).\n      </li>\n      <li><strong>CVU (Üniform Yakınsaklık):</strong> CVN çıkmazsa (mesela alterne seride), kalanın tepe değerine bak:\n        $$\\|R_N\\|_\\infty = \\sup_{x \\in I} \\left|\\sum_{n=N+1}^\\infty f_n(x)\\right| \\xrightarrow[N\\to\\infty]{} 0 \\iff \\mathbf{\\text{CVU VAR!}}$$\n        <em>Altın numara (CSSA):</em> Alterne seride $|R_N(x)| \\le b_{N+1}(x)$ yaz, bunun $x$'teki maksimumu $0$'a gidiyorsa CVU bitti!\n      </li>\n      <li><strong>Süreklilik &amp; $\\mathcal{C}^1$ (Türev Teoremi):</strong>\n        <ul>\n          <li>Her $f_n$ sürekli + <strong>CVU</strong> $\\implies$ Toplam $S(x)$ <strong>sürekli!</strong></li>\n          <li>Her $f_n \\in \\mathcal{C}^1$ + $\\sum f_n$ CVS + <strong>$\\sum f_n'$ CVU (veya CVN!)</strong> $\\implies S \\in \\mathcal{C}^1$ ve $S'(x) = \\sum f_n'(x)$!</li>\n        </ul>\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box\">\n  <div class=\"theory-box-title\">⚡ 30 Saniyelik Örnek (16 Aralık Rattrapage Q3): $f_n(x) = \\frac{(-1)^n}{n+x}$ ($x \\ge 0$)</div>\n  <div class=\"theory-box-body\">\n    • <strong>CVS:</strong> Sabit $x\\ge 0$ için $\\frac{1}{n+x}$ pozitif, azalan, $\\to 0$ $\\implies$ CSSA ile yakınsak.<br>\n    • <strong>CVN:</strong> $\\sup_{x\\ge 0} \\frac{1}{n+x} = \\frac{1}{n}$ ($x=0$'da). $\\sum \\frac{1}{n}$ ıraksak $\\implies$ <strong>CVN YOK!</strong><br>\n    • <strong>CVU:</strong> CSSA kalanı $|R_N(x)| \\le \\frac{1}{N+1+x} \\le \\frac{1}{N+1} \\to 0 \\implies$ <strong>CVU VAR!</strong> $\\implies$ $S$ <strong>sürekli!</strong><br>\n    • <strong>$\\mathcal{C}^1$:</strong> $f_n'(x) = \\frac{(-1)^{n+1}}{(n+x)^2} \\implies |f_n'(x)| \\le \\frac{1}{n^2}$ (Riemann yakınsak!) $\\implies \\sum f_n'$ <strong>CVN</strong> $\\implies S \\in \\mathcal{C}^1$!\n  </div>\n</div>\n\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(139,92,246,0.15), rgba(37,99,235,0.12)); border-left: 4px solid var(--accent-purple); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📙 4/6 — Çok Değişkenli: Tanım Kümesi, Seviye Eğrisi &amp; $(0,0)$ Limitleri</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Quiz 2'de 60 puan, Rattrapage'da 25 puan geldi — finalde garanti banko puan!</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">1️⃣ Tanım Kümesi + \"Açık mı?\" + Seviye Eğrisi (Bedava 15 Puan)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Tanım Kümesi $D_f$:</strong> 3 yasak kuralı yaz: (i) $\\ln(A) \\implies A > 0$, (ii) $\\sqrt{A} \\implies A \\ge 0$, (iii) Payda $B \\neq 0$.</li>\n      <li><strong>\"Bu küme açık mı?\" (Meral Hoca'nın favorisi!):</strong>\n        <ul>\n          <li>Koşullarda hep <strong>kesin</strong> eşitsizlik ($<, >, \\neq$) varsa $\\implies$ <strong>AÇIK!</strong></li>\n          <li>Bir tane bile <strong>$\\le$ veya $\\ge$</strong> varsa sınırda bir nokta $a \\in D_f$ seç ve şunu yaz: <em>\"Her $r > 0$ için $B(a, r)$ yuvarında $D_f$'nin dışına taşan bir nokta vardır (örn. $(0, -r/2)$), dolayısıyla $a$ iç nokta değildir $\\implies D_f$ açık DEĞİLDİR!\"</em></li>\n        </ul>\n      </li>\n      <li><strong>Seviye Eğrisi $L_c$:</strong> $f(x,y) = c$ denklemini çöz (gerekirse tam kareye tamamla: $x^2 - 2x = (x-1)^2 - 1$).<br>\n      <em>Sık çıkan şekiller:</em> $x^2+y^2=k$ (çember), $(x-1)^2-y^2=k$ (hiperbol), $(x+y-1)^2=k$ (paralel doğrular). $L_c \\neq \\emptyset$ şartı genelde $k \\ge 0$!</li>\n    </ul>\n  </div>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">2️⃣ $(0,0)$'da Limit Karar Ağacı (30 Saniyede Çöz!)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Pay ve payda derecelerini karşılaştır ($x = r\\cos\\theta, y = r\\sin\\theta$):</strong>\n        <ul>\n          <li><strong>Pay derecesi &gt; Payda derecesi</strong> (ve payda sadece $(0,0)$'da sıfır oluyorsa): Limit <strong>$= 0$</strong>! Kanıt için şu 3 altın eşitsizlikten birini kullan:\n            $$|xy| \\le \\frac{x^2+y^2}{2}, \\qquad |x| \\le \\sqrt{x^2+y^2}, \\qquad 2x^2y^2 \\le x^4+y^4$$\n          </li>\n          <li><strong>Pay derecesi $\\le$ Payda derecesi:</strong> Limit <strong>YOK!</strong> İki farklı yol dene ($y = 0$ ve $y = x$), farklı iki sayı bul → bitti!</li>\n        </ul>\n      </li>\n      <li><strong>⚠️ 2 BÜYÜK TUZAK (Bunlara asla düşme!):</strong>\n        <ul>\n          <li><strong>Farklı kuvvetli payda ($x^6 + y^2$ veya $x^4 + y^2$):</strong> Tüm doğrular $0$ verir! Paydadaki iki terimi eşitleyen eğriyi seç: $x^6 = y^2 \\implies \\mathbf{y = x^3}$ (veya $y = x^2$).</li>\n          <li><strong>Eksi işaretli payda ($\\frac{x^3}{x^2-y^2}$, Rattrapage Q4c!):</strong> $y=x$ doğrusu paydayı $0$ yapıyor! O doğruya yapışan $\\mathbf{y = x - x^2}$ yolunu seç: $f(x, x-x^2) = \\frac{1}{2-x} \\to \\frac{1}{2} \\neq 0 \\implies$ <strong>LİMİT YOK!</strong></li>\n        </ul>\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(236,72,153,0.14), rgba(139,92,246,0.14)); border-left: 4px solid #ec4899; border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">📕 5/6 — TD 13 Sıfırdan: Kısmi/Yönlü Türev, Diferansiyellenebilirlik &amp; 3 Karşı-Örnek</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Quiz 2'den sonra işlenen ana final konusu! Mantığı çok net — sadece 1 zinciri ve 4 adımı bil.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ 3 TEMEL TANIM (Tek Değişkenlinin Doğal Uzantısı)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Kısmi türev ($\\frac{\\partial f}{\\partial x}, \\frac{\\partial f}{\\partial y}$):</strong> $x$'e göre türev alırken $y$'yi sabit sayı gibi tut! <em>Parçalı fonksiyonda $(0,0)$ noktasında formül yerine ASLA koyma — doğrudan limit tanımını kullan:</em>\n        $$\\frac{\\partial f}{\\partial x}(0,0) = \\lim_{h\\to 0}\\frac{f(h,0) - f(0,0)}{h}, \\qquad \\frac{\\partial f}{\\partial y}(0,0) = \\lim_{k\\to 0}\\frac{f(0,k) - f(0,0)}{k}$$\n      </li>\n      <li><strong>Yönlü türev ($D_{\\mathbf{v}}f(\\mathbf{a})$):</strong> $\\mathbf{a}$ noktasından $\\mathbf{v}$ yönünde giderken anlık değişim:\n        $$D_{\\mathbf{v}}f(\\mathbf{a}) = \\lim_{t\\to 0}\\frac{f(\\mathbf{a} + t\\mathbf{v}) - f(\\mathbf{a})}{t}$$\n        <em>(Eğer $f$ diferansiyellenebilir ise çok kolay: $D_{\\mathbf{v}}f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) = \\nabla f(\\mathbf{a}) \\cdot \\mathbf{v}$!)</em>\n      </li>\n      <li><strong>Diferansiyellenebilirlik:</strong> Tek değişkenlide teğet doğru neyse, çok değişkenlide <strong>teğet düzlem (lineer yaklaşım $L$)</strong> odur!\n        $$\\lim_{(h,k)\\to(0,0)} \\frac{|f(a+h, b+k) - f(a,b) - L(h,k)|}{\\sqrt{h^2 + k^2}} = 0$$\n        Burada tek aday: $L(h,k) = \\partial_x f(a,b)\\,h + \\partial_y f(a,b)\\,k$.\n      </li>\n    </ul>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⭐ ALTIN ZİNCİR &amp; EZBERLENECEK 4 KARŞI-ÖRNEK (TD 13–14'ün Özeti!)</div>\n  <div class=\"theory-box-body\">\n    $$\\mathbf{\\mathcal{C}^1} \\implies \\mathbf{\\text{Différentiable}} \\implies \\begin{cases} \\mathbf{\\text{Continue}} \\\\ \\mathbf{\\forall \\mathbf{v},\\; D_{\\mathbf{v}}f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) \\text{ (lineer!)}} \\end{cases}$$\n    <p><strong>Terslerin hepsi YANLIŞ! İşte Meral Hoca'nın 4 standart karşı-örneği:</strong></p>\n    <ul>\n      <li><strong>$y^2/x$ (TD 13 Ex 4)</strong> veya <strong>$\\frac{x^3y}{x^6+y^2}$ (TD 14 Ex 4):</strong> Her yönde yönlü türev VAR, ama <em>sürekli bile değil</em> ($x=y^2$ veya $y=x^3$) $\\implies$ <strong>Diff DEĞİL!</strong></li>\n      <li><strong>$\\frac{x^2y}{x^2+y^2}$ (TD 13 Ex 5a):</strong> Sürekli + her yönde yönlü türev var, ama $D_{(a,b)}f(0,0) = \\frac{a^2b}{a^2+b^2}$ <em>lineer değil</em> ($D_{(1,1)}=1/2 \\neq 0$) $\\implies$ <strong>Diff DEĞİL!</strong></li>\n      <li><strong>$\\frac{x^3y}{x^4+y^2}$ (TD 13 Ex 6):</strong> Sürekli + tüm yönlü türevler $0$, AMA $y=x^2$ yolunda $\\frac{|f(x,x^2)|}{\\sqrt{x^2+x^4}} \\to \\frac{1}{2} \\neq 0 \\implies$ <strong>Diff DEĞİL!</strong></li>\n      <li><strong>$x^2\\sin(1/x) + y^2$ (TD 14 Ex 5):</strong> Tanımdan <strong>DİFERANSİYELLENEBİLİR</strong> ($\\frac{|f|}{\\sqrt{h^2+k^2}} \\le \\sqrt{h^2+k^2} \\to 0$), AMA $\\partial_x f = 2x\\sin(1/x) - \\cos(1/x)$ süreksiz $\\implies$ <strong>$\\mathcal{C}^1$ DEĞİL!</strong></li>\n    </ul>\n  </div>\n</div>\n\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(245,158,11,0.16), rgba(16,185,129,0.14)); border-left: 4px solid var(--accent-amber); border-radius: 6px; padding: 16px 20px; margin-bottom: 18px;\">\n  <h2 style=\"font-size: 1.28rem; margin: 0; color: var(--text-main); font-weight: 700;\">🏆 6/6 — TD 14 Sıfırdan: Jakobiyen, Gradyan, Teğet Düzlem &amp; Kütüphane Planı</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.9rem; color: var(--text-secondary);\">Müfredatın SON konusu (Schwarz / Hessian / Zincir Kuralı YOK!). En kolay, en yüksek puan getiren hesaplama bölümü.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ 4 FORMÜLLE TÜM TD 14'Ü BİTİR!</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Jakobiyen Matrisi ($f = (f_1, \\dots, f_p) : \\mathbb{R}^n \\to \\mathbb{R}^p$):</strong>\n        Satırlar = bileşenler ($f_1, f_2, \\dots$), Sütunlar = değişkenler ($x, y, z$). Örn. $f(x,y,z) = (xy+z^2, xe^z)$:\n        $$J_f(x,y,z) = \\begin{pmatrix} y & x & 2z \\\\ e^z & 0 & xe^z \\end{pmatrix} \\quad \\text{ve} \\quad d_{\\mathbf{a}}f(\\mathbf{v}) = J_f(\\mathbf{a})\\mathbf{v}$$\n      </li>\n      <li><strong>Gradyan ($\\nabla f$) — Sadece skaler $f : \\mathbb{R}^n \\to \\mathbb{R}$ için:</strong> $\\nabla f(\\mathbf{a}) = (\\partial_x f, \\partial_y f, \\dots)$.\n        <ul>\n          <li><strong>En hızlı artış birim yönü:</strong> $\\mathbf{u}_+ = +\\dfrac{\\nabla f(\\mathbf{a})}{\\|\\nabla f(\\mathbf{a})\\|}$ (değişim oranı: $+\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>En hızlı azalış birim yönü:</strong> $\\mathbf{u}_- = -\\mathbf{u}_+$ (değişim oranı: $-\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>Sıfır değişim yönleri (1. mertebe):</strong> $\\nabla f(\\mathbf{a}) \\cdot \\mathbf{w} = 0$ (seviye eğrisine <strong>teğet</strong>, gradyana <strong>dik</strong>!).</li>\n          <li><em>Not (TD 14 Ex 3):</em> Birim olmayan $\\mathbf{v}$ için $D_{\\mathbf{v}}f(\\mathbf{a}) = \\|\\mathbf{v}\\| D_{\\mathbf{u}}f(\\mathbf{a})$.</li>\n        </ul>\n      </li>\n      <li><strong>Afin Yaklaşım (Sayısal Tahmin — TD 13 Ex 8, TD 14 Ex 6–7):</strong>\n        $$f(a+h, b+k) \\approx T_{\\mathbf{a}}f(a+h, b+k) = f(a,b) + \\partial_x f(a,b)\\cdot h + \\partial_y f(a,b)\\cdot k$$\n        <em>(Hemen $(h,k) = (x-a, y-b)$ farkını bulup yerine koy — örn. $(1.02, 0.99)$ için $(h,k)=(0.02, -0.01)$!)</em>\n      </li>\n      <li><strong>Teğet Düzlem &amp; Normal Vektör ($P = (a, b, f(a,b))$):</strong>\n        $$z = f(a,b) + \\partial_x f(a,b)(x-a) + \\partial_y f(a,b)(y-b), \\qquad \\mathbf{N} = \\big(\\partial_x f(a,b),\\; \\partial_y f(a,b),\\; -1\\big)$$\n      </li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box\">\n  <div class=\"theory-box-title\">🗓️ KÜTÜPHANEYE VARINCA TAM UYGULAMA PLANI (22 Aralık 15:00 → 23 Aralık 12:30)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>🚌 Şimdi Yolda (30–40 dk):</strong> Sadece bu modülün <strong>6 sayfasını</strong> telefondan sırayla oku (kalem gerekmez, mantığı oturt).</li>\n      <li><strong>📚 Kütüphane 1. Tur (15:00 – 17:30):</strong> Aşağıdaki <strong>5 Altın Şablon Sorusunu</strong> kağıda kendin çözmeye çalış + <strong>Modül 15 (Rattrapage Q1–Q5)</strong> tüm çözümleri incele.</li>\n      <li><strong>📚 Kütüphane 2. Tur (18:00 – 20:30):</strong> <strong>Modül 13 (TD 13)</strong> Ex 4, 5, 6, 7 + <strong>Modül 14 (TD 14)</strong> Ex 2, 5, 6, 7, 8 kâğıtta el alıştırması!</li>\n      <li><strong>🌙 Akşam (21:00 – 22:30):</strong> <strong>ESP101 (İspanyolca)</strong> hızlı tekrar + uyku!</li>\n      <li><strong>☀️ Yarın 11:00 – 12:15 (İspanyolca → Seriler arası):</strong> Sadece bu Modül 0'daki 6 özet sayfasına hızlı göz atıp sınava gir!</li>\n    </ul>\n  </div>\n</div>\n",
+      "exercises": [
+        {
+          "id": "s0_altin1",
+          "name": "Altın Şablon #1 (15–20p) : Kuvvet Serisi Tam Paket",
+          "subtitle": "T(x) = Σ (x-2)ⁿ / (n · 3ⁿ) — Merkez, R, Uç Noktalar, C^∞ ve T'(x)",
+          "tag": "KURTARMA #1",
+          "concepts": [
+            "lignes_niveau_domaine"
+          ],
+          "enonce": "<p><strong>Kütüphane Alıştırması #1 (Kuvvet Serisi Şablonu) :</strong> Soit $T(x) = \\displaystyle\\sum_{n=1}^{+\\infty} \\frac{(x-2)^n}{n \\cdot 3^n}$.<br>(a) Déterminer le rayon de convergence $R$ et l'intervalle ouvert.<br>(b) Étudier les extrémités et donner les domaines de convergence et de convergence absolue.<br>(c) Justifier $T \\in \\mathcal{C}^\\infty$ sur l'intervalle ouvert et calculer $T'(x)$.</p>",
+          "hint": "Sayfa 2'deki 5 adımı birebir uygula: x₀ = 2, a_n = 1/(n·3ⁿ). d'Alembert'ten R = 3 gelecek!",
+          "solTitle": "Adım Adım Çözüm",
+          "steps": [
+            {
+              "title": "(a) Rayon de convergence R = 3",
+              "content": "<p>$a_n = \\dfrac{1}{n\\cdot 3^n}$. Par d'Alembert :<br>$$\\left|\\frac{a_{n+1}}{a_n}\\right| = \\frac{n \\cdot 3^n}{(n+1) \\cdot 3^{n+1}} = \\frac{1}{3}\\frac{n}{n+1} \\xrightarrow[n\\to\\infty]{} \\frac{1}{3} \\implies \\mathbf{R = 3}$$<br>Intervalle ouvert : $|x - 2| < 3 \\iff -3 < x - 2 < 3 \\iff \\mathbf{]-1, 5[}$.</p>"
+            },
+            {
+              "title": "(b) Extrémités x = -1 et x = 5",
+              "content": "<p>• <strong>En $x = 5$ :</strong> $(5-2)^n = 3^n$, donc $\\sum \\dfrac{3^n}{n\\cdot 3^n} = \\sum \\dfrac{1}{n}$ (série harmonique) $\\implies$ <strong>DIVERGE</strong>.<br>• <strong>En $x = -1$ :</strong> $(-1-2)^n = (-3)^n$, donc $\\sum \\dfrac{(-1)^n}{n}$ : par le CSSA ($1/n > 0$, décroissante, $\\to 0$), <strong>CONVERGE conditionnellement</strong> (car $\\sum 1/n$ diverge).<br><strong>Conclusion :</strong> Domaine de convergence $= \\mathbf{[-1, 5[}$ ; domaine de convergence absolue $= \\mathbf{]-1, 5[}$.</p>"
+            },
+            {
+              "title": "(c) Classe C^∞ et dérivée T'(x)",
+              "content": "<p>Par le théorème de dérivation des séries entières, $T \\in \\mathcal{C}^\\infty(]-1, 5[)$ et pour $x \\in ]-1, 5[$ :<br>$$T'(x) = \\sum_{n=1}^{+\\infty} \\frac{n(x-2)^{n-1}}{n\\cdot 3^n} = \\sum_{n=1}^{+\\infty} \\frac{(x-2)^{n-1}}{3^n} = \\frac{1}{3}\\sum_{k=0}^{+\\infty} \\left(\\frac{x-2}{3}\\right)^k = \\frac{1}{5 - x}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s0_altin2",
+          "name": "Altın Şablon #2 (20p) : Tanım Kümesi, Açık mı? & (0,0) Limit Düellosu",
+          "subtitle": "F(x,y) açık mı ispatı + x³y²/(x⁴+y⁴) (limit=0) vs x³y/(x⁶+y²) (limit yok!)",
+          "tag": "KURTARMA #2",
+          "concepts": [
+            "lignes_niveau_domaine",
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Kütüphane Alıştırması #2 :</strong><br>(a) $F(x,y) = (\\sqrt{y-x^2}, \\; \\ln(4-x^2-y^2))$. Déterminer $D_F$. Est-il ouvert ?<br>(b) Étudier les limites en $(0,0)$ de $f_1(x,y) = \\dfrac{x^3 y^2}{x^4+y^4}$ et $f_2(x,y) = \\dfrac{x^3 y}{x^6+y^2}$.</p>",
+          "hint": "≥ işareti varsa (0,0) sınır noktasını seçip açık olmadığını çürüt! f₁ için 2x²y² ≤ x⁴+y⁴, f₂ için y = x³ yolu!",
+          "solTitle": "Adım Adım Çözüm",
+          "steps": [
+            {
+              "title": "(a) Domaine et non-ouverture",
+              "content": "<p>$D_F = \\{(x,y) \\in \\mathbb{R}^2 \\mid y \\ge x^2 \\text{ et } x^2 + y^2 < 4\\}$.<br><strong>Non ouvert :</strong> $(0,0) \\in D_F$, mais pour tout $r > 0$, $(0, -r/2) \\in B((0,0), r) \\setminus D_F$ (car $-r/2 < 0$). Donc $(0,0)$ n'est pas intérieur à $D_F$.</p>"
+            },
+            {
+              "title": "(b) Majoration pour f₁ et chemin y = x³ pour f₂",
+              "content": "<p>• <strong>$f_1$ :</strong> Comme $2x^2y^2 \\le x^4 + y^4$, on a $0 \\le |f_1(x,y)| = |x|\\dfrac{x^2y^2}{x^4+y^4} \\le \\dfrac{|x|}{2} \\to 0 \\implies \\mathbf{\\lim = 0}$.<br>• <strong>$f_2$ :</strong> Sur $y = 0$, $f_2(x,0) = 0 \\to 0$. Sur $y = x^3$ ($x\\neq 0$), $f_2(x, x^3) = \\dfrac{x^6}{2x^6} = \\dfrac{1}{2} \\neq 0 \\implies$ <strong>la limite n'existe pas !</strong></p>"
+            }
+          ]
+        },
+        {
+          "id": "s0_altin3",
+          "name": "Altın Şablon #3 (20p) : Diferansiyellenebilirlik & C¹ Testi (TD 13 Özet)",
+          "subtitle": "f(x,y) = x²y/(x²+y²) (Diff DEĞİL) vs g(x,y) = x²y²/(x²+y²) (Diff + C¹)",
+          "tag": "KURTARMA #3",
+          "concepts": [
+            "differentiabilite_classe_c1",
+            "derivees_partielles_directionnelles"
+          ],
+          "enonce": "<p><strong>Kütüphane Alıştırması #3 :</strong> Comparer en $(0,0)$ la continuité, les dérivées directionnelles et la différentiabilité de $f(x,y) = \\dfrac{x^2y}{x^2+y^2}$ et $g(x,y) = \\dfrac{x^2y^2}{x^2+y^2}$ (nulles en $(0,0)$).</p>",
+          "hint": "İkisinde de kısmi türevler 0! O yüzden diferansiyellenebilir iseler df(0,0)=0 olmak zorunda. Yönlü türeve bak: f'de a²b/(a²+b²) ≠ 0 çıkar → PATLAR!",
+          "solTitle": "Adım Adım Çözüm",
+          "steps": [
+            {
+              "title": "f : Continue mais NON différentiable",
+              "content": "<p>• $|f(x,y)| \\le |y| \\to 0 \\implies$ continue.<br>• $\\partial_x f(0,0) = \\partial_y f(0,0) = 0$.<br>• $D_{(a,b)}f(0,0) = \\lim_{t\\to 0} \\frac{t^3 a^2 b}{t\\cdot t^2(a^2+b^2)} = \\frac{a^2b}{a^2+b^2}$. En $(1,1)$, $D_{(1,1)}f(0,0) = \\frac{1}{2} \\neq 0 = 0\\cdot 1 + 0\\cdot 1 \\implies$ <strong>NON différentiable</strong> (et non $\\mathcal{C}^1$).</p>"
+            },
+            {
+              "title": "g : Différentiable (dg(0,0)=0) et même C¹",
+              "content": "<p>• $\\partial_x g(0,0) = \\partial_y g(0,0) = 0$.<br>• $\\dfrac{|g(h,k) - 0 - 0|}{\\sqrt{h^2+k^2}} = \\dfrac{h^2k^2}{(h^2+k^2)^{3/2}} \\le \\dfrac{1}{4}\\sqrt{h^2+k^2} \\to 0 \\implies$ <strong>Différentiable en $(0,0)$ !</strong><br>• De plus $\\partial_x g = \\frac{2xy^4}{(x^2+y^2)^2}$ vérifie $|\\partial_x g| \\le 2|x| \\to 0$ (idem pour $\\partial_y g$) $\\implies \\mathbf{g \\in \\mathcal{C}^1(\\mathbb{R}^2)}$.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s0_altin4",
+          "name": "Altın Şablon #4 (20p) : Gradyan, Teğet Düzlem, Afin Yaklaşım & En Hızlı Artış",
+          "subtitle": "f(x,y) = x²y² - x ve T(x,y) = 100 - x² - 2y² — TD 14'ün garanti hesap sorusu!",
+          "tag": "KURTARMA #4",
+          "concepts": [
+            "matrice_jacobienne_gradient",
+            "approximation_affine_plan_tangent"
+          ],
+          "enonce": "<p><strong>Kütüphane Alıştırması #4 :</strong><br>(a) Soit $f(x,y) = x^2y^2 - x$. Donner $\\nabla f(2,1)$, le plan tangent en $P=(2,1,2)$, un vecteur normal, et estimer $f(1.9, 1.1)$.<br>(b) Soit $T(x,y) = 100 - x^2 - 2y^2$ en $A=(2,3)$. Donner la direction unitaire de plus forte croissance et le taux maximal.</p>",
+          "hint": "Formül kartı Sayfa 6! Teğet düzlem z = f(a,b) + f_x(x-a) + f_y(y-b); en hızlı artış = +∇T / ‖∇T‖ ve oran = +‖∇T‖!",
+          "solTitle": "Adım Adım Çözüm",
+          "steps": [
+            {
+              "title": "(a) Plan tangent & approximation affine de f",
+              "content": "<p>• $\\partial_x f = 2xy^2 - 1 \\implies \\partial_x f(2,1) = 3$ ; $\\partial_y f = 2x^2y \\implies \\partial_y f(2,1) = 8$. Donc $\\nabla f(2,1) = \\mathbf{(3, 8)}$.<br>• Plan tangent : $z = 2 + 3(x-2) + 8(y-1) \\iff \\mathbf{z = 3x + 8y - 12}$. Vecteur normal : $\\mathbf{N = (3, 8, -1)}$.<br>• Estimation : $(h,k) = (-0.1, 0.1) \\implies f(1.9, 1.1) \\approx 2 + 3(-0.1) + 8(0.1) = \\mathbf{2.5}$.</p>"
+            },
+            {
+              "title": "(b) Direction de plus forte croissance de T en A=(2,3)",
+              "content": "<p>• $\\nabla T(x,y) = (-2x, -4y) \\implies \\nabla T(2,3) = (-4, -12)$, de norme $\\|\\nabla T(A)\\| = \\sqrt{16+144} = \\mathbf{4\\sqrt{10}}$.<br>• Direction unitaire de plus forte croissance : $\\mathbf{u}_+ = \\dfrac{(-4,-12)}{4\\sqrt{10}} = \\mathbf{\\left(-\\dfrac{1}{\\sqrt{10}}, \\; -\\dfrac{3}{\\sqrt{10}}\\right)}$.<br>• Taux de variation maximal : $\\mathbf{+4\\sqrt{10}}$.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s0_altin5",
+          "name": "Altın Şablon #5 (20p) : Diferansiyellenebilir AMA C¹ Değil + Taylor Serisi Tuzağı",
+          "subtitle": "İki klasik Meral Tosun tuzağı tek kartta: x²sin(1/x)+y² ve ln(1+(-1)ⁿ/√n)",
+          "tag": "KURTARMA #5 • TUZAK",
+          "concepts": [
+            "differentiabilite_classe_c1"
+          ],
+          "enonce": "<p><strong>Kütüphane Alıştırması #5 (İki Büyük Tuzak) :</strong><br>(a) Montrer que $f(x,y) = x^2\\sin(1/x) + y^2$ ($x\\neq 0$), $y^2$ ($x=0$) est différentiable en $(0,0)$ mais <strong>non $\\mathcal{C}^1$</strong>.<br>(b) Déterminer la nature de $\\displaystyle\\sum_{n=2}^{+\\infty} \\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right)$.</p>",
+          "hint": "(a) |f(h,k)|/√(h²+k²) ≤ √(h²+k²) → 0 ama ∂_x f = 2x sin(1/x) - cos(1/x) süreksiz! (b) ln(1+u) = u - u²/2 + O(u³) → -1/(2n) ıraksar!",
+          "solTitle": "Adım Adım Çözüm",
+          "steps": [
+            {
+              "title": "(a) Différentiable mais non C¹",
+              "content": "<p>• $\\partial_x f(0,0) = \\lim_{h\\to 0} h\\sin(1/h) = 0$ et $\\partial_y f(0,0) = 0 \\implies$ candidat $L = 0$.<br>• $\\dfrac{|f(h,k)|}{\\sqrt{h^2+k^2}} \\le \\dfrac{h^2+k^2}{\\sqrt{h^2+k^2}} = \\sqrt{h^2+k^2} \\to 0 \\implies$ <strong>Différentiable en $(0,0)$ !</strong><br>• Or pour $x\\neq 0$, $\\partial_x f(x,0) = 2x\\sin(1/x) - \\cos(1/x)$ n'a pas de limite en $0$ $\\implies$ <strong>NON $\\mathcal{C}^1$ !</strong></p>"
+            },
+            {
+              "title": "(b) Divergence par DL d'ordre 2",
+              "content": "<p>$$\\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right) = \\frac{(-1)^n}{\\sqrt{n}} - \\frac{1}{2n} + O\\left(\\frac{1}{n^{3/2}}\\right)$$<br>$\\sum \\frac{(-1)^n}{\\sqrt{n}}$ converge (CSSA) et $\\sum O(n^{-3/2})$ converge (Riemann $3/2>1$), mais $\\sum (-\\frac{1}{2n})$ <strong>diverge</strong> (harmonique). Donc la série <strong>DIVERGE</strong> !</p>"
+            }
+          ]
+        }
+      ]
+    },
     "seriler_mod1": {
       "id": "seriler_mod1",
       "title": "Modül 1: TD 0 - Rappels sur les Suites (Diziler ve Yakınsaklık)",
@@ -2688,6 +2850,618 @@
         }
       ],
       "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(239,68,68,0.12), rgba(245,158,11,0.10)); border-left: 4px solid #ef4444; border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">🎯 MAT201 Quiz 1 Resmi Çözümünden Çıkarılan Hoca DNA'sı</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Quiz 1 (40 dk • 2 Soru) formatının TD 11 &amp; TD 12'ye birebir uyarlaması.</p>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">Quiz 1 Başındaki 4 Katı Puanlama Kuralı (Birebir Sınav Kağıdından!)</div>\n  <div class=\"theory-box-body\">\n    <ol>\n      <li><strong>Süre &amp; Format:</strong> <strong>40 dakika, tam 2 büyük soru!</strong> (Yarın muhtemelen 1 soru TD 11'den, 1 soru TD 12'den gelecek — her soru 50 puan gibi ağır!)</li>\n      <li><strong>« Toute réponse correcte non justifiée n'obtiendra aucun crédit. »</strong> — Sadece sonuç yazmak <strong>0 puan!</strong></li>\n      <li><strong>« Les résultats du cours peuvent être utilisés à condition d'être clairement cités. »</strong> — Kullandığın teoremin adını <strong>mutlaka yaz</strong> (<em>d'après le théorème des gendarmes / par la règle de d'Alembert / d'après la caractérisation séquentielle / par unicité du DSE</em>).</li>\n      <li><strong>Hoca'nın İmzası — 3 Vaka + Conclusion:</strong> Quiz 1 Soru 1'de $\\alpha \\in \\mathbb{R}$ parametresine göre <strong><code>Distinguons trois cas : Cas 1, Cas 2, Cas 3</code> + <code>Conclusion.</code></strong> kurgusu var! TD 12 Ex 8 ($f_\\alpha(x,y) = \\frac{xy}{(x^2+y^2)^\\alpha}$) bu şablonun <strong>birebir aynısı!</strong></li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ Yarınki Quiz 2 İçin En Yüksek Olasılıklı 2 Soru Komboları</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Soru 1 (TD 11 — 20 dk):</strong> Ya bir <strong>Kuvvet Serisi Tam İncelemesi</strong> ($R$, uç noktalar, $C^\\infty$, $S'$, $\\int S$, açık toplam veya Cauchy çarpımı + kesin $R=1$), ya da <strong>Norm + Denkliği / Birim Yuvarlar + Yığılma Noktası</strong> ispatı!</li>\n      <li><strong>Soru 2 (TD 12 — 20 dk):</strong> Ya <strong>$\\alpha$-Parametreli Kutupsal Limit Tartışması</strong> ($\\frac{x^p y^q}{(x^2+y^2)^\\alpha}$ — 3 vaka: eşik altı, eşik, eşik üstü!), ya da <strong>2–3 şıklı Limit Paketi</strong> (1 tane $y = x^k$ eğrisiyle çürütme + 1 tane majorasyonla $0$ + 1 tane tanım kümesi/seviye eğrisi veya $\\varepsilon$-$\\delta$)!</li>\n    </ul>\n  </div>\n</div>\n<hr style=\"margin: 28px 0; border: none; border-top: 1px dashed var(--border-subtle);\">\n<div class=\"theory-box tip\">\n  <div class=\"theory-box-title\">📝 Kağıda Direkt Yazılacak Hoca Tarzı Fransızca İskelet</div>\n  <div class=\"theory-box-body\">\n    <p><strong>1) $\\alpha$-Parametreli Limit Sorusunda (Quiz 1 Q1 &amp; TD 12 Ex 8 stili):</strong></p>\n    <ul>\n      <li><em>« Passons en coordonnées polaires : posons $x = r\\cos\\theta$, $y = r\\sin\\theta$ avec $r > 0$. On obtient $f_\\alpha(r\\cos\\theta, r\\sin\\theta) = r^{p - 2\\alpha}\\, g(\\theta)$. »</em></li>\n      <li><em>« Distinguons trois cas selon la valeur de $\\alpha$ : »</em></li>\n      <li><em>« <strong>Cas 1 ($p - 2\\alpha > 0$) :</strong> Comme $|g(\\theta)| \\le M$ pour tout $\\theta \\in \\mathbb{R}$, on a $|f_\\alpha(r\\cos\\theta, r\\sin\\theta)| \\le M r^{p-2\\alpha} \\xrightarrow{r \\to 0^+} 0$ indépendamment de $\\theta$. Donc $\\lim_{(0,0)} f_\\alpha = 0$. »</em></li>\n      <li><em>« <strong>Cas 2 ($p - 2\\alpha = 0$) :</strong> Sur les axes $f_\\alpha = 0 \\to 0$, tandis que sur $y = x$ ($x > 0$), $f_\\alpha(x,x) = c \\neq 0$. Donc $f_\\alpha$ n'admet pas de limite en $(0,0)$. »</em></li>\n      <li><em>« <strong>Cas 3 ($p - 2\\alpha < 0$) :</strong> Sur les axes $f_\\alpha = 0 \\to 0$, tandis que sur $y = x$ ($x > 0$), $f_\\alpha(x,x) \\to +\\infty$. Donc pas de limite. »</em></li>\n      <li><em>« <strong>Conclusion.</strong> $f_\\alpha$ admet une limite en $(0,0)$ si et seulement si $\\alpha < p/2$, et cette limite vaut $0$. »</em></li>\n    </ul>\n    <p style=\"margin-top:10px;\"><strong>2) Uç Noktalarda / Cauchy Çarpımında Yarıçap (TD 11 stili):</strong></p>\n    <ul>\n      <li><em>« D'une part, par le théorème du produit de Cauchy, $R \\ge \\min(R_A, R_B) = 1$. D'autre part, $|c_n| \\to e^{-1} \\neq 0$, donc le terme général en $x=1$ ne tend pas vers $0$ : la série diverge grossièrement, d'où $R \\le 1$. <strong>Conclusion :</strong> $R = 1$. »</em></li>\n    </ul>\n  </div>\n</div>\n"
+    },
+    "seriler_mod13": {
+      "id": "seriler_mod13",
+      "title": "Modül 13: TD 13 - Dérivées Partielles, Directionnelles & Différentiabilité ★ FİNAL",
+      "shortTitle": "TD-13: Kısmi/Yönlü Türev & Diff ★ FİNAL",
+      "badge": "TD 13 • FİNAL",
+      "breadcrumb": "MAT201 > Modül 13 > TD 13 ★ FİNAL",
+      "description": "9 Aralık tarihli TD 13 tüm 8 alıştırma: Kısmi ve yönlü türevler (Ex 1), vektör değerli diferansiyel (Ex 2), tanımdan diferansiyellenebilirlik (Ex 3), 3 büyük karşı-örnek (Ex 4, 5, 6), sin(xy)/x ile C¹ ispatı (Ex 7) ve sıcaklık diferansiyel yaklaşımı (Ex 8).",
+      "concepts": [
+        "derivees_partielles_directionnelles",
+        "differentiabilite_classe_c1",
+        "approximation_affine_plan_tangent"
+      ],
+      "theoryPages": [
+        {
+          "title": "1. Diferansiyellenebilirlik & C¹ Altın Karar Ağacı (TD 13)",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(16,185,129,0.14), rgba(37,99,235,0.12)); border-left: 4px solid var(--accent-green); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ FİNAL KONUSU 1 — TD 13 : Dérivées Partielles, Directionnelles &amp; Différentiabilité</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">9 Aralık tarihli TD 13'ün tüm 8 sorusu + Meral Hoca'nın en sevdiği diferansiyellenebilirlik karşı-örnek karar ağacı.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ ALTIN KARAR AĞACI: $(0,0)$'da Diferansiyellenebilirlik &amp; $\\mathcal{C}^1$ Sorusu Geldiğinde</div>\n  <div class=\"theory-box-body\">\n    <p><strong>Temel Zincir (tersleri GENELLİKLE YANLIŞ!):</strong></p>\n    $$\\mathcal{C}^1 \\implies \\text{Différentiable en } \\mathbf{a} \\implies \\begin{cases} \\text{Continue en } \\mathbf{a} \\\\ \\forall \\mathbf{v},\\; D_{\\mathbf{v}} f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) \\text{ (lineer!)} \\end{cases}$$\n    <ol>\n      <li><strong>Sürekliliği kontrol et:</strong> $(0,0)$'da sürekli değilse $\\implies$ <strong>DİFERANSİYELLENEBİLİR DEĞİL!</strong> (Örn: Ex 4: $y^2/x$).</li>\n      <li><strong>Kısmi türevleri TANIMDAN hesapla:</strong> $\\partial_x f(0,0) = \\lim_{h\\to 0}\\frac{f(h,0)-f(0,0)}{h}$ ve $\\partial_y f(0,0) = \\lim_{k\\to 0}\\frac{f(0,k)-f(0,0)}{k}$.</li>\n      <li><strong>Aday lineer dönüşümü yaz:</strong> Eğer diferansiyellenebilir ise tek aday $L(h,k) = \\partial_x f(0,0)\\,h + \\partial_y f(0,0)\\,k$ olur.</li>\n      <li><strong>İki hızlı test:</strong>\n        <ul>\n          <li><em>Hızlı çürütme (yönlü türev):</em> $D_{(a,b)}f(0,0) \\neq L(a,b)$ çıkan bir yön varsa (veya $v \\mapsto D_v f(0,0)$ lineer değilse) $\\implies$ <strong>DİFERANSİYELLENEBİLİR DEĞİL!</strong> (Ex 5a: $x^2y/(x^2+y^2)$).</li>\n          <li><em>Kesin tanım testi:</em> $\\displaystyle \\lim_{(h,k)\\to(0,0)} \\frac{|f(h,k) - f(0,0) - L(h,k)|}{\\sqrt{h^2+k^2}} \\stackrel{?}{=} 0$. Bu limit $0$ çıkarsa <strong>DİFERANSİYELLENEBİLİR</strong> (Ex 5b, Ex 7); bir yol boyunca (örn. $y=x^2$, Ex 6) $0$'dan farklı çıkarsa <strong>DEĞİL!</strong></li>\n        </ul>\n      </li>\n      <li><strong>$\\mathcal{C}^1$ testi:</strong> $(x,y)\\neq(0,0)$ için $\\partial_x f, \\partial_y f$ formüllerini hesapla ve $(x,y)\\to(0,0)$ iken $\\partial_x f(0,0), \\partial_y f(0,0)$ değerlerine gidip gitmediklerini kontrol et!</li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ SINAVIN 3 KLASİK KARŞI-ÖRNEK KUTUSU (TD 13 Ex 4, 5, 6)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Ex 4 ($y^2/x$):</strong> Her yönde yönlü türev var, ama sürekli bile değil $\\implies$ diferansiyellenebilir değil.</li>\n      <li><strong>Ex 5a ($\\frac{x^2y}{x^2+y^2}$):</strong> Sürekli + her yönde yönlü türev var, ama $D_{(a,b)}f(0,0) = \\frac{a^2b}{a^2+b^2}$ lineer değil $\\implies$ diferansiyellenebilir değil.</li>\n      <li><strong>Ex 6 ($\\frac{x^3y}{x^4+y^2}$):</strong> Sürekli + TÜM yönlü türevleri $0$ (yani $v\\mapsto D_v f(0,0) \\equiv 0$ lineer!), AMA $y=x^2$ yolunda kalan/norm oranı $1/2 \\neq 0$ $\\implies$ yine de <strong>diferansiyellenebilir DEĞİL!</strong></li>\n    </ul>\n  </div>\n</div>\n"
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(16,185,129,0.14), rgba(37,99,235,0.12)); border-left: 4px solid var(--accent-green); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ FİNAL KONUSU 1 — TD 13 : Dérivées Partielles, Directionnelles &amp; Différentiabilité</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">9 Aralık tarihli TD 13'ün tüm 8 sorusu + Meral Hoca'nın en sevdiği diferansiyellenebilirlik karşı-örnek karar ağacı.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ ALTIN KARAR AĞACI: $(0,0)$'da Diferansiyellenebilirlik &amp; $\\mathcal{C}^1$ Sorusu Geldiğinde</div>\n  <div class=\"theory-box-body\">\n    <p><strong>Temel Zincir (tersleri GENELLİKLE YANLIŞ!):</strong></p>\n    $$\\mathcal{C}^1 \\implies \\text{Différentiable en } \\mathbf{a} \\implies \\begin{cases} \\text{Continue en } \\mathbf{a} \\\\ \\forall \\mathbf{v},\\; D_{\\mathbf{v}} f(\\mathbf{a}) = d_{\\mathbf{a}}f(\\mathbf{v}) \\text{ (lineer!)} \\end{cases}$$\n    <ol>\n      <li><strong>Sürekliliği kontrol et:</strong> $(0,0)$'da sürekli değilse $\\implies$ <strong>DİFERANSİYELLENEBİLİR DEĞİL!</strong> (Örn: Ex 4: $y^2/x$).</li>\n      <li><strong>Kısmi türevleri TANIMDAN hesapla:</strong> $\\partial_x f(0,0) = \\lim_{h\\to 0}\\frac{f(h,0)-f(0,0)}{h}$ ve $\\partial_y f(0,0) = \\lim_{k\\to 0}\\frac{f(0,k)-f(0,0)}{k}$.</li>\n      <li><strong>Aday lineer dönüşümü yaz:</strong> Eğer diferansiyellenebilir ise tek aday $L(h,k) = \\partial_x f(0,0)\\,h + \\partial_y f(0,0)\\,k$ olur.</li>\n      <li><strong>İki hızlı test:</strong>\n        <ul>\n          <li><em>Hızlı çürütme (yönlü türev):</em> $D_{(a,b)}f(0,0) \\neq L(a,b)$ çıkan bir yön varsa (veya $v \\mapsto D_v f(0,0)$ lineer değilse) $\\implies$ <strong>DİFERANSİYELLENEBİLİR DEĞİL!</strong> (Ex 5a: $x^2y/(x^2+y^2)$).</li>\n          <li><em>Kesin tanım testi:</em> $\\displaystyle \\lim_{(h,k)\\to(0,0)} \\frac{|f(h,k) - f(0,0) - L(h,k)|}{\\sqrt{h^2+k^2}} \\stackrel{?}{=} 0$. Bu limit $0$ çıkarsa <strong>DİFERANSİYELLENEBİLİR</strong> (Ex 5b, Ex 7); bir yol boyunca (örn. $y=x^2$, Ex 6) $0$'dan farklı çıkarsa <strong>DEĞİL!</strong></li>\n        </ul>\n      </li>\n      <li><strong>$\\mathcal{C}^1$ testi:</strong> $(x,y)\\neq(0,0)$ için $\\partial_x f, \\partial_y f$ formüllerini hesapla ve $(x,y)\\to(0,0)$ iken $\\partial_x f(0,0), \\partial_y f(0,0)$ değerlerine gidip gitmediklerini kontrol et!</li>\n    </ol>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ SINAVIN 3 KLASİK KARŞI-ÖRNEK KUTUSU (TD 13 Ex 4, 5, 6)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Ex 4 ($y^2/x$):</strong> Her yönde yönlü türev var, ama sürekli bile değil $\\implies$ diferansiyellenebilir değil.</li>\n      <li><strong>Ex 5a ($\\frac{x^2y}{x^2+y^2}$):</strong> Sürekli + her yönde yönlü türev var, ama $D_{(a,b)}f(0,0) = \\frac{a^2b}{a^2+b^2}$ lineer değil $\\implies$ diferansiyellenebilir değil.</li>\n      <li><strong>Ex 6 ($\\frac{x^3y}{x^4+y^2}$):</strong> Sürekli + TÜM yönlü türevleri $0$ (yani $v\\mapsto D_v f(0,0) \\equiv 0$ lineer!), AMA $y=x^2$ yolunda kalan/norm oranı $1/2 \\neq 0$ $\\implies$ yine de <strong>diferansiyellenebilir DEĞİL!</strong></li>\n    </ul>\n  </div>\n</div>\n",
+      "exercises": [
+        {
+          "id": "s13_ex1",
+          "name": "TD 13 • Ex 1 : Dérivées Partielles & Dérivées Directionnelles par Définition",
+          "subtitle": "f(x,y) = y sin(xy), g(x,y,z) = x e^(yz) ve F(x,y) = (x²y, e^(xy))",
+          "tag": "TD 13 • FİNAL",
+          "concepts": [
+            "derivees_partielles_directionnelles"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 1 :</strong> Considérons les fonctions $f(x,y) = y\\sin(xy)$, $g(x,y,z) = xe^{yz}$ et $F(x,y) = (x^2y, e^{xy})$.<br>(1) Calculer les dérivées partielles de ces fonctions.<br>(2) En utilisant la définition, calculer $D_{(1,2)}f(1,0)$ et $D_{(1,-2,3)}g(1,0,1)$.<br>(3) Calculer $D_{(a,b)}F(1,1)$ pour $(a,b) \\neq (0,0)$.</p>",
+          "hint": "Tanımdan yönlü türev sorulduğunda (2. şık) mutlaka lim_{t→0} [f(a+tv) - f(a)] / t formülünü aç; sonra gradyanla sağlamasını yap!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) Dérivées partielles",
+              "content": "<p>• Pour $f(x,y) = y\\sin(xy)$ :<br>$$\\frac{\\partial f}{\\partial x}(x,y) = y^2\\cos(xy), \\qquad \\frac{\\partial f}{\\partial y}(x,y) = \\sin(xy) + xy\\cos(xy)$$<br>• Pour $g(x,y,z) = xe^{yz}$ :<br>$$\\frac{\\partial g}{\\partial x} = e^{yz}, \\qquad \\frac{\\partial g}{\\partial y} = xz e^{yz}, \\qquad \\frac{\\partial g}{\\partial z} = xy e^{yz}$$<br>• Pour $F(x,y) = (x^2 y, \\, e^{xy})$ :<br>$$\\frac{\\partial F}{\\partial x}(x,y) = (2xy, \\, ye^{xy}), \\qquad \\frac{\\partial F}{\\partial y}(x,y) = (x^2, \\, xe^{xy})$$</p>"
+            },
+            {
+              "title": "(2) Dérivées directionnelles par la définition",
+              "content": "<p>• <strong>Calcul de $D_{(1,2)}f(1,0)$ :</strong> On a $f(1,0) = 0$ et $f(1+t, 2t) = 2t\\sin(2t(1+t))$.<br>$$D_{(1,2)}f(1,0) = \\lim_{t\\to 0} \\frac{2t\\sin(2t + 2t^2) - 0}{t} = \\lim_{t\\to 0} 2\\sin(2t + 2t^2) = \\mathbf{0}$$<br>• <strong>Calcul de $D_{(1,-2,3)}g(1,0,1)$ :</strong> On a $g(1,0,1) = 1 \\cdot e^0 = 1$ et $g(1+t, -2t, 1+3t) = (1+t)e^{-2t(1+3t)}$.<br>Par développement limité en $t = 0$, $e^{-2t - 6t^2} = 1 - 2t + o(t)$, donc :<br>$$(1+t)e^{-2t-6t^2} - 1 = (1+t)(1 - 2t + o(t)) - 1 = -t + o(t)$$<br>D'où :<br>$$D_{(1,-2,3)}g(1,0,1) = \\lim_{t\\to 0} \\frac{-t + o(t)}{t} = \\mathbf{-1}$$<br><em>(Vérification rapide : $\\nabla g(1,0,1) = (1,1,0)$ et $(1,1,0)\\cdot(1,-2,3) = -1$ ✓)</em></p>"
+            },
+            {
+              "title": "(3) Calcul de D_(a,b) F(1,1)",
+              "content": "<p>Les composantes de $F$ sont de classe $\\mathcal{C}^1$ sur $\\mathbb{R}^2$, donc $F$ est différentiable en $(1,1)$. On a :<br>$$\\frac{\\partial F}{\\partial x}(1,1) = (2, e), \\qquad \\frac{\\partial F}{\\partial y}(1,1) = (1, e)$$<br>Donc pour tout $(a,b) \\neq (0,0)$ :<br>$$D_{(a,b)}F(1,1) = a\\frac{\\partial F}{\\partial x}(1,1) + b\\frac{\\partial F}{\\partial y}(1,1) = \\mathbf{\\big(2a + b, \\; e(a + b)\\big)}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s13_ex2",
+          "name": "TD 13 • Ex 2 : Applications Vectorielles, Classe C¹ & Différentielles dF, dG",
+          "subtitle": "F(x,y) = (xy², 1/(x+y-1)) ve G(x,y,z) = (x²(y+1), xz², yz)",
+          "tag": "TD 13 • FİNAL",
+          "concepts": [
+            "differentiabilite_classe_c1",
+            "matrice_jacobienne_gradient"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 2 :</strong> On considère $F(x,y) = \\left(xy^2, \\dfrac{1}{x+y-1}\\right)$ et $G(x,y,z) = (x^2(y+1), xz^2, yz)$.<br>(1) Déterminer les domaines de définition. (2) Calculer leurs dérivées partielles. (3) Justifier leur différentiabilité. (4) Déterminer $dF(1,1) : \\mathbb{R}^2 \\to \\mathbb{R}^2$ et $dG(1,0,1) : \\mathbb{R}^3 \\to \\mathbb{R}^3$. (5) En déduire $D_{(2,-1)}F(1,1)$ et $D_{(1,2,-1)}G(1,0,1)$.</p>",
+          "hint": "Açık küme + tüm kısmi türevlerin sürekliliği ⟹ C¹ ⟹ diferansiyellenebilir. Ardından Jakobiyen matrisini vektörle çarp!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Domaines et dérivées partielles",
+              "content": "<p>• $D_F = \\{(x,y) \\in \\mathbb{R}^2 \\mid x + y \\neq 1\\}$ (ouvert de $\\mathbb{R}^2$) et $D_G = \\mathbb{R}^3$ (ouvert de $\\mathbb{R}^3$).<br>• <strong>Pour $F$ :</strong><br>$$\\frac{\\partial F}{\\partial x}(x,y) = \\left(y^2, \\; -\\frac{1}{(x+y-1)^2}\\right), \\qquad \\frac{\\partial F}{\\partial y}(x,y) = \\left(2xy, \\; -\\frac{1}{(x+y-1)^2}\\right)$$<br>• <strong>Pour $G$ :</strong><br>$$\\frac{\\partial G}{\\partial x} = (2x(y+1), \\, z^2, \\, 0), \\quad \\frac{\\partial G}{\\partial y} = (x^2, \\, 0, \\, z), \\quad \\frac{\\partial G}{\\partial z} = (0, \\, 2xz, \\, y)$$</p>"
+            },
+            {
+              "title": "(3) Justification de la différentiabilité",
+              "content": "<p>Toutes les dérivées partielles des composantes de $F$ sont des fractions rationnelles dont le dénominateur $(x+y-1)^2$ ne s'annule pas sur l'ouvert $D_F$ ; elles sont donc continues sur $D_F$. Ainsi $F \\in \\mathcal{C}^1(D_F)$, donc $F$ est différentiable sur $D_F$.<br>De même, les dérivées partielles de $G$ sont polynomiales, donc continues sur $\\mathbb{R}^3$ : $G \\in \\mathcal{C}^1(\\mathbb{R}^3)$, donc $G$ est différentiable sur $\\mathbb{R}^3$.</p>"
+            },
+            {
+              "title": "(4) & (5) Applications linéaires dF(1,1), dG(1,0,1) et dérivées directionnelles",
+              "content": "<p>• En $(1,1)$, $x+y-1 = 1$, donc $J_F(1,1) = \\begin{pmatrix} 1 & 2 \\\\ -1 & -1 \\end{pmatrix}$. Ainsi :<br>$$dF(1,1)(h,k) = \\mathbf{(h + 2k, \\; -h - k)}$$<br>Et $D_{(2,-1)}F(1,1) = dF(1,1)(2,-1) = (2 - 2, \\; -2 + 1) = \\mathbf{(0, -1)}$.<br>• En $(1,0,1)$, $J_G(1,0,1) = \\begin{pmatrix} 2 & 1 & 0 \\\\ 1 & 0 & 2 \\\\ 0 & 1 & 0 \\end{pmatrix}$. Ainsi :<br>$$dG(1,0,1)(h,k,\\ell) = \\mathbf{(2h + k, \\; h + 2\\ell, \\; k)}$$<br>Et $D_{(1,2,-1)}G(1,0,1) = dG(1,0,1)(1,2,-1) = (2+2, \\; 1-2, \\; 2) = \\mathbf{(4, -1, 2)}$.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s13_ex3",
+          "name": "TD 13 • Ex 3 : Différentiabilité Directe par la Définition",
+          "subtitle": "f(x,y) = x² + xy + y² için f(a+h,b+k)-f(a,b) açılımı ve L(h,k) ispatı",
+          "tag": "TD 13 • FİNAL",
+          "concepts": [
+            "differentiabilite_classe_c1"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 3 :</strong> Soit $f : \\mathbb{R}^2 \\to \\mathbb{R}$ définie par $f(x,y) = x^2 + xy + y^2$.<br>(1) Développer $f(a+h, b+k) - f(a,b)$.<br>(2) Déterminer une application linéaire $L : \\mathbb{R}^2 \\to \\mathbb{R}$ telle que $\\displaystyle \\lim_{(h,k)\\to(0,0)} \\frac{|f(a+h,b+k) - f(a,b) - L(h,k)|}{\\sqrt{h^2+k^2}} = 0$.<br>(3) En déduire que $f$ est différentiable sur $\\mathbb{R}^2$. (4) Déterminer $df(a,b)$.</p>",
+          "hint": "Lineer terimleri (h ve k'nın 1. kuvvetleri) L(h,k)'ya, karesel terimleri (h²+hk+k²) kalan R(h,k)'ya ayır ve |hk| ≤ (h²+k²)/2 eşitsizliğini kullan!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) Développement algébrique",
+              "content": "<p>$$\\begin{aligned} f(a+h, b+k) - f(a,b) &= (a+h)^2 + (a+h)(b+k) + (b+k)^2 - (a^2 + ab + b^2) \\\\ &= (2ah + h^2) + (ak + bh + hk) + (2bk + k^2) \\\\ &= \\underbrace{(2a+b)h + (a+2b)k}_{L(h,k)} + \\underbrace{(h^2 + hk + k^2)}_{R(h,k)} \\end{aligned}$$</p>"
+            },
+            {
+              "title": "(2), (3) & (4) Majoration du reste et conclusion",
+              "content": "<p>Posons $L(h,k) = (2a+b)h + (a+2b)k$, qui est clairement linéaire de $\\mathbb{R}^2$ dans $\\mathbb{R}$.<br>Comme $|hk| \\le \\frac{h^2+k^2}{2}$, on obtient pour $(h,k) \\neq (0,0)$ :<br>$$|R(h,k)| = |h^2 + hk + k^2| \\le h^2 + \\frac{h^2+k^2}{2} + k^2 = \\frac{3}{2}(h^2 + k^2)$$<br>Donc :<br>$$0 \\le \\frac{|f(a+h,b+k) - f(a,b) - L(h,k)|}{\\sqrt{h^2+k^2}} \\le \\frac{3}{2}\\sqrt{h^2+k^2} \\xrightarrow[(h,k)\\to(0,0)]{} 0$$<br>Par définition, $f$ est <strong>différentiable en tout point $(a,b) \\in \\mathbb{R}^2$</strong> et sa différentielle est :<br>$$df(a,b)(h,k) = \\mathbf{(2a+b)h + (a+2b)k}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s13_ex4",
+          "name": "TD 13 • Ex 4 : Contre-Exemple #1 — Dérivées Directionnelles Partout, Pas Continue ! ★ FİNAL",
+          "subtitle": "f(x,y) = y²/x (x ≠ 0), 0 (x = 0) orijinde analiz",
+          "tag": "TD 13 • KLASİK TUZAK",
+          "concepts": [
+            "derivees_partielles_directionnelles",
+            "differentiabilite_classe_c1"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 4 :</strong> Soit $f(x,y) = \\begin{cases} \\dfrac{y^2}{x}, & \\text{si } x \\neq 0 \\\\ 0, & \\text{si } x = 0 \\end{cases}$.<br>(1) Calculer les dérivées partielles à l'origine. (2) Montrer que $f$ admet une dérivée directionnelle en $(0,0)$ suivant tout $\\mathbf{v}=(a,b)\\neq(0,0)$. (3) L'application $\\mathbf{v} \\mapsto D_{\\mathbf{v}}f(0,0)$ est-elle linéaire ? (4) Étudier la continuité en $(0,0)$. (5) $f$ est-elle différentiable en $(0,0)$ ?</p>",
+          "hint": "Süreksizliği göstermek için pay ile paydayı eşitleyen parabol yolunu seç: x = y² ⟹ f(y², y) = 1 ≠ 0!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Dérivées partielles et directionnelles en (0,0)",
+              "content": "<p>• Pour $t \\neq 0$, $f(t,0) = 0$ et $f(0,t) = 0$, donc :<br>$$\\frac{\\partial f}{\\partial x}(0,0) = 0, \\qquad \\frac{\\partial f}{\\partial y}(0,0) = 0$$<br>• Soit $\\mathbf{v} = (a,b) \\neq (0,0)$.<br>- Si $a = 0$ : $f(0, tb) = 0 \\implies D_{(0,b)}f(0,0) = 0$.<br>- Si $a \\neq 0$ : pour $t \\neq 0$, $\\dfrac{f(ta, tb) - f(0,0)}{t} = \\dfrac{(t^2 b^2)/(ta)}{t} = \\dfrac{b^2}{a}$.<br>Donc $f$ admet une dérivée directionnelle suivant <strong>tout</strong> vecteur $\\mathbf{v} = (a,b) \\neq (0,0)$ :<br>$$D_{(a,b)}f(0,0) = \\begin{cases} \\dfrac{b^2}{a}, & \\text{si } a \\neq 0 \\\\ 0, & \\text{si } a = 0 \\end{cases}$$</p>"
+            },
+            {
+              "title": "(3), (4) & (5) Non-linéarité, discontinuité et non-différentiabilité",
+              "content": "<p>• <strong>(3) Non linéaire :</strong> $D_{(1,0)}f(0,0) = 0$ et $D_{(0,1)}f(0,0) = 0$, mais $D_{(1,0)+(0,1)}f(0,0) = D_{(1,1)}f(0,0) = \\frac{1^2}{1} = 1 \\neq 0 + 0$. Donc $\\mathbf{v} \\mapsto D_{\\mathbf{v}}f(0,0)$ n'est <strong>pas linéaire</strong>.<br>• <strong>(4) Non continue en $(0,0)$ :</strong> Suivant la parabole $x = y^2$ (avec $y \\neq 0$), $(y^2, y) \\to (0,0)$ mais $f(y^2, y) = \\frac{y^2}{y^2} = 1 \\neq 0 = f(0,0)$. Donc $f$ n'est <strong>pas continue</strong> à l'origine.<br>• <strong>(5) Non différentiable en $(0,0)$ :</strong> Puisque toute fonction différentiable en $(0,0)$ doit y être continue (et avoir $\\mathbf{v} \\mapsto D_{\\mathbf{v}}f(0,0)$ linéaire), $f$ n'est <strong>pas différentiable</strong> à l'origine.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s13_ex5",
+          "name": "TD 13 • Ex 5 : Duel Classique — x²y/(x²+y²) vs x²y²/(x²+y²) ★ FİNAL",
+          "subtitle": "Süreklilik, kısmi/yönlü türev, diferansiyellenebilirlik ve C¹ sınıfı karşılaştırması",
+          "tag": "TD 13 • ÇOK ÖNEMLİ",
+          "concepts": [
+            "differentiabilite_classe_c1",
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 5 :</strong> On considère $f(x,y) = \\dfrac{x^2y}{x^2+y^2}$ et $g(x,y) = \\dfrac{x^2y^2}{x^2+y^2}$ pour $(x,y)\\neq(0,0)$, prolongées par $0$ en $(0,0)$. Pour chacune : (1) Continuité en $(0,0)$. (2) Dérivées partielles en $(0,0)$. (3) Dérivées directionnelles en $(0,0)$. (4) Différentiabilité en $(0,0)$. (5) Classe $\\mathcal{C}^1$ sur $\\mathbb{R}^2$.</p>",
+          "hint": "Payın derecesi 3 (f) iken payda 2 → derece farkı 1 → sürekli ama diferansiyellenebilir DEĞİL! Payın derecesi 4 (g) iken payda 2 → derece farkı 2 → hem diferansiyellenebilir hem C¹!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étude complète de f(x,y) = x²y / (x²+y²)",
+              "content": "<p>(1) <strong>Continue en $(0,0)$ :</strong> $|f(x,y)| = |y|\\dfrac{x^2}{x^2+y^2} \\le |y| \\to 0 = f(0,0)$.<br>(2) <strong>Dérivées partielles :</strong> $f(t,0) = f(0,t) = 0 \\implies \\partial_x f(0,0) = \\partial_y f(0,0) = 0$.<br>(3) <strong>Dérivées directionnelles :</strong> Pour $\\mathbf{v}=(a,b)\\neq(0,0)$,<br>$$D_{(a,b)}f(0,0) = \\lim_{t\\to 0} \\frac{t^3 a^2 b}{t \\cdot t^2(a^2+b^2)} = \\mathbf{\\frac{a^2 b}{a^2+b^2}}$$<br>(4) <strong>Non différentiable en $(0,0)$ :</strong> Si $f$ était différentiable en $(0,0)$, sa différentielle serait $df(0,0) = 0$ (car $\\partial_x f(0,0) = \\partial_y f(0,0) = 0$), donc on devrait avoir $D_{(1,1)}f(0,0) = 0$. Or $D_{(1,1)}f(0,0) = \\frac{1}{2} \\neq 0$. Contradiction !<br>(5) <strong>Non $\\mathcal{C}^1$ sur $\\mathbb{R}^2$ :</strong> Puisque $\\mathcal{C}^1 \\implies$ différentiable, $f \\notin \\mathcal{C}^1(\\mathbb{R}^2)$.</p>"
+            },
+            {
+              "title": "Étude complète de g(x,y) = x²y² / (x²+y²)",
+              "content": "<p>(1) <strong>Continue en $(0,0)$ :</strong> Comme $x^2 y^2 \\le \\frac{(x^2+y^2)^2}{4}$, $0 \\le g(x,y) \\le \\frac{x^2+y^2}{4} \\to 0 = g(0,0)$.<br>(2) <strong>Dérivées partielles :</strong> $g(t,0) = g(0,t) = 0 \\implies \\partial_x g(0,0) = \\partial_y g(0,0) = 0$.<br>(3) <strong>Dérivées directionnelles :</strong> $D_{(a,b)}g(0,0) = \\lim_{t\\to 0} t \\dfrac{a^2b^2}{a^2+b^2} = \\mathbf{0}$.<br>(4) <strong>Différentiable en $(0,0)$ (avec $dg(0,0)=0$) :</strong><br>$$0 \\le \\frac{|g(h,k) - 0 - 0|}{\\sqrt{h^2+k^2}} = \\frac{h^2 k^2}{(h^2+k^2)^{3/2}} \\le \\frac{1}{4}\\sqrt{h^2+k^2} \\xrightarrow[(h,k)\\to(0,0)]{} 0$$<br>(5) <strong>De classe $\\mathcal{C}^1$ sur $\\mathbb{R}^2$ :</strong> Pour $(x,y)\\neq(0,0)$ :<br>$$\\frac{\\partial g}{\\partial x}(x,y) = \\frac{2xy^2(x^2+y^2) - 2x^3y^2}{(x^2+y^2)^2} = \\frac{2xy^4}{(x^2+y^2)^2}$$<br>On majore : $\\left|\\frac{\\partial g}{\\partial x}(x,y)\\right| = 2|x|\\left(\\frac{y^2}{x^2+y^2}\\right)^2 \\le 2|x| \\to 0 = \\frac{\\partial g}{\\partial x}(0,0)$.<br>Par symétrie, $\\frac{\\partial g}{\\partial y}(x,y) = \\frac{2x^4y}{(x^2+y^2)^2} \\to 0 = \\frac{\\partial g}{\\partial y}(0,0)$. Les dérivées partielles sont continues partout sur $\\mathbb{R}^2$, donc $\\mathbf{g \\in \\mathcal{C}^1(\\mathbb{R}^2)}$ !</p>"
+            }
+          ]
+        },
+        {
+          "id": "s13_ex6",
+          "name": "TD 13 • Ex 6 : Contre-Exemple #2 — Continue + Toutes Dérivées Directionnelles = 0, Mais NON Différentiable ! ★ FİNAL",
+          "subtitle": "f(x,y) = x³y / (x⁴ + y²) ve y = x² yolu tuzağı",
+          "tag": "TD 13 • KLASİK TUZAK",
+          "concepts": [
+            "differentiabilite_classe_c1"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 6 :</strong> Soit $f(x,y) = \\dfrac{x^3y}{x^4+y^2}$ si $(x,y)\\neq(0,0)$, et $0$ en $(0,0)$.<br>(1) Montrer que $f$ est continue en $(0,0)$. (2) Montrer que toutes ses dérivées directionnelles en $(0,0)$ sont nulles. (3) Si $f$ était différentiable en $(0,0)$, quelle serait sa différentielle ? (4) Étudier la différentiabilité en considérant $y = x^2$. (5) Conclusion sur la réciproque ?</p>",
+          "hint": "Süreklilik için 2x²|y| ≤ x⁴ + y² kullan! Diferansiyellenebilirliği çürütmek için paydadaki x⁴ ve y²'yi eşitleyen y = x² yoluna bak!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Continuité et dérivées directionnelles en (0,0)",
+              "content": "<p>• <strong>(1) Continuité :</strong> Puisque $(x^2 - |y|)^2 \\ge 0$, on a $2x^2|y| \\le x^4 + y^2$. Donc pour $(x,y)\\neq(0,0)$ :<br>$$|f(x,y)| = |x|\\frac{x^2|y|}{x^4+y^2} \\le \\frac{|x|}{2} \\xrightarrow[(x,y)\\to(0,0)]{} 0 = f(0,0)$$<br>• <strong>(2) Dérivées directionnelles :</strong> Soit $\\mathbf{v}=(a,b)\\neq(0,0)$.<br>- Si $b = 0$ : $f(ta, 0) = 0 \\implies D_{(a,0)}f(0,0) = 0$.<br>- Si $b \\neq 0$ : $\\dfrac{f(ta,tb)}{t} = \\dfrac{t^4 a^3 b}{t(t^4 a^4 + t^2 b^2)} = \\dfrac{t a^3 b}{t^2 a^4 + b^2} \\xrightarrow[t\\to 0]{} \\dfrac{0}{b^2} = 0$.<br>Donc <strong>toutes</strong> les dérivées directionnelles en $(0,0)$ existent et sont nulles.</p>"
+            },
+            {
+              "title": "(3), (4) & (5) Échec sur y = x² et conclusion théorique",
+              "content": "<p>• <strong>(3)</strong> Si $f$ était différentiable en $(0,0)$, comme $\\partial_x f(0,0) = \\partial_y f(0,0) = 0$, sa différentielle serait l'application nulle $L = 0$.<br>• <strong>(4)</strong> Le long du chemin $y = x^2$ (avec $x \\neq 0$) :<br>$$\\frac{|f(x, x^2) - f(0,0) - 0|}{\\sqrt{x^2 + (x^2)^2}} = \\frac{|x^5| / (2x^4)}{|x|\\sqrt{1 + x^2}} = \\frac{1}{2\\sqrt{1 + x^2}} \\xrightarrow[x\\to 0]{} \\mathbf{\\frac{1}{2} \\neq 0}$$<br>Donc $f$ n'est <strong>pas différentiable</strong> en $(0,0)$.<br>• <strong>(5) Conclusion :</strong> La réciproque est <strong>fausse</strong> ! Même si $f$ est continue en $\\mathbf{a}$ et que l'application $\\mathbf{v} \\mapsto D_{\\mathbf{v}}f(\\mathbf{a})$ existe et est linéaire (ici identiquement nulle), $f$ n'est pas nécessairement différentiable en $\\mathbf{a}$.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s13_ex7",
+          "name": "TD 13 • Ex 7 : Prolongement par Continuité & Classe C¹ — sin(xy)/x ★ FİNAL",
+          "subtitle": "f(x,y) = sin(xy)/x (x ≠ 0), y (x = 0) için süreklilik, (0,b)'de türev ve C¹ ispatı",
+          "tag": "TD 13 • FİNAL",
+          "concepts": [
+            "differentiabilite_classe_c1",
+            "derivees_partielles_directionnelles"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 7 :</strong> Soit $f(x,y) = \\begin{cases} \\dfrac{\\sin(xy)}{x}, & \\text{si } x \\neq 0 \\\\ y, & \\text{si } x = 0 \\end{cases}$.<br>(1) Montrer que $f$ est continue sur $\\mathbb{R}^2$. (2) Calculer ses dérivées partielles en $(0,b)$, $b\\in\\mathbb{R}$. (3) Étudier la différentiabilité en $(0,b)$. (4) Montrer que $f \\in \\mathcal{C}^1(\\mathbb{R}^2)$.</p>",
+          "hint": "Altın eşitsizlik: |sin u - u| ≤ |u|³/6! Hem sürekliliği hem (0,b)'de diferansiyellenebilirliği y=0 vakasını ayırmadan tek hamlede bitirir!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) Continuité sur ℝ²",
+              "content": "<p>Sur $\\{x \\neq 0\\}$, $f$ est continue comme quotient de fonctions continues à dénominateur non nul. En un point $(0, b)$ :<br>Par l'inégalité de Taylor-Lagrange, $\\forall u \\in \\mathbb{R},\\; |\\sin u - u| \\le \\dfrac{|u|^3}{6}$. Donc pour $x \\neq 0$ :<br>$$|f(x,y) - y| = \\left|\\frac{\\sin(xy) - xy}{x}\\right| \\le \\frac{|xy|^3}{6|x|} = \\frac{x^2 |y|^3}{6}$$<br>Ainsi $|f(x,y) - f(0,b)| \\le |f(x,y) - y| + |y - b| \\le \\frac{x^2|y|^3}{6} + |y - b| \\xrightarrow[(x,y)\\to(0,b)]{} 0$.<br>Donc $f$ est <strong>continue sur $\\mathbb{R}^2$</strong>.</p>"
+            },
+            {
+              "title": "(2) & (3) Dérivées partielles et différentiabilité en (0,b)",
+              "content": "<p>• <strong>(2) Dérivées partielles en $(0,b)$ :</strong><br>$$\\frac{\\partial f}{\\partial x}(0,b) = \\lim_{h\\to 0} \\frac{\\frac{\\sin(hb)}{h} - b}{h} = \\lim_{h\\to 0} \\frac{\\sin(hb) - hb}{h^2} = \\mathbf{0}$$<br>(car $|\\sin(hb)-hb|/h^2 \\le |h||b|^3/6 \\to 0$).<br>$$\\frac{\\partial f}{\\partial y}(0,b) = \\lim_{k\\to 0} \\frac{f(0, b+k) - f(0,b)}{k} = \\lim_{k\\to 0} \\frac{(b+k) - b}{k} = \\mathbf{1}$$<br>• <strong>(3) Différentiabilité en $(0,b)$ :</strong> La différentielle candidate est $L(h,k) = 0\\cdot h + 1\\cdot k = k$.<br>On a $|f(h, b+k) - f(0,b) - k| = |f(h, b+k) - (b+k)|$. Pour $h = 0$ c'est $0$ ; pour $h \\neq 0$ :<br>$$\\frac{|f(h, b+k) - (b+k)|}{\\sqrt{h^2+k^2}} \\le \\frac{h^2 |b+k|^3}{6\\sqrt{h^2+k^2}} \\le \\frac{|h|\\,|b+k|^3}{6} \\xrightarrow[(h,k)\\to(0,0)]{} 0$$<br>Donc $f$ est <strong>différentiable en $(0,b)$</strong> et $df(0,b)(h,k) = k$.</p>"
+            },
+            {
+              "title": "(4) Preuve que f est de classe C¹ sur ℝ²",
+              "content": "<p>Pour $x \\neq 0$ :<br>$$\\frac{\\partial f}{\\partial x}(x,y) = \\frac{xy\\cos(xy) - \\sin(xy)}{x^2}, \\qquad \\frac{\\partial f}{\\partial y}(x,y) = \\cos(xy)$$<br>• Lorsque $(x,y) \\to (0,b)$, $\\partial_y f(x,y) = \\cos(xy) \\to \\cos(0) = 1 = \\partial_y f(0,b)$ (continue!).<br>• Pour $\\partial_x f(x,y)$, posons $u = xy \\to 0$. Comme $u\\cos u - \\sin u = u(1 - \\frac{u^2}{2} + o(u^2)) - (u - \\frac{u^3}{6} + o(u^3)) = -\\frac{u^3}{3} + o(u^3)$, la fonction $\\varphi(u) = \\frac{u\\cos u - \\sin u}{u^2}$ tend vers $0$ quand $u \\to 0$ (et $\\partial_x f(x,0) = 0$). Pour $x\\neq 0, y\\neq 0$ :<br>$$\\frac{\\partial f}{\\partial x}(x,y) = y^2 \\cdot \\frac{xy\\cos(xy) - \\sin(xy)}{(xy)^2} \\xrightarrow[(x,y)\\to(0,b)]{} b^2 \\cdot 0 = 0 = \\frac{\\partial f}{\\partial x}(0,b)$$<br>Les deux dérivées partielles sont continues sur tout $\\mathbb{R}^2$, donc $\\mathbf{f \\in \\mathcal{C}^1(\\mathbb{R}^2)}$ !</p>"
+            }
+          ]
+        },
+        {
+          "id": "s13_ex8",
+          "name": "TD 13 • Ex 8 : Température T(x,y,z), Directions Nulles & Approximation Affine",
+          "subtitle": "T(x,y,z) = 100/(1+x²+2y²+z²), P=(1,1,0) noktasında diferansiyel ve T(1.02, 0.99, 0.01)",
+          "tag": "TD 13 • UYGULAMA",
+          "concepts": [
+            "approximation_affine_plan_tangent",
+            "derivees_partielles_directionnelles"
+          ],
+          "enonce": "<p><strong>TD 13 • Exercice 8 :</strong> $T(x,y,z) = \\dfrac{100}{1 + x^2 + 2y^2 + z^2}$ et $P = (1,1,0)$.<br>(1) Calculer $dT(P)$. (2) Calculer $D_{\\mathbf{u}}T(P)$ pour $\\mathbf{u}=(1,-1,0)$ et $D_{\\mathbf{v}}T(P)$ pour $\\mathbf{v}=(2,1,1)$. (3) Déterminer les vecteurs non nuls $\\mathbf{w}$ tels que $D_{\\mathbf{w}}T(P) = 0$. (4) Donner une valeur approchée de $T(1.02, 0.99, 0.01)$.</p>",
+          "hint": "P=(1,1,0)'da payda 4 ve T(P)=25! T(1.02, 0.99, 0.01) için (h,k,ℓ) = (0.02, -0.01, 0.01) farkını hemen dT(P)'ye yaz.",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Différentielle dT(P) et dérivées directionnelles",
+              "content": "<p>Notons $D(x,y,z) = 1 + x^2 + 2y^2 + z^2$. En $P = (1,1,0)$, $D(P) = 4$ et $T(P) = \\frac{100}{4} = 25$.<br>$$\\frac{\\partial T}{\\partial x} = \\frac{-200x}{D^2} \\implies \\partial_x T(P) = -\\frac{200}{16} = -\\frac{25}{2} = -12.5$$<br>$$\\frac{\\partial T}{\\partial y} = \\frac{-400y}{D^2} \\implies \\partial_y T(P) = -\\frac{400}{16} = -25$$<br>$$\\frac{\\partial T}{\\partial z} = \\frac{-200z}{D^2} \\implies \\partial_z T(P) = 0$$<br>• <strong>(1)</strong> $dT(P)(h,k,\\ell) = \\mathbf{-\\dfrac{25}{2}h - 25k}$.<br>• <strong>(2)</strong> $D_{(1,-1,0)}T(P) = -12.5(1) - 25(-1) = \\mathbf{12.5 = \\frac{25}{2}}$, et $D_{(2,1,1)}T(P) = -12.5(2) - 25(1) + 0 = \\mathbf{-50}$.</p>"
+            },
+            {
+              "title": "(3) & (4) Directions nulles et approximation de T(1.02, 0.99, 0.01)",
+              "content": "<p>• <strong>(3)</strong> Pour $\\mathbf{w} = (w_1, w_2, w_3) \\neq \\mathbf{0}$ :<br>$$D_{\\mathbf{w}}T(P) = 0 \\iff -\\frac{25}{2}w_1 - 25w_2 = 0 \\iff w_1 = -2w_2 \\;\\; (w_3 \\in \\mathbb{R} \\text{ libre})$$<br>L'ensemble des solutions est $\\{\\mathbf{w} = (-2w_2, w_2, w_3) \\mid (w_2, w_3) \\in \\mathbb{R}^2 \\setminus \\{(0,0)\\}\\}$ (le plan vectoriel engendré par $(-2,1,0)$ et $(0,0,1)$, privé de $\\mathbf{0}$).<br>• <strong>(4)</strong> Posons $(h,k,\\ell) = (1.02 - 1, \\; 0.99 - 1, \\; 0.01 - 0) = (0.02, \\, -0.01, \\, 0.01)$.<br>$$T(1.02, 0.99, 0.01) \\approx T(P) + dT(P)(0.02, -0.01, 0.01) = 25 - 12.5(0.02) - 25(-0.01) = 25 - 0.25 + 0.25 = \\mathbf{25}$$<br><em>(Remarque : le vecteur déplacement $(0.02, -0.01, 0.01)$ vérifie $h = -2k$, il est donc orthogonal au gradient — la variation au premier ordre est exactement nulle !)</em></p>"
+            }
+          ]
+        }
+      ]
+    },
+    "seriler_mod14": {
+      "id": "seriler_mod14",
+      "title": "Modül 14: TD 14 - Matrice Jacobienne, Gradient, Plan Tangent & Classe C¹ ★ FİNAL",
+      "shortTitle": "TD-14: Jakobiyen, Gradyan & Teğet ★ FİNAL",
+      "badge": "TD 14 • SON TD",
+      "breadcrumb": "MAT201 > Modül 14 > TD 14 ★ FİNAL",
+      "description": "16 Aralık tarihli SON TD tüm 8 alıştırma: Gradyan & Jakobiyen (Ex 1–2), birim vektörle yönlü türev karşılaştırması (Ex 3), karşı-örnekler (Ex 4), diferansiyellenebilir ama C¹ olmayan x²sin(1/x)+y² (Ex 5), afin yaklaşım & teğet düzlem (Ex 6–7) ve metal plaka gradyan/seviye eğrisi analizi (Ex 8).",
+      "concepts": [
+        "matrice_jacobienne_gradient",
+        "approximation_affine_plan_tangent",
+        "differentiabilite_classe_c1"
+      ],
+      "theoryPages": [
+        {
+          "title": "1. Jakobiyen, Gradyan & Teğet Düzlem Formül Kartı (TD 14)",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(139,92,246,0.14), rgba(236,72,153,0.12)); border-left: 4px solid var(--accent-purple); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ FİNAL KONUSU 2 (SON TD!) — TD 14 : Jacobienne, Gradient, Plan Tangent &amp; Contre-Exemple C¹</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">16 Aralık tarihli SON TD'nin tüm 8 sorusu + Gradyan, Teğet Düzlem ve $x^2\\sin(1/x)+y^2$ tuzağı.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ GRADYAN, TEĞET DÜZLEM &amp; JAKOBİYEN FORMÜL KARTI (TD 14)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Jakobiyen Matrisi ($f : \\mathbb{R}^n \\to \\mathbb{R}^p$):</strong> Satırlar bileşenler ($f_1, \\dots, f_p$), sütunlar değişkenler ($x_1, \\dots, x_n$): $J_f(\\mathbf{a}) \\in \\mathcal{M}_{p,n}(\\mathbb{R})$ ve $d_{\\mathbf{a}}f(\\mathbf{v}) = J_f(\\mathbf{a})\\mathbf{v}$.</li>\n      <li><strong>Birim Vektör Farkı (Ex 3 &amp; Ex 8):</strong> Rastgele $\\mathbf{v}$ için $D_{\\mathbf{v}}f(\\mathbf{a}) = \\|\\mathbf{v}\\| \\, D_{\\mathbf{u}}f(\\mathbf{a})$ ($\\mathbf{u} = \\mathbf{v}/\\|\\mathbf{v}\\|$). <em>Birim uzunluk başına gerçek değişim oranı</em> $D_{\\mathbf{u}}f(\\mathbf{a}) = \\nabla f(\\mathbf{a}) \\cdot \\mathbf{u}$'dur!</li>\n      <li><strong>Gradyanın 3 Geometrik Özelliği (Ex 8):</strong>\n        <ol>\n          <li><strong>En hızlı artış birim yönü:</strong> $\\mathbf{u}_+ = +\\dfrac{\\nabla f(\\mathbf{a})}{\\|\\nabla f(\\mathbf{a})\\|}$ (oran: $+\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>En hızlı azalış birim yönü:</strong> $\\mathbf{u}_- = -\\dfrac{\\nabla f(\\mathbf{a})}{\\|\\nabla f(\\mathbf{a})\\|}$ (oran: $-\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>1. mertebeden sıfır değişim yönleri:</strong> $\\nabla f(\\mathbf{a}) \\cdot \\mathbf{u} = 0$ (seviye eğrisine <strong>teğet</strong>, gradyana <strong>dik</strong>!).</li>\n        </ol>\n      </li>\n      <li><strong>Afin Yaklaşım &amp; Teğet Düzlem (Ex 6–7):</strong>\n        $$T_{\\mathbf{a}}f(x,y) = f(a,b) + \\partial_x f(a,b)(x-a) + \\partial_y f(a,b)(y-b), \\qquad \\mathbf{N} = \\big(\\partial_x f(a,b),\\; \\partial_y f(a,b),\\; -1\\big)$$\n      </li>\n    </ul>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ TD 14'ÜN EN BÜYÜK TEORİK TUZAĞI (Ex 5): Diferansiyellenebilir ≠ C¹ !</div>\n  <div class=\"theory-box-body\">\n    $f(x,y) = x^2\\sin(1/x) + y^2$ ($x\\neq 0$), $y^2$ ($x=0$) fonksiyonu <strong>$(0,0)$ dahil tüm $\\mathbb{R}^2$'de DİFERANSİYELLENEBİLİRDİR</strong>, ama $\\partial_x f(x,0) = 2x\\sin(1/x) - \\cos(1/x)$ salınım yaptığı için $x\\to 0$'da limiti yoktur $\\implies$ <strong>$\\mathcal{C}^1$ DEĞİLDİR!</strong>\n  </div>\n</div>\n"
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(139,92,246,0.14), rgba(236,72,153,0.12)); border-left: 4px solid var(--accent-purple); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">★ FİNAL KONUSU 2 (SON TD!) — TD 14 : Jacobienne, Gradient, Plan Tangent &amp; Contre-Exemple C¹</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">16 Aralık tarihli SON TD'nin tüm 8 sorusu + Gradyan, Teğet Düzlem ve $x^2\\sin(1/x)+y^2$ tuzağı.</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">⭐ GRADYAN, TEĞET DÜZLEM &amp; JAKOBİYEN FORMÜL KARTI (TD 14)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Jakobiyen Matrisi ($f : \\mathbb{R}^n \\to \\mathbb{R}^p$):</strong> Satırlar bileşenler ($f_1, \\dots, f_p$), sütunlar değişkenler ($x_1, \\dots, x_n$): $J_f(\\mathbf{a}) \\in \\mathcal{M}_{p,n}(\\mathbb{R})$ ve $d_{\\mathbf{a}}f(\\mathbf{v}) = J_f(\\mathbf{a})\\mathbf{v}$.</li>\n      <li><strong>Birim Vektör Farkı (Ex 3 &amp; Ex 8):</strong> Rastgele $\\mathbf{v}$ için $D_{\\mathbf{v}}f(\\mathbf{a}) = \\|\\mathbf{v}\\| \\, D_{\\mathbf{u}}f(\\mathbf{a})$ ($\\mathbf{u} = \\mathbf{v}/\\|\\mathbf{v}\\|$). <em>Birim uzunluk başına gerçek değişim oranı</em> $D_{\\mathbf{u}}f(\\mathbf{a}) = \\nabla f(\\mathbf{a}) \\cdot \\mathbf{u}$'dur!</li>\n      <li><strong>Gradyanın 3 Geometrik Özelliği (Ex 8):</strong>\n        <ol>\n          <li><strong>En hızlı artış birim yönü:</strong> $\\mathbf{u}_+ = +\\dfrac{\\nabla f(\\mathbf{a})}{\\|\\nabla f(\\mathbf{a})\\|}$ (oran: $+\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>En hızlı azalış birim yönü:</strong> $\\mathbf{u}_- = -\\dfrac{\\nabla f(\\mathbf{a})}{\\|\\nabla f(\\mathbf{a})\\|}$ (oran: $-\\|\\nabla f(\\mathbf{a})\\|$).</li>\n          <li><strong>1. mertebeden sıfır değişim yönleri:</strong> $\\nabla f(\\mathbf{a}) \\cdot \\mathbf{u} = 0$ (seviye eğrisine <strong>teğet</strong>, gradyana <strong>dik</strong>!).</li>\n        </ol>\n      </li>\n      <li><strong>Afin Yaklaşım &amp; Teğet Düzlem (Ex 6–7):</strong>\n        $$T_{\\mathbf{a}}f(x,y) = f(a,b) + \\partial_x f(a,b)(x-a) + \\partial_y f(a,b)(y-b), \\qquad \\mathbf{N} = \\big(\\partial_x f(a,b),\\; \\partial_y f(a,b),\\; -1\\big)$$\n      </li>\n    </ul>\n  </div>\n</div>\n\n<div class=\"theory-box alert\">\n  <div class=\"theory-box-title\">⚠️ TD 14'ÜN EN BÜYÜK TEORİK TUZAĞI (Ex 5): Diferansiyellenebilir ≠ C¹ !</div>\n  <div class=\"theory-box-body\">\n    $f(x,y) = x^2\\sin(1/x) + y^2$ ($x\\neq 0$), $y^2$ ($x=0$) fonksiyonu <strong>$(0,0)$ dahil tüm $\\mathbb{R}^2$'de DİFERANSİYELLENEBİLİRDİR</strong>, ama $\\partial_x f(x,0) = 2x\\sin(1/x) - \\cos(1/x)$ salınım yaptığı için $x\\to 0$'da limiti yoktur $\\implies$ <strong>$\\mathcal{C}^1$ DEĞİLDİR!</strong>\n  </div>\n</div>\n",
+      "exercises": [
+        {
+          "id": "s14_ex1",
+          "name": "TD 14 • Ex 1 : Dérivées Partielles, Classe C¹, Gradient & Jacobienne",
+          "subtitle": "f(x,y,z) = x e^(yz) + sin(xz)",
+          "tag": "TD 14 • FİNAL",
+          "concepts": [
+            "matrice_jacobienne_gradient"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 1 :</strong> Considérons $f : \\mathbb{R}^3 \\to \\mathbb{R}$ définie par $f(x,y,z) = xe^{yz} + \\sin(xz)$.<br>(1) Calculer les dérivées partielles de $f$. (2) Justifier que $f \\in \\mathcal{C}^1(\\mathbb{R}^3)$. (3) Déterminer son gradient et sa matrice jacobienne.</p>",
+          "hint": "Skaler fonksiyonlarda (ℝ³ → ℝ) Jakobiyen matrisi 1×3 satır matrisidir; gradyan ise aynı 3 kısmi türevden oluşan vektördür.",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Dérivées partielles et classe C¹",
+              "content": "<p>$$\\frac{\\partial f}{\\partial x}(x,y,z) = e^{yz} + z\\cos(xz), \\qquad \\frac{\\partial f}{\\partial y}(x,y,z) = xze^{yz}, \\qquad \\frac{\\partial f}{\\partial z}(x,y,z) = xye^{yz} + x\\cos(xz)$$<br>Ces trois dérivées partielles sont obtenues par sommes, produits et compositions de fonctions continues sur $\\mathbb{R}^3$ (polynômes, exponentielle, cosinus). Elles sont donc continues sur $\\mathbb{R}^3$, d'où $\\mathbf{f \\in \\mathcal{C}^1(\\mathbb{R}^3)}$.</p>"
+            },
+            {
+              "title": "(3) Gradient et matrice jacobienne",
+              "content": "<p>• <strong>Gradient :</strong><br>$$\\nabla f(x,y,z) = \\big(e^{yz} + z\\cos(xz), \\; xze^{yz}, \\; xye^{yz} + x\\cos(xz)\\big)$$<br>• <strong>Matrice jacobienne</strong> ($\\in \\mathcal{M}_{1,3}(\\mathbb{R})$) :<br>$$J_f(x,y,z) = \\begin{pmatrix} e^{yz} + z\\cos(xz) & xze^{yz} & xye^{yz} + x\\cos(xz) \\end{pmatrix}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s14_ex2",
+          "name": "TD 14 • Ex 2 : Matrice Jacobienne 2×3 & Différentielle Vectorielle",
+          "subtitle": "f(x,y,z) = (xy + z², x e^z) için J_f(a), d_a f(v) ve D_v f(1,0,1)",
+          "tag": "TD 14 • FİNAL",
+          "concepts": [
+            "matrice_jacobienne_gradient",
+            "differentiabilite_classe_c1"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 2 :</strong> Soit $f : \\mathbb{R}^3 \\to \\mathbb{R}^2$ définie par $f(x,y,z) = (xy + z^2, \\, xe^z)$.<br>(1) Justifier que $f$ est différentiable sur $\\mathbb{R}^3$. (2) Déterminer $J_f(\\mathbf{a})$ en $\\mathbf{a}=(a,b,c)$. (3) Donner $d_{\\mathbf{a}}f(\\mathbf{v})$ pour $\\mathbf{v}=(v_1,v_2,v_3)$. (4) Calculer $D_{(1,2,-1)}f(1,0,1)$.</p>",
+          "hint": "2 bileşen, 3 değişken ⟹ Jakobiyen 2×3 matris! 1. satır (xy+z²)'nin kısmi türevleri, 2. satır (xe^z)'nin kısmi türevleri.",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Différentiabilité et matrice jacobienne",
+              "content": "<p>Les composantes $f_1(x,y,z) = xy + z^2$ et $f_2(x,y,z) = xe^z$ ont des dérivées partielles continues partout sur $\\mathbb{R}^3$, donc $f \\in \\mathcal{C}^1(\\mathbb{R}^3)$, et par conséquent $f$ est <strong>différentiable sur $\\mathbb{R}^3$</strong>.<br>En $\\mathbf{a} = (a,b,c)$ :<br>$$J_f(a,b,c) = \\begin{pmatrix} \\partial_x f_1 & \\partial_y f_1 & \\partial_z f_1 \\\\ \\partial_x f_2 & \\partial_y f_2 & \\partial_z f_2 \\end{pmatrix}_{(a,b,c)} = \\mathbf{\\begin{pmatrix} b & a & 2c \\\\ e^c & 0 & a e^c \\end{pmatrix}}$$</p>"
+            },
+            {
+              "title": "(3) & (4) Expression de d_a f(v) et calcul en (1,0,1)",
+              "content": "<p>• Pour $\\mathbf{v} = (v_1, v_2, v_3) \\in \\mathbb{R}^3$ :<br>$$d_{\\mathbf{a}}f(\\mathbf{v}) = J_f(\\mathbf{a})\\begin{pmatrix} v_1 \\\\ v_2 \\\\ v_3 \\end{pmatrix} = \\mathbf{\\big(b v_1 + a v_2 + 2c v_3, \\; e^c v_1 + a e^c v_3\\big)}$$<br>• En $\\mathbf{a} = (1,0,1)$ et $\\mathbf{v} = (1,2,-1)$ :<br>$$D_{(1,2,-1)}f(1,0,1) = d_{(1,0,1)}f(1,2,-1) = \\big(0(1) + 1(2) + 2(-1), \\; e(1) + e(-1)\\big) = \\mathbf{(0, 0)}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s14_ex3",
+          "name": "TD 14 • Ex 3 : Dérivée Directionnelle — Vecteur Quelconque v vs Vecteur Unitaire u",
+          "subtitle": "f(x,y) = x²y + xy², a=(1,2), v=(3,-4) ve geometrik yorum",
+          "tag": "TD 14 • FİNAL",
+          "concepts": [
+            "derivees_partielles_directionnelles",
+            "matrice_jacobienne_gradient"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 3 :</strong> Soit $f(x,y) = x^2y + xy^2$, $\\mathbf{a}=(1,2)$ et $\\mathbf{v}=(3,-4)$.<br>(1) Calculer $D_{\\mathbf{v}}f(\\mathbf{a})$ par la définition. (2) Justifier la différentiabilité et déterminer $d_{\\mathbf{a}}f$. (3) Retrouver $D_{\\mathbf{v}}f(\\mathbf{a})$ via $d_{\\mathbf{a}}f$. (4) Déterminer le vecteur unitaire $\\mathbf{u}$ de même sens que $\\mathbf{v}$ et calculer $D_{\\mathbf{u}}f(\\mathbf{a})$. (5) Comparer et interpréter géométriquement.</p>",
+          "hint": "‖v‖ = √(3²+(-4)²) = 5! D_v f(a) = ‖v‖ D_u f(a) bağlantısını ve birim mesafe başına eğim yorumunu mutlaka yaz!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) Calcul par la définition",
+              "content": "<p>On a $f(1,2) = 1^2(2) + 1(2^2) = 6$, et :<br>$$\\begin{aligned} f(1+3t, 2-4t) &= (1+3t)(2-4t)\\big[(1+3t)+(2-4t)\\big] \\\\ &= (2 + 2t - 12t^2)(3 - t) = 6 + 4t - 38t^2 + 12t^3 \\end{aligned}$$<br>Donc :<br>$$D_{\\mathbf{v}}f(1,2) = \\lim_{t\\to 0} \\frac{f(1+3t, 2-4t) - 6}{t} = \\lim_{t\\to 0}(4 - 38t + 12t^2) = \\mathbf{4}$$</p>"
+            },
+            {
+              "title": "(2), (3), (4) & (5) Différentielle, vecteur unitaire u et interprétation",
+              "content": "<p>• <strong>(2)</strong> $f$ est polynomiale donc de classe $\\mathcal{C}^1$ (différentiable) sur $\\mathbb{R}^2$.<br>$\\partial_x f(x,y) = 2xy + y^2 \\implies \\partial_x f(1,2) = 8$, et $\\partial_y f(x,y) = x^2 + 2xy \\implies \\partial_y f(1,2) = 5$.<br>Donc $d_{(1,2)}f(h,k) = \\mathbf{8h + 5k}$.<br>• <strong>(3)</strong> $D_{\\mathbf{v}}f(1,2) = d_{(1,2)}f(3,-4) = 8(3) + 5(-4) = 24 - 20 = \\mathbf{4}$.<br>• <strong>(4)</strong> $\\|\\mathbf{v}\\| = \\sqrt{3^2 + (-4)^2} = 5$, donc $\\mathbf{u} = \\frac{\\mathbf{v}}{5} = \\left(\\frac{3}{5}, -\\frac{4}{5}\\right)$ et :<br>$$D_{\\mathbf{u}}f(1,2) = \\frac{1}{5}D_{\\mathbf{v}}f(1,2) = \\mathbf{\\frac{4}{5} = 0.8}$$<br>• <strong>(5) Comparaison &amp; Interprétation :</strong> $D_{\\mathbf{v}}f(\\mathbf{a}) = \\|\\mathbf{v}\\| D_{\\mathbf{u}}f(\\mathbf{a}) = 5 D_{\\mathbf{u}}f(\\mathbf{a})$. Géométriquement, $D_{\\mathbf{u}}f(1,2) = 0.8 > 0$ représente la <strong>pente réelle</strong> (taux de variation par unité de longueur) de la surface $z = f(x,y)$ en $(1,2)$ dans la direction $\\mathbf{u}$ : la fonction croît à raison de $0.8$ unité par unité de distance parcourue. $D_{\\mathbf{v}}f(1,2) = 4$ est multiplié par la norme (vitesse) $\\|\\mathbf{v}\\| = 5$.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s14_ex4",
+          "name": "TD 14 • Ex 4 : Comparaison de Deux Contre-Exemples — x³y/(x⁶+y²) vs x²y/(x²+y²)",
+          "subtitle": "Süreklilik, kısmi/yönlü türevler ve diferansiyellenebilirlik karşılaştırması",
+          "tag": "TD 14 • KLASİK TUZAK",
+          "concepts": [
+            "differentiabilite_classe_c1",
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 4 :</strong> Étudier en $(0,0)$ continuité, dérivées partielles, dérivées directionnelles et différentiabilité pour :<br>$f(x,y) = \\dfrac{x^3y}{x^6+y^2}$ et $g(x,y) = \\dfrac{x^2y}{x^2+y^2}$ ($(x,y)\\neq(0,0)$, nulles en $(0,0)$). Quelles conclusions en tirer ?</p>",
+          "hint": "f için y = x³ yolu f(x,x³) = 1/2 ≠ 0 verir (sürekli değil!), ama TÜM yönlü türevleri 0'dır! g ise süreklidir ama yönlü türevi lineer değildir!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Étude de f(x,y) = x³y / (x⁶ + y²)",
+              "content": "<p>(1) <strong>NON continue en $(0,0)$ :</strong> Le long de la courbe $y = x^3$ ($x \\neq 0$), $f(x, x^3) = \\dfrac{x^6}{x^6+x^6} = \\dfrac{1}{2} \\neq 0 = f(0,0)$.<br>(2) <strong>Dérivées partielles :</strong> $f(t,0) = f(0,t) = 0 \\implies \\partial_x f(0,0) = \\partial_y f(0,0) = 0$.<br>(3) <strong>Dérivées directionnelles :</strong> Pour $\\mathbf{v}=(v_1,v_2)\\neq(0,0)$ : si $v_2 = 0$, c'est $0$ ; si $v_2 \\neq 0$ :<br>$$\\frac{f(tv_1, tv_2)}{t} = \\frac{t^4 v_1^3 v_2}{t(t^6 v_1^6 + t^2 v_2^2)} = \\frac{t v_1^3 v_2}{t^4 v_1^6 + v_2^2} \\xrightarrow[t\\to 0]{} \\mathbf{0}$$<br>Toutes les dérivées directionnelles existent et valent $0$ !<br>(4) <strong>NON différentiable en $(0,0)$</strong> (car non continue en $(0,0)$).</p>"
+            },
+            {
+              "title": "Étude de g(x,y) = x²y / (x² + y²) et conclusions",
+              "content": "<p>• Pour $g$ (cf. TD 13 Ex 5) : (1) <strong>Continue</strong> ($|g(x,y)| \\le |y| \\to 0$), (2) $\\partial_x g(0,0) = \\partial_y g(0,0) = 0$, (3) $D_{(v_1,v_2)}g(0,0) = \\dfrac{v_1^2 v_2}{v_1^2 + v_2^2}$ existe pour tout $\\mathbf{v}\\neq \\mathbf{0}$, (4) <strong>NON différentiable</strong> car $\\mathbf{v} \\mapsto D_{\\mathbf{v}}g(0,0)$ n'est pas linéaire ($D_{(1,1)}g(0,0) = 1/2 \\neq 0$).<br>• <strong>Conclusions :</strong><br>1. L'existence de toutes les dérivées directionnelles (même toutes nulles, cas de $f$) <strong>n'implique même pas la continuité</strong>.<br>2. La continuité + l'existence de toutes les dérivées directionnelles (cas de $g$) <strong>n'impliquent pas la différentiabilité</strong>.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s14_ex5",
+          "name": "TD 14 • Ex 5 : Contre-Exemple #3 — Différentiable en (0,0) MAIS PAS de Classe C¹ ! ★ FİNAL",
+          "subtitle": "f(x,y) = x² sin(1/x) + y² (x ≠ 0), y² (x = 0)",
+          "tag": "TD 14 • ÇOK ÖNEMLİ",
+          "concepts": [
+            "differentiabilite_classe_c1"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 5 :</strong> Soit $f(x,y) = \\begin{cases} x^2\\sin(1/x) + y^2, & x \\neq 0 \\\\ y^2, & x = 0 \\end{cases}$.<br>(1) Calculer les dérivées partielles en tout point de $\\mathbb{R}^2$. (2) Si $f$ est différentiable en $(0,0)$, quelle doit être sa différentielle ? (3) Montrer par la définition que $f$ est différentiable en $(0,0)$. (4) Étudier la continuité des dérivées partielles en $(0,0)$. (5) $f$ est-elle de classe $\\mathcal{C}^1$ sur $\\mathbb{R}^2$ ?</p>",
+          "hint": "Tanım testinde |x² sin(1/x) + y²| ≤ x² + y² yazıp √(x²+y²)'ye bölünce doğrudan √(h²+k²) → 0 çıkar! Ama ∂f/∂x'teki -cos(1/x) terimi 0'da süreksizdir!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Dérivées partielles sur ℝ² et différentielle candidate",
+              "content": "<p>• Pour $x \\neq 0$ :<br>$$\\frac{\\partial f}{\\partial x}(x,y) = 2x\\sin\\left(\\frac{1}{x}\\right) - \\cos\\left(\\frac{1}{x}\\right), \\qquad \\frac{\\partial f}{\\partial y}(x,y) = 2y$$<br>• Pour $x = 0$ (par la définition) :<br>$$\\frac{\\partial f}{\\partial x}(0,y) = \\lim_{h\\to 0} \\frac{(h^2\\sin(1/h) + y^2) - y^2}{h} = \\lim_{h\\to 0} h\\sin\\left(\\frac{1}{h}\\right) = 0, \\qquad \\frac{\\partial f}{\\partial y}(0,y) = 2y$$<br>• <strong>(2)</strong> En $(0,0)$, $\\partial_x f(0,0) = 0$ et $\\partial_y f(0,0) = 0$, donc si $f$ est différentiable en $(0,0)$, sa différentielle est nécessairement $\\mathbf{d_{(0,0)}f = 0}$.</p>"
+            },
+            {
+              "title": "(3), (4) & (5) Différentiabilité en (0,0) mais échec de la classe C¹",
+              "content": "<p>• <strong>(3) Différentiable en $(0,0)$ :</strong> Pour tout $(h,k) \\neq (0,0)$ (que $h=0$ ou $h\\neq 0$, puisque $|\\sin(1/h)| \\le 1$) :<br>$$|f(h,k) - f(0,0) - 0| \\le h^2 + k^2 \\implies 0 \\le \\frac{|f(h,k) - f(0,0) - 0|}{\\sqrt{h^2+k^2}} \\le \\sqrt{h^2+k^2} \\xrightarrow[(h,k)\\to(0,0)]{} 0$$<br>Donc $f$ est <strong>différentiable en $(0,0)$</strong> (et même sur tout $\\mathbb{R}^2$ !).<br>• <strong>(4) Continuité des dérivées partielles :</strong> $\\partial_y f(x,y) = 2y$ est continue en $(0,0)$. En revanche, le long de $y = 0$ ($x \\neq 0$), $\\partial_x f(x,0) = 2x\\sin(1/x) - \\cos(1/x)$ n'admet <strong>pas de limite</strong> quand $x \\to 0$ (car $2x\\sin(1/x)\\to 0$ mais $\\cos(1/x)$ oscille entre $-1$ et $1$). Donc $\\partial_x f$ n'est <strong>pas continue</strong> en $(0,0)$.<br>• <strong>(5) Conclusion :</strong> $f$ n'est <strong>pas de classe $\\mathcal{C}^1$</strong> sur $\\mathbb{R}^2$ (la réciproque « différentiable $\\implies \\mathcal{C}^1$ » est fausse !).</p>"
+            }
+          ]
+        },
+        {
+          "id": "s14_ex6",
+          "name": "TD 14 • Ex 6 : Approximation Affine de ln(x² + y²)",
+          "subtitle": "Tanım kümesi, (1,1)'de diferansiyel, T_a f ve ln((1.02)² + (0.99)²) tahmini",
+          "tag": "TD 14 • FİNAL",
+          "concepts": [
+            "approximation_affine_plan_tangent"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 6 :</strong> Considérons $f(x,y) = \\ln(x^2+y^2)$.<br>(1) Déterminer $D_f$ et justifier la différentiabilité. (2) Déterminer $d_{(1,1)}f$. (3) Déterminer son approximation affine $T_{\\mathbf{a}}f$. (4) En déduire une valeur approchée de $\\ln((1.02)^2 + (0.99)^2)$.</p>",
+          "hint": "x² + y² > 0 ⟺ (x,y) ≠ (0,0)! (1,1)'de her iki kısmi türev tam 1 çıkar: çok temiz hesap!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1) & (2) Domaine et différentielle en (1,1)",
+              "content": "<p>• <strong>(1)</strong> $x^2 + y^2 > 0 \\iff (x,y) \\neq (0,0)$, donc $D_f = \\mathbb{R}^2 \\setminus \\{(0,0)\\}$ (ouvert). Comme composition de $(x,y)\\mapsto x^2+y^2$ (de classe $\\mathcal{C}^1$ à valeurs $>0$) et de $\\ln$ ($\\mathcal{C}^1$ sur $]0,+\\infty[$), $f \\in \\mathcal{C}^1(D_f)$, donc $f$ est <strong>différentiable sur $D_f$</strong>.<br>• <strong>(2)</strong> $\\dfrac{\\partial f}{\\partial x} = \\dfrac{2x}{x^2+y^2}$ et $\\dfrac{\\partial f}{\\partial y} = \\dfrac{2y}{x^2+y^2}$. En $\\mathbf{a}=(1,1)$ : $\\partial_x f(1,1) = 1$, $\\partial_y f(1,1) = 1$.<br>$$d_{(1,1)}f(h,k) = \\mathbf{h + k}$$</p>"
+            },
+            {
+              "title": "(3) & (4) Approximation affine et estimation numérique",
+              "content": "<p>• <strong>(3)</strong> Avec $f(1,1) = \\ln 2$ :<br>$$T_{(1,1)}f(x,y) = f(1,1) + (x-1) + (y-1) = \\mathbf{\\ln 2 + x + y - 2}$$<br>• <strong>(4)</strong> Pour $(x,y) = (1.02, 0.99)$, on a $(h,k) = (0.02, -0.01)$ :<br>$$\\ln\\big((1.02)^2 + (0.99)^2\\big) \\approx \\ln 2 + 0.02 - 0.01 = \\mathbf{\\ln 2 + 0.01} \\approx 0.6931 + 0.01 = \\mathbf{0.7031}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s14_ex7",
+          "name": "TD 14 • Ex 7 : Gradient, Plan Tangent & Vecteur Normal",
+          "subtitle": "f(x,y) = x²y² - x, P=(2,1,2) teğet düzlemi ve f(1.9, 1.1) tahmini",
+          "tag": "TD 14 • FİNAL",
+          "concepts": [
+            "approximation_affine_plan_tangent",
+            "matrice_jacobienne_gradient"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 7 :</strong> Soit $f(x,y) = x^2y^2 - x$.<br>(1) Calculer $\\nabla f(2,1)$. (2) Déterminer l'équation du plan tangent au graphe en $P=(2,1,2)$. (3) Donner un vecteur normal à ce plan. (4) Utiliser l'approximation affine pour estimer $f(1.9, 1.1)$.</p>",
+          "hint": "Teğet düzlem: z = f(2,1) + ∂_x f(2,1)(x-2) + ∂_y f(2,1)(y-1). Normal vektör için hepsini tek tarafa topla: ax + by - z = d ⟹ N = (a, b, -1)!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1), (2) & (3) Gradient, plan tangent et vecteur normal",
+              "content": "<p>• <strong>(1)</strong> $\\partial_x f(x,y) = 2xy^2 - 1$ et $\\partial_y f(x,y) = 2x^2y$. En $(2,1)$ : $f(2,1) = 4 - 2 = 2$ et :<br>$$\\nabla f(2,1) = \\mathbf{(3, 8)}$$<br>• <strong>(2) Plan tangent en $P=(2,1,2)$ :</strong><br>$$z = 2 + 3(x - 2) + 8(y - 1) \\iff \\mathbf{z = 3x + 8y - 12} \\iff 3x + 8y - z = 12$$<br>• <strong>(3) Vecteur normal :</strong> $\\mathbf{N} = \\mathbf{(3, 8, -1)}$ (ou tout multiple non nul, par ex. $(-3, -8, 1)$).</p>"
+            },
+            {
+              "title": "(4) Estimation de f(1.9, 1.1)",
+              "content": "<p>Avec $(h,k) = (1.9 - 2, \\; 1.1 - 1) = (-0.1, \\; 0.1)$ :<br>$$f(1.9, 1.1) \\approx 2 + 3(-0.1) + 8(0.1) = 2 - 0.3 + 0.8 = \\mathbf{2.5}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s14_ex8",
+          "name": "TD 14 • Ex 8 : Plaque Métallique — Gradient, Courbe de Niveau & Mouvement Tangent ★ FİNAL",
+          "subtitle": "T(x,y) = 100 - x² - 2y², A=(2,3) — en hızlı artış/azalış, elips ve teğet boyunca sabitlik testi",
+          "tag": "TD 14 • ÇOK ÖNEMLİ",
+          "concepts": [
+            "matrice_jacobienne_gradient",
+            "lignes_niveau_domaine"
+          ],
+          "enonce": "<p><strong>TD 14 • Exercice 8 :</strong> $T(x,y) = 100 - x^2 - 2y^2$ au point $A = (2,3)$.<br>(1) Température et gradient en $A$. (2) Directions unitaires de plus forte croissance et décroissance. (3) Taux de variation correspondants. (4) Directions unitaires de variation nulle au 1er ordre. (5)-(6) Courbe de niveau passant par $A$ et disposition géométrique. (7) Si l'on se déplace en ligne droite suivant une de ces directions nulles, $T$ reste-t-elle constante ? Justifier par un calcul.</p>",
+          "hint": "7. şık muhteşem sınav sorusu! Teğet doğru γ(t) = A + t·w boyunca T(γ(t))'yi açtığında t'li terim 0 olur (1. mertebeden sabit!), AMA -11t²/10 terimi kalır ⟹ sıcaklık azalır!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(1), (2) & (3) Gradient, directions extrêmes et taux de variation",
+              "content": "<p>• <strong>(1)</strong> $T(2,3) = 100 - 4 - 18 = \\mathbf{78}$. $\\nabla T(x,y) = (-2x, -4y) \\implies \\nabla T(2,3) = \\mathbf{(-4, -12)}$.<br>Sa norme vaut $\\|\\nabla T(A)\\| = \\sqrt{16 + 144} = \\sqrt{160} = \\mathbf{4\\sqrt{10}}$.<br>• <strong>(2) Directions unitaires :</strong><br>- Plus forte croissance : $\\mathbf{u}_+ = \\dfrac{\\nabla T(A)}{\\|\\nabla T(A)\\|} = \\mathbf{\\left(-\\dfrac{1}{\\sqrt{10}}, \\; -\\dfrac{3}{\\sqrt{10}}\\right)}$.<br>- Plus forte décroissance : $\\mathbf{u}_- = -\\mathbf{u}_+ = \\mathbf{\\left(\\dfrac{1}{\\sqrt{10}}, \\; \\dfrac{3}{\\sqrt{10}}\\right)}$.<br>• <strong>(3) Taux de variation :</strong> $D_{\\mathbf{u}_+}T(A) = \\mathbf{+4\\sqrt{10}}$ et $D_{\\mathbf{u}_-}T(A) = \\mathbf{-4\\sqrt{10}}$.</p>"
+            },
+            {
+              "title": "(4), (5) & (6) Directions nulles et courbe de niveau",
+              "content": "<p>• <strong>(4) Variation nulle au 1er ordre :</strong> $\\mathbf{w} = (w_1, w_2)$ unitaire orthogonal à $(-4, -12) \\iff -4w_1 - 12w_2 = 0 \\iff w_1 = -3w_2$. Avec $w_1^2+w_2^2 = 1 \\implies 10w_2^2 = 1$ :<br>$$\\mathbf{w}_1 = \\left(\\frac{3}{\\sqrt{10}}, \\; -\\frac{1}{\\sqrt{10}}\\right), \\qquad \\mathbf{w}_2 = \\left(-\\frac{3}{\\sqrt{10}}, \\; \\frac{1}{\\sqrt{10}}\\right)$$<br>• <strong>(5)-(6) Courbe de niveau $L_{78}$ :</strong> $100 - x^2 - 2y^2 = 78 \\iff \\mathbf{\\dfrac{x^2}{22} + \\dfrac{y^2}{11} = 1}$. C'est une <strong>ellipse</strong> centrée à l'origine, de demi-axes $\\sqrt{22}$ (horizontal) et $\\sqrt{11}$ (vertical). En $A=(2,3)$, $\\nabla T(A) = (-4,-12)$ est normal à l'ellipse et pointe vers l'intérieur (vers $(0,0)$ où $T=100$ est max) ; $\\mathbf{w}_1, \\mathbf{w}_2$ sont tangents à l'ellipse.</p>"
+            },
+            {
+              "title": "(7) Déplacement en ligne droite le long de la tangente : T reste-t-elle constante ?",
+              "content": "<p>Paramétrons la droite passant par $A$ de direction $\\mathbf{w}_1$ : $\\gamma(t) = \\left(2 + \\frac{3t}{\\sqrt{10}}, \\; 3 - \\frac{t}{\\sqrt{10}}\\right)$. Calculons $T(\\gamma(t))$ :<br>$$\\begin{aligned} T(\\gamma(t)) &= 100 - \\left(2 + \\frac{3t}{\\sqrt{10}}\\right)^2 - 2\\left(3 - \\frac{t}{\\sqrt{10}}\\right)^2 \\\\ &= 100 - \\left(4 + \\frac{12t}{\\sqrt{10}} + \\frac{9t^2}{10}\\right) - 2\\left(9 - \\frac{6t}{\\sqrt{10}} + \\frac{t^2}{10}\\right) \\\\ &= \\mathbf{78 - \\frac{11}{10}t^2} \\end{aligned}$$<br><strong>Réponse : NON !</strong> Le terme linéaire en $t$ s'annule bien (variation nulle <em>au premier ordre</em>), mais le terme d'ordre 2 vaut $-\\frac{11}{10}t^2 < 0$ pour tout $t \\neq 0$ : la température <strong>diminue</strong> dès qu'on s'éloigne de $A$ car la droite tangente quitte l'ellipse vers l'extérieur (zones plus froides) !</p>"
+            }
+          ]
+        }
+      ]
+    },
+    "seriler_mod15": {
+      "id": "seriler_mod15",
+      "title": "Modül 15: 🏆 Quiz 2 Corrigé & 16 Aralık Rattrapage (Resmi Sınav Arşivi) ★ FİNAL",
+      "shortTitle": "🏆 Quiz 2 & Rattrapage Arşivi",
+      "badge": "RESMİ SINAVLAR",
+      "breadcrumb": "MAT201 > Modül 15 > Resmi Sınavlar",
+      "description": "4 Aralık Quiz 2 resmi çözümü (Q1–Q2) ve 16 Aralık 2026 Mazeret/Rattrapage sınavının tüm 5 sorusu (100 puan) — Meral Tosun'un en güncel sınav formatı ve tuzaklarıyla!",
+      "concepts": [
+        "lignes_niveau_domaine",
+        "limites_plusieurs_variables",
+        "normes_equivalentes_rn"
+      ],
+      "theoryPages": [
+        {
+          "title": "1. Meral Tosun Final DNA'sı & Sınav Stratejisi",
+          "html": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(245,158,11,0.16), rgba(239,68,68,0.12)); border-left: 4px solid var(--accent-amber); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">🏆 RESMİ SINAV ARŞİVİ — Quiz 2 Corrigé (4 Aralık) &amp; Rattrapage (16 Aralık 2026)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Prof. Dr. Meral Tosun'un birebir bu dönem sorduğu son iki resmi sınavın tam çözümleri — Finalin DNA'sı burada!</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">🔍 MERAL TOSUN FİNAL DNA'SI (4 Aralık Quiz 2 + 16 Aralık Rattrapage Analizi)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Kesin gelecek 5 soru kalıbı:</strong>\n        <ol>\n          <li><strong>Sayısal Seri + Parametre veya $\\ln(1 + (-1)^n/n^\\alpha)$ Taylor tuzağı</strong> (Rattrapage Q1 &amp; Q2 — 35 puan!).</li>\n          <li><strong>Fonksiyon Serisi tam paketi (CVS → CVN → CVU → Süreklilik/$\\mathcal{C}^1$ → Fonksiyonel denklem / Limit)</strong> (Rattrapage Q3 — 25 puan!).</li>\n          <li><strong>Kuvvet Serisi tam paketi ($R$, uç noktalar, yakınsaklık/mutlak yakınsaklık kümesi, CVN &amp; süreklilik, $\\mathcal{C}^\\infty$ &amp; $S'(x)$)</strong> (Quiz 2 Q2 &amp; Rattrapage Q5!).</li>\n          <li><strong>Çok Değişkenli Tanım Kümesi (\"Açık mı?\" ispatı!) + Seviye Eğrileri + $(0,0)$ Limit Tuzağı</strong> (Quiz 2 Q1 &amp; Rattrapage Q4 — özellikle $x^3/(x^2-y^2)$ tuzağına dikkat!).</li>\n          <li><strong>Finalin Yeni Yıldızı (TD 13–14):</strong> Kısmi/yönlü türev, diferansiyellenebilirlik/$\\mathcal{C}^1$ testi, Jakobiyen/gradyan, teğet düzlem ve afin yaklaşım!</li>\n        </ol>\n      </li>\n      <li><strong>Sınav kuralı hatırlatması:</strong> Her sınav kapağının ilk maddesi: <em>« Toute réponse correcte non justifiée n'obtiendra aucun crédit. »</em> Kullanılan teoremin adını (d'Alembert, Cauchy, CSSA/Leibniz, gendarmes, $\\mathcal{C}^1 \\implies$ différentiable) mutlaka yaz!</li>\n    </ul>\n  </div>\n</div>\n"
+        }
+      ],
+      "theoryContent": "\n<div class=\"chapter-banner\" style=\"background: linear-gradient(135deg, rgba(245,158,11,0.16), rgba(239,68,68,0.12)); border-left: 4px solid var(--accent-amber); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px;\">\n  <h2 style=\"font-size: 1.32rem; margin: 0; color: var(--text-main); font-weight: 700;\">🏆 RESMİ SINAV ARŞİVİ — Quiz 2 Corrigé (4 Aralık) &amp; Rattrapage (16 Aralık 2026)</h2>\n  <p style=\"margin: 6px 0 0; font-size: 0.92rem; color: var(--text-secondary);\">Prof. Dr. Meral Tosun'un birebir bu dönem sorduğu son iki resmi sınavın tam çözümleri — Finalin DNA'sı burada!</p>\n</div>\n\n<div class=\"theory-box thm\">\n  <div class=\"theory-box-title\">🔍 MERAL TOSUN FİNAL DNA'SI (4 Aralık Quiz 2 + 16 Aralık Rattrapage Analizi)</div>\n  <div class=\"theory-box-body\">\n    <ul>\n      <li><strong>Kesin gelecek 5 soru kalıbı:</strong>\n        <ol>\n          <li><strong>Sayısal Seri + Parametre veya $\\ln(1 + (-1)^n/n^\\alpha)$ Taylor tuzağı</strong> (Rattrapage Q1 &amp; Q2 — 35 puan!).</li>\n          <li><strong>Fonksiyon Serisi tam paketi (CVS → CVN → CVU → Süreklilik/$\\mathcal{C}^1$ → Fonksiyonel denklem / Limit)</strong> (Rattrapage Q3 — 25 puan!).</li>\n          <li><strong>Kuvvet Serisi tam paketi ($R$, uç noktalar, yakınsaklık/mutlak yakınsaklık kümesi, CVN &amp; süreklilik, $\\mathcal{C}^\\infty$ &amp; $S'(x)$)</strong> (Quiz 2 Q2 &amp; Rattrapage Q5!).</li>\n          <li><strong>Çok Değişkenli Tanım Kümesi (\"Açık mı?\" ispatı!) + Seviye Eğrileri + $(0,0)$ Limit Tuzağı</strong> (Quiz 2 Q1 &amp; Rattrapage Q4 — özellikle $x^3/(x^2-y^2)$ tuzağına dikkat!).</li>\n          <li><strong>Finalin Yeni Yıldızı (TD 13–14):</strong> Kısmi/yönlü türev, diferansiyellenebilirlik/$\\mathcal{C}^1$ testi, Jakobiyen/gradyan, teğet düzlem ve afin yaklaşım!</li>\n        </ol>\n      </li>\n      <li><strong>Sınav kuralı hatırlatması:</strong> Her sınav kapağının ilk maddesi: <em>« Toute réponse correcte non justifiée n'obtiendra aucun crédit. »</em> Kullanılan teoremin adını (d'Alembert, Cauchy, CSSA/Leibniz, gendarmes, $\\mathcal{C}^1 \\implies$ différentiable) mutlaka yaz!</li>\n    </ul>\n  </div>\n</div>\n",
+      "exercises": [
+        {
+          "id": "s15_q2_1",
+          "name": "Quiz 2 (4 Aralık) • Q1 (60p) : Domaine Ouvert ?, Hyperboles & Limites en (0,0)",
+          "subtitle": "F(x,y) = (√(y-x²)/(x-1), ln(4-x²-y²)), g(x,y) = x²-y²-2x ve 2 limit sorusu (Resmi Corrigé)",
+          "tag": "QUIZ 2 CORRIGÉ",
+          "concepts": [
+            "lignes_niveau_domaine",
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Quiz 2 • Question 1 (60 pts) :</strong><br>(a) (15 pts) $F(x,y) = \\left(\\dfrac{\\sqrt{y-x^2}}{x-1}, \\, \\ln(4-x^2-y^2)\\right)$. Déterminer $D_F$. Est-il ouvert ?<br>(b) (15 pts) $g(x,y) = x^2 - y^2 - 2x$. Tracer les lignes de niveau $c = -2, -1, 0$. Pour quels $c\\in\\mathbb{R}$ est-ce non vide ?<br>(c) (30 pts) Étudier en $(0,0)$ : (i) $\\dfrac{x^3 y^2}{x^4+y^4}$ et (ii) $\\dfrac{x^3 y}{x^6+y^2}$.</p>",
+          "hint": "Açık küme çürütmesi için sınırdan bir nokta seç: (0,0) ∈ D_F ama (0, -r/2) ∉ D_F! Seviye eğrilerinde tam kareye tamamla: (x-1)² - y² = c + 1!",
+          "solTitle": "Resmi Çözüm (Corrigé)",
+          "steps": [
+            {
+              "title": "(a) Domaine D_F et non-ouverture",
+              "content": "<p>Conditions : $y - x^2 \\ge 0$, $x \\neq 1$ et $4 - x^2 - y^2 > 0$. Donc :<br>$$D_F = \\{(x,y) \\in \\mathbb{R}^2 \\mid y \\ge x^2, \\; x \\neq 1, \\; x^2 + y^2 < 4\\}$$<br><strong>Non ouvert :</strong> $(0,0) \\in D_F$. Or pour tout $r > 0$, $(0, -r/2) \\in B((0,0), r)$ mais $(0, -r/2) \\notin D_F$ car $-r/2 < 0$. Donc $(0,0)$ n'est pas un point intérieur de $D_F$, d'où $D_F$ n'est <strong>pas ouvert</strong>.</p>"
+            },
+            {
+              "title": "(b) Lignes de niveau de g(x,y) = (x-1)² - y² - 1",
+              "content": "<p>$L_c = \\{(x,y) \\in \\mathbb{R}^2 \\mid (x-1)^2 - y^2 = c + 1\\}$.<br>• $c = -2$ : $y^2 - (x-1)^2 = 1$ (hyperbole de centre $(1,0)$, sommets $(1, \\pm 1)$, axe vertical).<br>• $c = -1$ : $(x-1)^2 = y^2 \\iff$ deux droites $y = x - 1$ et $y = 1 - x$.<br>• $c = 0$ : $(x-1)^2 - y^2 = 1$ (hyperbole de centre $(1,0)$, sommets $(0,0)$ et $(2,0)$, axe horizontal).<br>• <strong>Non vide pour tout $c \\in \\mathbb{R}$ :</strong> si $c \\ge -1$, $(1+\\sqrt{c+1}, 0) \\in L_c$ ; si $c < -1$, $(1, \\sqrt{-c-1}) \\in L_c$.</p>"
+            },
+            {
+              "title": "(c) Limites en (0,0)",
+              "content": "<p>• <strong>(i)</strong> Comme $2x^2y^2 \\le x^4 + y^4$, pour $(x,y) \\neq (0,0)$ :<br>$$0 \\le \\left|\\frac{x^3 y^2}{x^4 + y^4}\\right| \\le \\frac{|x|}{2} \\xrightarrow[(x,y)\\to(0,0)]{} 0 \\implies \\text{limite} = \\mathbf{0}$$<br>• <strong>(ii)</strong> Sur $y = 0$ ($x\\neq 0$), le quotient vaut $0$. Sur $y = x^3$ ($x\\neq 0$), il vaut $\\frac{x^6}{2x^6} = \\frac{1}{2} \\neq 0$. Donc la limite <strong>n'existe pas</strong>.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s15_q2_2",
+          "name": "Quiz 2 (4 Aralık) • Q2 (40p) : Série Entière Centrée en 2 (Resmi Corrigé)",
+          "subtitle": "S(x) = Σ [(n+1)/(n²+1)] · (x-2)ⁿ / 3ⁿ — R, uç noktalar, C^∞ ve S'(x)",
+          "tag": "QUIZ 2 CORRIGÉ",
+          "concepts": [
+            "lignes_niveau_domaine"
+          ],
+          "enonce": "<p><strong>Quiz 2 • Question 2 (40 pts) :</strong> Soit $S(x) = \\displaystyle\\sum_{n=1}^{+\\infty} \\frac{n+1}{n^2+1}\\frac{(x-2)^n}{3^n}$.<br>(a) Rayon de convergence $R$. (b) Étude aux extrémités. (c) Ensembles de convergence et de convergence absolue. (d) Justifier $S \\in \\mathcal{C}^\\infty(]-1,5[)$ et exprimer $S'(x)$ en série entière.</p>",
+          "hint": "x=-1'de b_n = (n+1)/(n²+1) dizisinin azalan olduğunu b_n - b_{n+1} > 0 ile mutlaka göster (CSSA şartı!).",
+          "solTitle": "Resmi Çözüm (Corrigé)",
+          "steps": [
+            {
+              "title": "(a) & (b) Rayon de convergence R = 3 et étude aux bornes",
+              "content": "<p>• Avec $a_n = \\dfrac{n+1}{3^n(n^2+1)}$, $\\left|\\dfrac{a_{n+1}}{a_n}\\right| = \\dfrac{1}{3}\\dfrac{n+2}{n+1}\\dfrac{n^2+1}{n^2+2n+2} \\to \\dfrac{1}{3} \\implies \\mathbf{R = 3}$. Intervalle ouvert : $|x-2| < 3 \\iff ]-1, 5[$.<br>• <strong>En $x = -1$ :</strong> $\\sum (-1)^n b_n$ avec $b_n = \\frac{n+1}{n^2+1} > 0$, $b_n \\to 0$, et $b_n - b_{n+1} = \\frac{n^2+3n}{(n^2+1)(n^2+2n+2)} > 0$. Converge par CSSA ; mais $b_n \\sim 1/n$ donc diverge absolument $\\implies$ <strong>convergence conditionnelle</strong>.<br>• <strong>En $x = 5$ :</strong> $\\sum \\frac{n+1}{n^2+1}$ diverge par équivalence avec $\\sum 1/n$.</p>"
+            },
+            {
+              "title": "(c) & (d) Ensembles de convergence et dérivation terme à terme",
+              "content": "<p>• <strong>(c)</strong> Ensemble de convergence : $\\mathbf{[-1, 5[}$. Ensemble de convergence absolue : $\\mathbf{]-1, 5[}$.<br>• <strong>(d)</strong> Par le théorème de dérivation des séries entières, $S \\in \\mathcal{C}^\\infty(]-1, 5[)$ et pour tout $x \\in ]-1, 5[$ :<br>$$S'(x) = \\sum_{n=1}^{+\\infty} \\frac{n(n+1)}{3^n(n^2+1)}(x-2)^{n-1} = \\sum_{k=0}^{+\\infty} \\frac{(k+1)(k+2)}{3^{k+1}(k^2+2k+2)}(x-2)^k$$<br>(même rayon de convergence $R = 3$).</p>"
+            }
+          ]
+        },
+        {
+          "id": "s15_rat_q1",
+          "name": "Rattrapage (16 Aralık) • Q1 (15p) : Série à Paramètre (nx/(2n+1))ⁿ",
+          "subtitle": "Cauchy kök testi + x = ±2 uçlarında e^(-1/2) ≠ 0 kaba ıraksaklık tuzağı!",
+          "tag": "RATTRAPAGE 2026",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Rattrapage • Question 1 (15 pts) :</strong> Étudier la nature de la série $\\displaystyle\\sum_{n=1}^{+\\infty} \\left(\\frac{nx}{2n+1}\\right)^n$ suivant les valeurs du paramètre $x \\in \\mathbb{R}$.</p>",
+          "hint": "n-inci kuvvet var → ilk refleks Cauchy kök testi! |x|=2 uçlarında (2n/(2n+1))ⁿ → e^(-1/2) ≠ 0 çıktığı için genel terim 0'a gitmez!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "Critère de Cauchy (racine n-ième)",
+              "content": "<p>Posons $u_n = \\left(\\frac{nx}{2n+1}\\right)^n$. On calcule :<br>$$|u_n|^{1/n} = \\frac{n|x|}{2n+1} \\xrightarrow[n\\to+\\infty]{} \\frac{|x|}{2}$$<br>• Si $|x| < 2$ : $\\frac{|x|}{2} < 1 \\implies$ la série <strong>converge absolument</strong> (donc converge).<br>• Si $|x| > 2$ : $\\frac{|x|}{2} > 1 \\implies$ la série <strong>diverge</strong> ($|u_n| \\to +\\infty$).</p>"
+            },
+            {
+              "title": "Cas critiques x = 2 et x = -2",
+              "content": "<p>Pour $|x| = 2$ :<br>$$|u_n| = \\left(\\frac{2n}{2n+1}\\right)^n = \\left(1 + \\frac{1}{2n}\\right)^{-n} = \\exp\\left(-n\\ln\\left(1 + \\frac{1}{2n}\\right)\\right) \\xrightarrow[n\\to+\\infty]{} e^{-1/2} \\neq 0$$<br>Le terme général ne tend pas vers $0$ (divergence grossière) pour $x = 2$ comme pour $x = -2$.<br><strong>Conclusion :</strong> La série converge (absolument) si et seulement si $\\mathbf{x \\in ]-2, 2[}$, et diverge pour $|x| \\ge 2$.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s15_rat_q2",
+          "name": "Rattrapage (16 Aralık) • Q2 (20p) : Piège DL — ln(1 + (-1)ⁿ/√n) vs ln(1 + (-1)ⁿ/(2n)) ★ FİNAL",
+          "subtitle": "Taylor 2. terim tuzağı: biri ıraksar, diğeri koşullu yakınsar!",
+          "tag": "RATTRAPAGE • KLASİK TUZAK",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Rattrapage • Question 2 (20 pts) :</strong> Étudier la convergence (absolue ou conditionnelle) de :<br>(i) $\\displaystyle\\sum_{n=2}^{+\\infty} \\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right)$ &nbsp;&nbsp;&nbsp;&nbsp; (ii) $\\displaystyle\\sum_{n=2}^{+\\infty} \\ln\\left(1 + \\frac{(-1)^n}{2n}\\right)$.</p>",
+          "hint": "İşaret değiştiren seride ASLA tek terimli denklik (u_n ~ (-1)ⁿ/√n) yapma! ln(1+t) = t - t²/2 + O(t³) açılımında ikinci terim -1/(2n) her şeyi bozar!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(i) ∑ ln(1 + (-1)ⁿ/√n) → DIVERGE !",
+              "content": "<p>Attention : le terme général n'est pas de signe constant, on ne peut pas utiliser une simple équivalence ! On effectue un développement limité à l'ordre 2 :<br>$$\\ln\\left(1 + \\frac{(-1)^n}{\\sqrt{n}}\\right) = \\underbrace{\\frac{(-1)^n}{\\sqrt{n}}}_{a_n} \\underbrace{- \\frac{1}{2n}}_{b_n} + \\underbrace{O\\left(\\frac{1}{n^{3/2}}\\right)}_{c_n}$$<br>• $\\sum a_n$ converge (CSSA).<br>• $\\sum c_n$ converge absolument (comparaison à la série de Riemann $\\sum n^{-3/2}$, $3/2 > 1$).<br>• $\\sum b_n = -\\frac{1}{2}\\sum \\frac{1}{n}$ <strong>diverge</strong> (série harmonique).<br>La somme d'une série convergente et d'une série divergente est divergente : la série (i) <strong>DIVERGE</strong> !</p>"
+            },
+            {
+              "title": "(ii) ∑ ln(1 + (-1)ⁿ/(2n)) → CONVERGENCE CONDITIONNELLE !",
+              "content": "<p>Par développement limité :<br>$$u_n = \\ln\\left(1 + \\frac{(-1)^n}{2n}\\right) = \\frac{(-1)^n}{2n} - \\frac{1}{8n^2} + O\\left(\\frac{1}{n^3}\\right)$$<br>• $\\sum \\frac{(-1)^n}{2n}$ converge par le CSSA.<br>• $v_n = -\\frac{1}{8n^2} + O\\left(\\frac{1}{n^3}\\right)$ vérifie $|v_n| \\sim \\frac{1}{8n^2}$, donc $\\sum v_n$ converge absolument (Riemann, $2 > 1$).<br>Ainsi $\\sum u_n$ <strong>converge</strong>.<br>• <strong>Convergence absolue ?</strong> $|u_n| = \\left|\\ln\\left(1 + \\frac{(-1)^n}{2n}\\right)\\right| \\sim \\frac{1}{2n}$ (termes positifs, comparaison à la série harmonique divergente) $\\implies \\sum |u_n|$ diverge.<br>Conclusion : la série (ii) est <strong>conditionnellement convergente</strong>.</p>"
+            }
+          ]
+        },
+        {
+          "id": "s15_rat_q3",
+          "name": "Rattrapage (16 Aralık) • Q3 (25p) : Série de Fonctions (-1)ⁿ/(n+x) — Paket Soru ★ FİNAL",
+          "subtitle": "CVS, CVN yok, CVU (Leibniz kalanı), C¹ türev, S(x)+S(x+1)=-1/(x+1) ve lim S(x)",
+          "tag": "RATTRAPAGE • 25 PUAN",
+          "concepts": [
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Rattrapage • Question 3 (25 pts) :</strong> Soit $f_n(x) = \\dfrac{(-1)^n}{n+x}$ pour $n\\ge 1$, $x \\in [0,+\\infty[$.<br>(a) CVS sur $[0,+\\infty[$. (b) CVN sur $[0,+\\infty[$. (c) CVU sur $[0,+\\infty[$. (d) Continuité sur $[0,+\\infty[$ et $\\mathcal{C}^1$ sur $]0,+\\infty[$, exprimer $S'(x)$. (e) Montrer $S(x) + S(x+1) = -\\dfrac{1}{x+1}$. (f) Déterminer $\\lim_{x\\to+\\infty} S(x)$.</p>",
+          "hint": "Alterne fonksiyon serisinin klasik 6'lı paketi! CVN yok (sup = 1/n), ama CVU VAR (CSSA kalanı |R_N(x)| ≤ 1/(N+1+x) ≤ 1/(N+1) → 0)!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(a), (b) & (c) CVS, CVN et CVU sur [0, +∞[",
+              "content": "<p>• <strong>(a) CVS :</strong> Pour tout $x \\ge 0$ fixé, $a_n(x) = \\frac{1}{n+x}$ est positive, décroissante et tend vers $0$. Par le CSSA, $\\sum f_n(x)$ converge sur $[0,+\\infty[$.<br>• <strong>(b) CVN :</strong> $\\|f_n\\|_{\\infty, [0,+\\infty[} = \\sup_{x\\ge 0}\\frac{1}{n+x} = \\frac{1}{n}$. Comme $\\sum \\frac{1}{n}$ diverge, il n'y a <strong>pas de CVN</strong> sur $[0,+\\infty[$.<br>• <strong>(c) CVU :</strong> Par le théorème de majoration du reste du CSSA, pour tout $x \\ge 0$ et tout $N \\ge 1$ :<br>$$|R_N(x)| = \\left|\\sum_{n=N+1}^{+\\infty} \\frac{(-1)^n}{n+x}\\right| \\le \\frac{1}{N+1+x} \\le \\frac{1}{N+1}$$<br>Donc $\\|R_N\\|_{\\infty, [0,+\\infty[} \\le \\frac{1}{N+1} \\to 0$ : la série <strong>converge uniformément</strong> sur $[0,+\\infty[$ !</p>"
+            },
+            {
+              "title": "(d) Continuité et classe C¹ (dérivation terme à terme)",
+              "content": "<p>• Chaque $f_n$ est continue sur $[0,+\\infty[$ et $\\sum f_n$ converge uniformément sur $[0,+\\infty[$, donc $S$ est <strong>continue sur $[0,+\\infty[$</strong>.<br>• Chaque $f_n \\in \\mathcal{C}^1([0,+\\infty[)$ avec $f_n'(x) = \\dfrac{(-1)^{n+1}}{(n+x)^2}$. Pour tout $x \\ge 0$ :<br>$$|f_n'(x)| = \\frac{1}{(n+x)^2} \\le \\frac{1}{n^2}$$<br>Comme $\\sum \\frac{1}{n^2}$ converge (Riemann, $2>1$), $\\sum f_n'$ converge <strong>normalement</strong> (donc uniformément) sur $[0,+\\infty[$, a fortiori sur $]0,+\\infty[$. Par le théorème de dérivation terme à terme, $S \\in \\mathcal{C}^1(]0,+\\infty[)$ et :<br>$$S'(x) = \\mathbf{\\sum_{n=1}^{+\\infty} \\frac{(-1)^{n+1}}{(n+x)^2}}$$</p>"
+            },
+            {
+              "title": "(e) & (f) Équation fonctionnelle et limite en +∞",
+              "content": "<p>• <strong>(e)</strong> En posant $k = n + 1$ dans $S(x+1)$ (d'où $(-1)^n = (-1)^{k-1} = -(-1)^k$) :<br>$$S(x+1) = \\sum_{n=1}^{+\\infty} \\frac{(-1)^n}{(n+1)+x} = -\\sum_{k=2}^{+\\infty} \\frac{(-1)^k}{k+x}$$<br>Donc $S(x) + S(x+1) = \\dfrac{(-1)^1}{1+x} + \\sum_{n=2}^{+\\infty}\\frac{(-1)^n}{n+x} - \\sum_{k=2}^{+\\infty}\\frac{(-1)^k}{k+x} = \\mathbf{-\\dfrac{1}{x+1}}$.<br>• <strong>(f)</strong> Par majoration du CSSA (ou par le théorème d'interversion limite-somme grâce à la CVU) :<br>$$|S(x)| \\le \\frac{1}{1+x} \\xrightarrow[x\\to+\\infty]{} 0 \\implies \\mathbf{\\lim_{x\\to+\\infty} S(x) = 0}$$</p>"
+            }
+          ]
+        },
+        {
+          "id": "s15_rat_q4",
+          "name": "Rattrapage (16 Aralık) • Q4 (25p) : Domaine, Lignes de Niveau & Piège x³/(x²-y²) ★ FİNAL",
+          "subtitle": "Kutupsalda r çarpımı seni kandırmasın: x³/(x²-y²)'nin (0,0)'da limiti YOKTUR!",
+          "tag": "RATTRAPAGE • BÜYÜK TUZAK",
+          "concepts": [
+            "lignes_niveau_domaine",
+            "limites_plusieurs_variables"
+          ],
+          "enonce": "<p><strong>Rattrapage • Question 4 (25 pts) :</strong><br>(a) (10 pts) $F(x,y) = \\left(\\dfrac{\\sqrt{4-x^2-y^2}}{\\ln(x+y)}, \\, \\ln(y-x^2)\\right)$. Domaine maximal $D_F$, graphique, ouvert ?<br>(b) (5 pts) $g(x,y) = x^2 + 2xy + y^2 - 2x - 2y$. Lignes de niveau $c = -2, -1, 0, 3$ et condition de non-vacuité.<br>(c) (10 pts) $f(x,y) = \\dfrac{x^3}{x^2-y^2}$ si $|x|\\neq|y|$, $0$ si $|x|=|y|$. Limite en $(0,0)$ ?</p>",
+          "hint": "DİKKAT (c şıkkı)! Kutupsalda r·cos³θ/cos(2θ) gelir; cos(2θ) paydada 0'a gittiği için θ'ya göre SINIRLI DEĞİL! Tekillik doğrusu y = x'e yapışan y = x - x² yolunu seç!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(a) Domaine D_F et non-ouverture",
+              "content": "<p>Conditions simultanées : $4 - x^2 - y^2 \\ge 0$, $x + y > 0$, $\\ln(x+y) \\neq 0 \\iff x + y \\neq 1$, et $y - x^2 > 0$.<br>$$D_F = \\{(x,y) \\in \\mathbb{R}^2 \\mid x^2 + y^2 \\le 4, \\; x+y > 0, \\; x+y \\neq 1, \\; y > x^2\\}$$<br><strong>Non ouvert :</strong> Le point $(0,2)$ appartient à $D_F$ ($0+4 \\le 4$, $2>0$, $2\\neq 1$, $2>0$). Or pour tout $r>0$, $(0, 2+r/2) \\in B((0,2), r)$ mais $0^2 + (2+r/2)^2 > 4$, donc $(0, 2+r/2) \\notin D_F$. Ainsi $D_F$ n'est <strong>pas ouvert</strong>.</p>"
+            },
+            {
+              "title": "(b) Lignes de niveau de g(x,y) = (x+y-1)² - 1",
+              "content": "<p>$g(x,y) = (x+y)^2 - 2(x+y) = (x+y-1)^2 - 1$, donc $L_c : (x+y-1)^2 = c + 1$.<br>• $c = -2$ : $(x+y-1)^2 = -1 \\implies L_{-2} = \\emptyset$.<br>• $c = -1$ : $(x+y-1)^2 = 0 \\implies$ une droite : $x + y = 1$.<br>• $c = 0$ : $(x+y-1)^2 = 1 \\implies$ deux droites parallèles : $x+y = 2$ et $x+y = 0$.<br>• $c = 3$ : $(x+y-1)^2 = 4 \\implies$ deux droites parallèles : $x+y = 3$ et $x+y = -1$.<br><strong>Non vide $\\iff c \\ge -1$.</strong></p>"
+            },
+            {
+              "title": "(c) Non-existence de la limite de x³/(x²-y²) en (0,0) — PIÈGE CLASSIQUE !",
+              "content": "<p>• Le long de l'axe $y = 0$ ($x \\neq 0$) : $f(x,0) = \\dfrac{x^3}{x^2} = x \\xrightarrow[x\\to 0]{} 0$.<br>• Approchons $(0,0)$ près de la droite singulière $y = x$ en posant $y = x - x^2$ pour $0 < x < 1$ (on a bien $|y| < |x|$). Alors :<br>$$x^2 - y^2 = (x - y)(x + y) = x^2(2x - x^2) = x^3(2 - x)$$<br>D'où :<br>$$f(x, x - x^2) = \\frac{x^3}{x^3(2 - x)} = \\frac{1}{2 - x} \\xrightarrow[x\\to 0^+]{} \\mathbf{\\frac{1}{2} \\neq 0}$$<br>Les limites suivant deux chemins différents sont distinctes : <strong>la limite en $(0,0)$ n'existe pas !</strong></p>"
+            }
+          ]
+        },
+        {
+          "id": "s15_rat_q5",
+          "name": "Rattrapage (16 Aralık) • Q5 (15p) : Série Entière Σ (x-1)ⁿ / [n(n+1)]",
+          "subtitle": "R = 1, [0, 2]'de CVN & süreklilik, S'(x) ve türev serisinin yakınsaklık kümesi [0, 2[",
+          "tag": "RATTRAPAGE 2026",
+          "concepts": [
+            "lignes_niveau_domaine"
+          ],
+          "enonce": "<p><strong>Rattrapage • Question 5 (15 pts) :</strong> Soit $S(x) = \\displaystyle\\sum_{n=1}^{+\\infty} \\frac{(x-1)^n}{n(n+1)}$.<br>(a) Rayon de convergence $R$. (b) Domaines de convergence et de convergence absolue. (c) CVN sur son domaine de convergence et continuité de $S$. (d) Classe $\\mathcal{C}^\\infty$ et $S'(x)$. (e) Rayon et domaine de convergence de $S'(x)$.</p>",
+          "hint": "S(x) her iki uçta da yakınsar ([0,2]), AMA türevini alınca 1/(n+1) kaldığı için S'(x)'in yakınsaklık kümesi [0,2['ye daralır (x=2'de ıraksar)!",
+          "solTitle": "Ayrıntılı Sınav Çözümü",
+          "steps": [
+            {
+              "title": "(a), (b) & (c) Rayon R = 1, domaine [0, 2], CVN et continuité",
+              "content": "<p>• <strong>(a)</strong> $a_n = \\frac{1}{n(n+1)} \\implies \\frac{a_{n+1}}{a_n} = \\frac{n}{n+2} \\to 1 \\implies \\mathbf{R = 1}$. Intervalle ouvert : $|x-1| < 1 \\iff ]0, 2[$.<br>• <strong>(b)</strong> En $x=2$ : $\\sum \\frac{1}{n(n+1)}$ converge (comparaison à $\\sum 1/n^2$). En $x=0$ : $\\sum \\frac{(-1)^n}{n(n+1)}$ converge absolument.<br>Donc le domaine de convergence et le domaine de convergence absolue sont tous deux égaux à $\\mathbf{[0, 2]}$.<br>• <strong>(c)</strong> Pour tout $x \\in [0, 2]$, $|x-1| \\le 1$, donc $\\left|\\frac{(x-1)^n}{n(n+1)}\\right| \\le \\frac{1}{n(n+1)}$, terme général d'une série convergente. Il y a <strong>CVN (donc CVU) sur $[0, 2]$</strong>. Comme chaque terme est continu, $S$ est <strong>continue sur $[0, 2]$</strong>.</p>"
+            },
+            {
+              "title": "(d) & (e) Classe C^∞, S'(x) et domaine de la série dérivée",
+              "content": "<p>• <strong>(d)</strong> Par le théorème de dérivation des séries entières, $S \\in \\mathcal{C}^\\infty(]0, 2[)$ et pour tout $x \\in ]0, 2[$ :<br>$$S'(x) = \\sum_{n=1}^{+\\infty} \\frac{n(x-1)^{n-1}}{n(n+1)} = \\sum_{n=1}^{+\\infty} \\frac{(x-1)^{n-1}}{n+1} = \\mathbf{\\sum_{k=0}^{+\\infty} \\frac{(x-1)^k}{k+2}}$$<br>• <strong>(e)</strong> La série dérivée a le même rayon $\\mathbf{R = 1}$. Aux extrémités :<br>- En $x = 2$ : $\\sum \\frac{1}{k+2}$ diverge (série harmonique).<br>- En $x = 0$ : $\\sum \\frac{(-1)^k}{k+2}$ converge (CSSA).<br>Donc le domaine de convergence de $S'(x)$ est $\\mathbf{[0, 2[}$.</p>"
+            }
+          ]
+        }
+      ]
     }
   }
 }
